@@ -1,0 +1,362 @@
+[
+  {
+    "id": "bm_pourover",
+    "name": "Pour-Over (General Principles)",
+    "type": "Percolation",
+    "svg": "assets/illustrations/brew_pourover.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "Cone or flat-bottom dripper",
+      "Paper filter",
+      "Gooseneck kettle",
+      "0.1 g scale & timer",
+      "Burr grinder"
+    ],
+    "grindSize": "Medium-fine to Medium (500–750 µm)",
+    "waterTemp": "88–94 °C (Lighter roasts hotter; darker roasts cooler)",
+    "ratio": "1:15 to 1:17 (e.g., 20 g coffee : 320 ml water)",
+    "brewTime": "2:45 – 3:30 min",
+    "bloomSeconds": 45,
+    "totalSeconds": 195,
+    "flavorProfile": "Crisp clarity, vibrant acidity, tea-like delicate body, transparent terroir.",
+    "technique": [
+      "Rinse paper filter with hot water to eliminate papery flavors and preheat brewer.",
+      "Bloom grounds with 2–3× coffee weight in water for 45 seconds to release CO₂ gas.",
+      "Pour gently in concentric circles keeping water level stable without washing grounds onto high walls.",
+      "Finish with a gentle swirl so the drawdown leaves a flat coffee bed."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Sour, thin, finishes under 2:15",
+        "fix": "Grind finer and use slightly hotter water (92–94 °C)."
+      },
+      {
+        "issue": "Bitter, astringent, stalls over 4:00",
+        "fix": "Grind coarser and pour more gently to avoid migrating fines into filter pores."
+      }
+    ]
+  },
+  {
+    "id": "bm_v60",
+    "name": "Hario V60",
+    "type": "Conical Percolation",
+    "svg": "assets/illustrations/brew_v60.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "Hario V60 02 dripper",
+      "Tabbed V60 paper filter",
+      "Gooseneck kettle",
+      "Scale & server"
+    ],
+    "grindSize": "Medium-fine to Medium-coarse (550–700 µm)",
+    "waterTemp": "85–92 °C (Manual standard: 85–90 °C)",
+    "ratio": "1:16 (20 g coffee : 320 ml water)",
+    "brewTime": "3:00 – 3:30 min",
+    "bloomSeconds": 45,
+    "totalSeconds": 200,
+    "flavorProfile": "Bright aromatics, sparkling fruit/floral acidity, silky clean finish.",
+    "technique": [
+      "Pre-heat V60 server and rinse paper filter thoroughly.",
+      "Dose 20 g coffee and level bed.",
+      "Pour 1 (0:00–0:45): Bloom with 60 ml (dose × 3).",
+      "Pour 2 (0:45–1:35): Pour 130 ml smoothly in spiral circles (total 190 ml).",
+      "Pour 3 (1:35–3:15): Pour remaining 130 ml (total 320 ml), swirl once, and allow clean drawdown."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "High-and-dry grounds stuck on cone walls",
+        "fix": "Give a gentle single swirl after final pour to wash walls evenly."
+      },
+      {
+        "issue": "Muted, flat taste",
+        "fix": "Check bean freshness and raise water temp to 92 °C for dense light roasts."
+      }
+    ]
+  },
+  {
+    "id": "bm_chemex",
+    "name": "Chemex",
+    "type": "Heavy-Paper Percolation",
+    "svg": "assets/illustrations/brew_chemex.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "Chemex carafe",
+      "Bonded Chemex square/circle filter",
+      "Gooseneck kettle",
+      "Scale"
+    ],
+    "grindSize": "Medium-coarse (750–900 µm)",
+    "waterTemp": "92–94 °C",
+    "ratio": "1:15 to 1:16 (30 g coffee : 480 ml water)",
+    "brewTime": "4:00 – 4:30 min",
+    "bloomSeconds": 45,
+    "totalSeconds": 255,
+    "flavorProfile": "Ultra-clean, zero sediment, wine-like sweetness, crystal clarity thanks to 30% thicker filter paper.",
+    "technique": [
+      "Place folded Chemex filter with the triple-layer side facing the pouring spout channel so air can escape.",
+      "Rinse generously with hot water to remove heavy paper taste and preheat the hourglass carafe.",
+      "Bloom 30 g coffee with 90 ml water for 45 seconds.",
+      "Pour in steady pulsing center spirals up to 480 ml by 2:30, letting drawdown complete around 4:15."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Filter collapses and brew stalls",
+        "fix": "Verify triple-ply side bridges the spout air channel and grind slightly coarser."
+      },
+      {
+        "issue": "Papery aftertaste",
+        "fix": "Rinse filter with at least 150–200 ml hot water before dosing."
+      }
+    ]
+  },
+  {
+    "id": "bm_french_press",
+    "name": "French Press (Cafetière)",
+    "type": "Full Immersion",
+    "svg": "assets/illustrations/brew_french_press.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "French Press carafe",
+      "Kettle",
+      "Scale",
+      "Spoon & server"
+    ],
+    "grindSize": "Coarse / Medium-coarse (850–1000 µm)",
+    "waterTemp": "90–94 °C",
+    "ratio": "1:14 to 1:15 (20 g coffee : 280–300 ml water)",
+    "brewTime": "3:30 – 4:00 min",
+    "bloomSeconds": 45,
+    "totalSeconds": 240,
+    "flavorProfile": "Full, syrupy heavy body, rich natural oils, chocolate and roasted nut notes.",
+    "technique": [
+      "Pre-heat carafe and add 20 g coarse ground coffee.",
+      "Bloom with 60 ml hot water for 45 seconds and stir gently.",
+      "Pour remaining 220 ml water (1:14 ratio) and place lid on top without plunging.",
+      "At 3:30–4:00 min, gently depress the metal mesh plunger and immediately decant into a server."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Muddy, gritty cup",
+        "fix": "Use a burr grinder with fewer fines, grind coarser, and plunge slowly without stirring up bottom silt."
+      },
+      {
+        "issue": "Last cup tastes bitter",
+        "fix": "Decant all coffee out of the French press right after plunging."
+      }
+    ]
+  },
+  {
+    "id": "bm_aeropress",
+    "name": "AeroPress",
+    "type": "Immersion + Air Pressure",
+    "svg": "assets/illustrations/brew_aeropress.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "AeroPress chamber & plunger",
+      "Paper or metal filter",
+      "Paddle",
+      "Kettle & scale"
+    ],
+    "grindSize": "Medium-fine to Medium-coarse (500–750 µm)",
+    "waterTemp": "85–92 °C",
+    "ratio": "1:14 (20 g coffee : 280 ml water) or 1:12 for punchy cup",
+    "brewTime": "2:30 – 3:30 min",
+    "bloomSeconds": 45,
+    "totalSeconds": 195,
+    "flavorProfile": "Clean like pour-over yet sweet and round like immersion; extremely versatile.",
+    "technique": [
+      "Rinse filter paper inside cap; assemble chamber inverted (plunger at bottom).",
+      "Dose 20 g coffee, bloom with 60 ml hot water for 45 seconds, and stir gently.",
+      "Pour remaining 220 ml water and steep until 2:15.",
+      "Lock cap securely, flip smoothly onto pre-heated server, and press gently over 30–40 seconds, stopping at the hiss."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Very hard to press down",
+        "fix": "Grind coarser and press using gentle forearm weight rather than brute force."
+      },
+      {
+        "issue": "Weak, watery flavor",
+        "fix": "Extend steep time by 30 seconds or tighten ratio from 1:15 to 1:13."
+      }
+    ]
+  },
+  {
+    "id": "bm_moka_pot",
+    "name": "Moka Pot (Stovetop)",
+    "type": "Steam-Pressure Percolation (~1.5 bar)",
+    "svg": "assets/illustrations/brew_moka_pot.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "Aluminum or stainless Moka Pot",
+      "Stove / burner",
+      "Kettle",
+      "Towel"
+    ],
+    "grindSize": "Fine-medium (slightly coarser than espresso, 350–450 µm)",
+    "waterTemp": "Start with pre-boiled ~90 °C water in bottom chamber",
+    "ratio": "1:7 to 1:10 (concentrated stovetop brew)",
+    "brewTime": "3:00 – 4:00 min on low heat",
+    "bloomSeconds": 0,
+    "totalSeconds": 210,
+    "flavorProfile": "Intense, bold, bittersweet syrupy coffee ideal straight or with warm frothed milk.",
+    "technique": [
+      "Fill bottom chamber with pre-heated water right below the brass safety valve (shortens stove time and prevents metallic baked flavor).",
+      "Fill filter funnel level with fine-medium grounds—NEVER tamp.",
+      "Screw top chamber tight using a towel and place over low-medium heat with lid open.",
+      "As soon as the golden stream turns pale and sputters, remove immediately and run cold water on the base to halt bitter steam."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Burnt, harsh, metallic taste",
+        "fix": "Use pre-heated water, keep stove heat LOW, and stop brewing before sputtering."
+      },
+      {
+        "issue": "Water leaks from middle gasket",
+        "fix": "Clean stray grounds from rim threads and inspect rubber gasket for cracks."
+      }
+    ]
+  },
+  {
+    "id": "bm_siphon",
+    "name": "Vacuum Siphon",
+    "type": "Vapor-Pressure Immersion + Cloth/Paper Filter",
+    "svg": "assets/illustrations/brew_siphon.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "Siphon upper/lower glass chambers",
+      "Cloth or paper filter",
+      "Butane/halogen burner",
+      "Bamboo paddle"
+    ],
+    "grindSize": "Medium-fine (550–650 µm)",
+    "waterTemp": "91–93 °C in upper chamber",
+    "ratio": "1:15 (20 g coffee : 300 ml water)",
+    "brewTime": "1:30 steep + 0:45 drawdown",
+    "bloomSeconds": 0,
+    "totalSeconds": 150,
+    "flavorProfile": "Theatrical, silky, extraordinarily aromatic and crystal-clean with lingering sweetness.",
+    "technique": [
+      "Hook damp filter cleanly into upper chamber and heat 300 ml water in the lower bulb.",
+      "Once water rises into upper chamber, reduce heat to stabilize at ~92 °C and fold in 20 g coffee gently.",
+      "Steep 60–75 seconds, stir gently once more, and extinguish heat.",
+      "Vacuum contraction pulls brewed coffee swiftly down through the filter leaving a neat dome of grounds."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Drawdown takes over 1:30",
+        "fix": "Grind coarser and clean/boil cloth filter to clear clogged coffee oils."
+      },
+      {
+        "issue": "Scorched taste",
+        "fix": "Lower burner heat once water rises so coffee isn't boiled at 100 °C."
+      }
+    ]
+  },
+  {
+    "id": "bm_cold_brew",
+    "name": "Cold Brew Immersion",
+    "type": "Cold Extended Immersion",
+    "svg": "assets/illustrations/brew_cold_brew.svg",
+    "photo": "assets/images/iced_and_blended.jpg",
+    "equipment": [
+      "Steeping jar / Toddy brewer",
+      "Mesh strainer + paper filter",
+      "Scale"
+    ],
+    "grindSize": "Extra-coarse (1000–1200 µm)",
+    "waterTemp": "Cold / Cool ambient (4–20 °C)",
+    "ratio": "1:8 (concentrate) or 1:12 (ready-to-drink)",
+    "brewTime": "14 – 18 hours",
+    "bloomSeconds": 0,
+    "totalSeconds": 60,
+    "flavorProfile": "Ultra-smooth, low perceived acidity, heavy chocolate/caramel sweetness, zero bitterness.",
+    "technique": [
+      "Weigh coarse coffee (100 g) into vessel and saturate slowly with 800 ml filtered cold water.",
+      "Stir gently after 5 minutes to submerge floating grounds, cover, and steep 14–18 hours.",
+      "Double-filter through mesh then paper filter; refrigerate concentrate up to 7 days.",
+      "Dilute 1:1 with cold water or milk over clear ice to serve."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Woody or sour-fermented notes",
+        "fix": "Steep inside refrigerator rather than warm room, and cap steep at 16–18 hours."
+      },
+      {
+        "issue": "Cloudy muddy appearance",
+        "fix": "Finish filtration through a clean V60 or Chemex paper filter."
+      }
+    ]
+  },
+  {
+    "id": "bm_turkish",
+    "name": "Turkish Coffee (Cezve / Ibrik)",
+    "type": "Unfiltered Decoction",
+    "svg": "assets/illustrations/brew_turkish.svg",
+    "photo": "assets/images/brewing_methods.jpg",
+    "equipment": [
+      "Copper or brass Cezve (Ibrik)",
+      "Low heat burner / sand",
+      "Small demitasse cup"
+    ],
+    "grindSize": "Extra-fine powder (flour-like, <150 µm)",
+    "waterTemp": "Start cold/warm, heat slowly to ~93 °C (never hard boil)",
+    "ratio": "1:9 to 1:10 (7–8 g coffee : 70 ml water per cup)",
+    "brewTime": "2:00 – 2:30 min",
+    "bloomSeconds": 0,
+    "totalSeconds": 140,
+    "flavorProfile": "Velvety, intensely aromatic, thick persistent foam (kaimaki), full unfiltered richness.",
+    "technique": [
+      "Combine 70 ml cool water, 7–8 g ultra-fine powdered coffee, and optional sugar/cardamom in the cezve.",
+      "Stir once before heating—do not stir again once on the flame.",
+      "Heat slowly over gentle flame until thick dark foam rises toward the neck.",
+      "Remove just before boiling (never let it roll-boil), pour smoothly with foam into demitasse, and rest 1 minute for grounds to settle."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Foam disappears completely",
+        "fix": "Remove from heat the moment foam rises—boiling destroys foam stability."
+      },
+      {
+        "issue": "Floating gritty grounds when drinking",
+        "fix": "Use true powder-fine Turkish grind and rest 60 seconds before first sip."
+      }
+    ]
+  },
+  {
+    "id": "bm_batch_brew",
+    "name": "Commercial Batch Brewer",
+    "type": "Automated Spray-Head Percolation",
+    "svg": "assets/illustrations/brew_batch_brew.svg",
+    "photo": "assets/images/cafe_operations.jpg",
+    "equipment": [
+      "Commercial batch brewer (Fetco/Bunn/Moccamaster)",
+      "Flat-bottom fluted filters",
+      "Thermal airpot",
+      "Bulk burr grinder"
+    ],
+    "grindSize": "Medium-coarse (750–900 µm, coarser for larger batches)",
+    "waterTemp": "92–95 °C",
+    "ratio": "1:16 to 1:17 (60 g/L — e.g., 120 g coffee : 2.0 L water)",
+    "brewTime": "4:30 – 5:30 min for 2 L batch",
+    "bloomSeconds": 30,
+    "totalSeconds": 300,
+    "flavorProfile": "Balanced, sweet, high-consistency filter coffee ready instantly for morning café rushes.",
+    "technique": [
+      "Pre-heat the thermal airpot and verify spray head holes are clear of scale.",
+      "Weigh coffee accurately (60 g per liter), shake basket level, and verify pulse-brew pre-wetting is active.",
+      "Brew directly into insulated thermal server (avoid hot glass warming plates which cook coffee).",
+      "Discard and brew fresh every 60–90 minutes for peak sweetness."
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Dry pockets in spent brew bed",
+        "fix": "Clean clogged spray-head nozzles and level basket grounds before brewing."
+      },
+      {
+        "issue": "Hollow or bitter batch",
+        "fix": "Adjust grind coarseness as batch volume scales (half-batch needs finer grind than full-batch)."
+      }
+    ]
+  }
+]

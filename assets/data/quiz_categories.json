@@ -1,0 +1,107 @@
+[
+  {
+    "id": "beginner_barista",
+    "name": "Beginner Barista Quiz",
+    "subtitle": "Core coffee foundations, beans & classic drinks",
+    "level": "Beginner",
+    "icon": "coffee"
+  },
+  {
+    "id": "intermediate_barista",
+    "name": "Intermediate Barista Quiz",
+    "subtitle": "Dialing in, milk science, pour-overs & ratios",
+    "level": "Intermediate",
+    "icon": "tune"
+  },
+  {
+    "id": "advanced_barista",
+    "name": "Advanced Barista Quiz",
+    "subtitle": "Roast chemistry, water minerals & sensory analysis",
+    "level": "Advanced",
+    "icon": "science"
+  },
+  {
+    "id": "professional_exam",
+    "name": "Professional Barista Exam",
+    "subtitle": "Comprehensive full-curriculum certification mock",
+    "level": "Professional",
+    "icon": "workspace_premium"
+  },
+  {
+    "id": "coffee_knowledge",
+    "name": "Coffee Knowledge Quiz",
+    "subtitle": "Origins, processing, roasting & sensory tasting",
+    "level": "Beginner",
+    "icon": "public"
+  },
+  {
+    "id": "espresso",
+    "name": "Espresso Quiz",
+    "subtitle": "Extraction physics, puck prep, ratios & machine anatomy",
+    "level": "Intermediate",
+    "icon": "local_cafe"
+  },
+  {
+    "id": "coffee_equipment",
+    "name": "Coffee Equipment Quiz",
+    "subtitle": "Machines, grinders, WDT, calibration & maintenance",
+    "level": "Beginner",
+    "icon": "precision_manufacturing"
+  },
+  {
+    "id": "coffee_beans",
+    "name": "Coffee Beans Quiz",
+    "subtitle": "Species, varieties, defects, blends & storage",
+    "level": "Beginner",
+    "icon": "spa"
+  },
+  {
+    "id": "milk_steaming",
+    "name": "Milk Steaming Quiz",
+    "subtitle": "Proteins, temperature bands, microfoam & alt milks",
+    "level": "Intermediate",
+    "icon": "water_drop"
+  },
+  {
+    "id": "latte_art",
+    "name": "Latte Art Quiz",
+    "subtitle": "Pouring angles, flow speed, Heart, Tulip, Rosetta & Swan",
+    "level": "Intermediate",
+    "icon": "favorite"
+  },
+  {
+    "id": "coffee_recipes",
+    "name": "Coffee Recipes Quiz",
+    "subtitle": "Standardized café recipes, dosing & serving rules",
+    "level": "Beginner",
+    "icon": "menu_book"
+  },
+  {
+    "id": "brewing_methods",
+    "name": "Brewing Methods Quiz",
+    "subtitle": "V60, Chemex, French Press, AeroPress, Moka & Cold Brew",
+    "level": "Intermediate",
+    "icon": "filter_alt"
+  },
+  {
+    "id": "coffee_troubleshooting",
+    "name": "Coffee Troubleshooting Quiz",
+    "subtitle": "Diagnosing sour, bitter, channeling & water issues",
+    "level": "Advanced",
+    "icon": "build"
+  },
+  {
+    "id": "cafe_operations",
+    "name": "Café Operations Quiz",
+    "subtitle": "Opening/closing, hygiene, FIFO, workflow & service",
+    "level": "Professional",
+    "icon": "storefront"
+  },
+  {
+    "id": "random_mixed",
+    "name": "Random Mixed Quiz",
+    "subtitle": "Surprise blend of questions across every barista skill",
+    "level": "All Levels",
+    "icon": "shuffle"
+  }
+]

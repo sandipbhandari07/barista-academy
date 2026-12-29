@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bgWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E8"/>
+      <stop offset="100%" stop-color="#E7D3BC"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C3828"/>
+      <stop offset="100%" stop-color="#2A1710"/>
+    </linearGradient>
+    <radialGradient id="cremaGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D99B52"/>
+      <stop offset="65%" stop-color="#A66A38"/>
+      <stop offset="100%" stop-color="#6F4324"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6D3CE"/>
+      <stop offset="40%" stop-color="#F5F3F0"/>
+      <stop offset="75%" stop-color="#AFA9A2"/>
+      <stop offset="100%" stop-color="#8A847D"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D8E2E6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B4B2A"/>
+      <stop offset="50%" stop-color="#5A3319"/>
+      <stop offset="100%" stop-color="#3B2010"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="18" fill="url(#bgWarm)"/>
+  
+  <path d="M98 54 L222 54 L210 162 L110 162 Z" fill="#2B221E"/>
+  <ellipse cx="160" cy="54" rx="62" ry="14" fill="#453731"/>
+  <line x1="102" y1="54" x2="218" y2="54" stroke="#171311" stroke-width="12" stroke-linecap="round"/>
+  <line x1="106" y1="54" x2="214" y2="54" stroke="#C68B59" stroke-width="3" stroke-linecap="round"/>
+
+</svg>

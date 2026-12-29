@@ -1,0 +1,4557 @@
+[
+  {
+    "id": "rec_v60",
+    "number": 1,
+    "name": "V60 Pour-Over",
+    "category": "Freshly Brewed",
+    "subtitle": "3 Pours | 85–90 °C Water",
+    "prepTime": "3–3:30 min",
+    "cupSize": "320 ml (8 oz TA)",
+    "servingStandard": "Rock glass with pre-heated glass server",
+    "espressoDose": "20 g filter coffee",
+    "espressoYield": "320 ml brew",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:16",
+    "image": "assets/images/brewing_methods.jpg",
+    "vessel": "server",
+    "layers": [
+      {
+        "label": "Clarity Filter Coffee",
+        "color": "#5B2C16",
+        "ratio": 0.9
+      }
+    ],
+    "ingredients": [
+      "Coffee: 20 g (medium-coarse grind)",
+      "Hot water: 320 ml (1:16 ratio)",
+      "Water temperature: 85–90 °C"
+    ],
+    "equipment": [
+      "V60 dripper",
+      "V60 paper filter",
+      "Gooseneck kettle",
+      "Precision scale",
+      "Glass server",
+      "Rock glass"
+    ],
+    "steps": [
+      "Pre-heat the V60 server and place a folded paper filter inside the V60 dripper.",
+      "Pour hot water through the filter to rinse away papery taste and warm the dripper; discard rinse water.",
+      "Weigh 20 g of medium-coarse ground coffee and level the bed inside the dripper.",
+      "First Pour (Bloom): Pour 60 ml water (dose × 3) saturating all grounds evenly and bloom for 45 seconds.",
+      "Second Pour: Pour 130 ml in slow concentric circles between 0:45 and 1:35 min.",
+      "Third Pour: Pour the remaining 130 ml for a total target brew time of 3:00–3:30 min.",
+      "Swirl server gently and serve alongside a rock glass."
+    ],
+    "baristaNotes": [
+      "For takeaway, pour extracted coffee into an 8 oz takeaway cup.",
+      "Offer optional ice or chilled milk on the side if requested.",
+      "Starting guideline: adjust grind slightly finer if brew finishes under 2:45 or coarser if over 3:45."
+    ],
+    "variations": [
+      "Japanese Iced V60 (replace 40% water with ice in server)",
+      "1:15 ratio for heavier body"
+    ],
+    "commonMistakes": [
+      "Not rinsing paper filter",
+      "Pouring directly onto filter walls causing bypass",
+      "Skipping the 45-second bloom"
+    ],
+    "scalableBase": [
+      {
+        "name": "Medium-coarse coffee",
+        "amount": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Hot water (85–90 °C)",
+        "amount": 320,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_aeropress",
+    "number": 2,
+    "name": "AeroPress (Inverted)",
+    "category": "Freshly Brewed",
+    "subtitle": "Inverted Immersion | 2 Pours",
+    "prepTime": "3–3:30 min",
+    "cupSize": "280 ml (8 oz TA)",
+    "servingStandard": "Rock glass with pre-heated server",
+    "espressoDose": "20 g filter coffee",
+    "espressoYield": "280 ml brew",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:14",
+    "image": "assets/images/brewing_methods.jpg",
+    "vessel": "server",
+    "layers": [
+      {
+        "label": "Clean Full-Bodied Brew",
+        "color": "#4E2614",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Coffee: 20 g (medium-coarse grind)",
+      "Hot water: 280 ml (1:14 ratio)"
+    ],
+    "equipment": [
+      "AeroPress",
+      "Paper filter",
+      "Gooseneck kettle",
+      "Precision scale",
+      "Paddle stirrer",
+      "Server"
+    ],
+    "steps": [
+      "Pre-heat the server/decanter and rinse the AeroPress paper filter inside the filter cap.",
+      "Assemble the plunger and chamber upside-down (Inverted method) and dose 20 g medium-coarse coffee.",
+      "Pour 60 ml hot water (dose × 3) to bloom for 45 seconds and gently stir.",
+      "Pour the remaining 220 ml of water to reach 1:14 ratio and steep until 2:15.",
+      "Screw on the rinsed filter cap securely, carefully invert onto the pre-heated server, and press gently for 30–40 seconds.",
+      "Transfer to server and serve with a rock glass."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in an 8 oz cup.",
+      "Stop pressing as soon as you hear a hiss to avoid bitter over-extracted oils."
+    ],
+    "variations": [
+      "Standard upright method",
+      "Bypass Americano-style concentrate (1:8 + hot water)"
+    ],
+    "commonMistakes": [
+      "Pressing too hard and fast causing bitter channeling",
+      "Unstable seal when flipping inverted chamber"
+    ],
+    "scalableBase": [
+      {
+        "name": "Medium-coarse coffee",
+        "amount": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Hot water",
+        "amount": 280,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_french_press",
+    "number": 3,
+    "name": "French Press",
+    "category": "Freshly Brewed",
+    "subtitle": "Full Immersion | 2 Pours",
+    "prepTime": "3–4 min",
+    "cupSize": "280–350 ml (8 oz TA)",
+    "servingStandard": "French press or server with rock glass",
+    "espressoDose": "20–25 g coarse coffee",
+    "espressoYield": "280–350 ml brew",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:14",
+    "image": "assets/images/brewing_methods.jpg",
+    "vessel": "server",
+    "layers": [
+      {
+        "label": "Rich Immersion Coffee",
+        "color": "#3F1E10",
+        "ratio": 0.9
+      }
+    ],
+    "ingredients": [
+      "Coffee: 20–25 g (medium-coarse to coarse grind)",
+      "Hot water: 1:14 ratio (280–350 ml)"
+    ],
+    "equipment": [
+      "French Press",
+      "Gooseneck kettle",
+      "Precision scale",
+      "Spoon",
+      "Server & rock glass"
+    ],
+    "steps": [
+      "Pre-heat the French press carafe with hot water and discard.",
+      "Weigh 20–25 g of medium-coarse ground coffee and place it inside the carafe.",
+      "Bloom with 3× coffee weight in hot water for 45 seconds and stir gently to break dry pockets.",
+      "Pour the remaining hot water according to the 1:14 brew ratio.",
+      "Steep undisturbed until 3:30–4:00 min, skim surface crust if desired, and gently press the mesh plunger.",
+      "Decant promptly into a server to stop extraction and serve with a rock glass."
+    ],
+    "baristaNotes": [
+      "Decanting immediately prevents ongoing steeping and muddy bitterness.",
+      "Note: original manual lists 20 g in ingredients and 25 g in step 2; keep 1:14 ratio consistent."
+    ],
+    "variations": [
+      "Hoffmann 9-minute silt-settled method",
+      "Coarser 1:15 clean cup"
+    ],
+    "commonMistakes": [
+      "Grinding too fine causing heavy sludge",
+      "Leaving brewed coffee sitting on grounds in the carafe"
+    ],
+    "scalableBase": [
+      {
+        "name": "Coarse coffee",
+        "amount": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Hot water",
+        "amount": 280,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_americano",
+    "number": 4,
+    "name": "Café Americano",
+    "category": "Espresso Classics",
+    "subtitle": "Doppio over 180 ml Hot Water",
+    "prepTime": "3 min",
+    "cupSize": "8 oz Short / 8 oz TA",
+    "servingStandard": "Short size cup, saucer & spoon",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml doppio",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:4.5 espresso:water",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Hot Water + Espresso",
+        "color": "#381B0F",
+        "ratio": 0.85
+      },
+      {
+        "label": "Thin Crema",
+        "color": "#B67A45",
+        "ratio": 0.15
+      }
+    ],
+    "ingredients": [
+      "Doppio (double shot espresso: 16–18 g in → 40–45 ml out)",
+      "Hot water: 180 ml (88–95 °C)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Grinder",
+      "Tamper & distributor",
+      "Short cup, saucer, teaspoon, wooden tray"
+    ],
+    "steps": [
+      "Pre-heat a short size cup (8 oz) and pour in 180 ml of hot water from the hot water tap.",
+      "Extract a fresh doppio directly on top of the hot water to preserve golden crema.",
+      "Serve with saucer and teaspoon on the right-hand side."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve Café Americano in an 8 oz takeaway cup.",
+      "Extracting espresso on top of water preserves aromatic crema (also known as Long Black style)."
+    ],
+    "variations": [
+      "Short Americano (120 ml water)",
+      "White Americano (dash of steamed milk)"
+    ],
+    "commonMistakes": [
+      "Using boiling 100 °C water which scorches delicate aromatics",
+      "Overfilling cup leaving no room for crema"
+    ],
+    "scalableBase": [
+      {
+        "name": "Doppio espresso",
+        "amount": 42,
+        "unit": "ml"
+      },
+      {
+        "name": "Hot water",
+        "amount": 180,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_americano_royale",
+    "number": 5,
+    "name": "Americano Royale",
+    "category": "Espresso Classics",
+    "subtitle": "Signature Almond & Whipped Cream",
+    "prepTime": "3 min",
+    "cupSize": "8 oz Short Cup",
+    "servingStandard": "Short size cup, saucer & spoon",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Signature",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Almond Syrup",
+        "color": "#D6A77A",
+        "ratio": 0.12
+      },
+      {
+        "label": "Americano Base",
+        "color": "#3C1E11",
+        "ratio": 0.63
+      },
+      {
+        "label": "Whipped Cream & Almond",
+        "color": "#FFFDF9",
+        "ratio": 0.25
+      }
+    ],
+    "ingredients": [
+      "Hot water: 150 ml",
+      "Almond syrup: 20 ml (double pump)",
+      "Espresso: single shot (25–30 ml)",
+      "Whipped cream: 30 g",
+      "Crushed roasted almond: 2 g"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Grinder",
+      "Tamper",
+      "Cream dispenser",
+      "Short cup, saucer & spoon"
+    ],
+    "steps": [
+      "Take a pre-heated short size cup and add 150 ml of hot water.",
+      "Pump 20 ml (double pump) of almond syrup into the hot water and stir lightly.",
+      "Extract a single shot of espresso directly on top.",
+      "Crown with 30 g of fresh whipped cream and garnish with 2 g of crushed almonds."
+    ],
+    "baristaNotes": [
+      "Signature specialty beverage featured in the Himalayan Java manual."
+    ],
+    "variations": [
+      "Hazelnut Royale",
+      "Doppio Royale for stronger espresso kick"
+    ],
+    "commonMistakes": [
+      "Adding whipped cream over boiling-hot surface without leaving 1.5 cm headspace"
+    ],
+    "scalableBase": [
+      {
+        "name": "Hot water",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Almond syrup",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Whipped cream",
+        "amount": 30,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_lungo",
+    "number": 6,
+    "name": "Café Lungo",
+    "category": "Espresso Classics",
+    "subtitle": "Long Extraction | 1:3.3 Ratio",
+    "prepTime": "3 min",
+    "cupSize": "Short cup / 8 oz TA",
+    "servingStandard": "Short size cup, saucer & spoon",
+    "espressoDose": "16–18 g",
+    "espressoYield": "55–60 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:3.3",
+    "image": "assets/images/espresso_extraction.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Lungo Extraction",
+        "color": "#4B2616",
+        "ratio": 0.8
+      },
+      {
+        "label": "Light Golden Crema",
+        "color": "#D19B62",
+        "ratio": 0.2
+      }
+    ],
+    "ingredients": [
+      "Ground coffee: 16–18 g",
+      "Lungo yield: 55–60 ml (1:3.3 ratio)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Grinder",
+      "Tamper & distributor",
+      "Short cup, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a short size cup.",
+      "Dose 16–18 g coffee (slightly coarser than standard espresso if dedicated grinder is available).",
+      "Extract directly into the cup to a yield of 55–60 ml (1:3.3 ratio).",
+      "Serve promptly with saucer and spoon."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in an 8 oz cup.",
+      "Lungo Reference: 17 g dose → 56 ml yield | 18 g dose → 60 ml yield."
+    ],
+    "variations": [
+      "Single Lungo (9–10 g → 30–33 ml)"
+    ],
+    "commonMistakes": [
+      "Pulling too long on a very fine grind leading to harsh, astringent bitterness"
+    ],
+    "scalableBase": [
+      {
+        "name": "Ground coffee",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Lungo yield",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_con_panna",
+    "number": 7,
+    "name": "Espresso Con Panna",
+    "category": "Espresso Classics",
+    "subtitle": "Espresso with Whipped Cream",
+    "prepTime": "3 min",
+    "cupSize": "Demitasse Cup",
+    "servingStandard": "Demitasse cup, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:2.5",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "demitasse",
+    "layers": [
+      {
+        "label": "Espresso",
+        "color": "#36190D",
+        "ratio": 0.65
+      },
+      {
+        "label": "Whipped Cream",
+        "color": "#FFFDF8",
+        "ratio": 0.35
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (25–30 ml)",
+      "Whipped cream: 10 g"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Grinder",
+      "Tamper",
+      "Cream dispenser",
+      "Demitasse cup & saucer"
+    ],
+    "steps": [
+      "Extract a fresh single shot of espresso into a pre-heated demitasse cup.",
+      "Pipe 10 g of chilled whipped cream gently onto the crema.",
+      "Serve immediately so the cold cream slowly melts into hot espresso."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Doppio Con Panna",
+      "Cocoa-dusted Con Panna"
+    ],
+    "commonMistakes": [
+      "Overloading whipped cream until it overflows the demitasse"
+    ],
+    "scalableBase": [
+      {
+        "name": "Espresso",
+        "amount": 28,
+        "unit": "ml"
+      },
+      {
+        "name": "Whipped cream",
+        "amount": 10,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_affogato",
+    "number": 8,
+    "name": "Espresso Affogato",
+    "category": "Espresso Classics",
+    "subtitle": "Hot Espresso Drowning Vanilla Gelato",
+    "prepTime": "3 min",
+    "cupSize": "Ice Cream Bowl / Martini Glass",
+    "servingStandard": "Ice cream bowl or Martini glass, spoon & wooden tray",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Dessert",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "bowl",
+    "layers": [
+      {
+        "label": "Espresso Pool",
+        "color": "#452112",
+        "ratio": 0.35
+      },
+      {
+        "label": "Vanilla Ice Cream",
+        "color": "#FAF1DF",
+        "ratio": 0.65
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (25–30 ml)",
+      "Vanilla ice cream / gelato: 1 scoop (80–90 g)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Grinder",
+      "Ice-cream scooper",
+      "Martini glass / bowl",
+      "Demitasse cup"
+    ],
+    "steps": [
+      "Chill the serving glass/bowl and scoop 80–90 g of firm vanilla ice cream inside.",
+      "Pull a hot single shot of espresso and pour directly over the top of the ice cream.",
+      "Serve immediately with a dessert spoon on a wooden tray."
+    ],
+    "baristaNotes": [
+      "Serve espresso on the side in a demitasse cup if the guest prefers to pour it themselves."
+    ],
+    "variations": [
+      "Doppio Affogato",
+      "Crushed hazelnut or biscotti garnish"
+    ],
+    "commonMistakes": [
+      "Using melted ice cream or letting espresso cool before pouring"
+    ],
+    "scalableBase": [
+      {
+        "name": "Vanilla ice cream",
+        "amount": 85,
+        "unit": "g"
+      },
+      {
+        "name": "Hot espresso",
+        "amount": 28,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_macchiato",
+    "number": 9,
+    "name": "Espresso Macchiato",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Espresso Marked with Velvety Foam",
+    "prepTime": "3 min",
+    "cupSize": "Demitasse Cup (3 oz)",
+    "servingStandard": "Demitasse cup, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "15 ml foam",
+    "milkTemperature": "55–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "demitasse",
+    "layers": [
+      {
+        "label": "Espresso",
+        "color": "#34180C",
+        "ratio": 0.72
+      },
+      {
+        "label": "Microfoam Mark",
+        "color": "#FFFBF4",
+        "ratio": 0.28
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (25–30 ml)",
+      "Chilled milk: steamed to yield 15 ml (3 tsp) glossy microfoam"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Steam wand & pitcher",
+      "Demitasse cup, saucer & spoon"
+    ],
+    "steps": [
+      "Extract a single shot of espresso into a pre-heated demitasse cup.",
+      "Steam fresh chilled milk to create velvety, shiny microfoam.",
+      "Spoon 3 teaspoons (15 ml) of glossy microfoam onto the center of the espresso crema."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Double Macchiato",
+      "Traditional free-pour mini dot"
+    ],
+    "commonMistakes": [
+      "Using dry, stiff, bubbly foam instead of glossy wet microfoam"
+    ],
+    "scalableBase": [
+      {
+        "name": "Espresso",
+        "amount": 28,
+        "unit": "ml"
+      },
+      {
+        "name": "Microfoam",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_caramel_macchiato",
+    "number": 10,
+    "name": "Caramel Macchiato",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Caramel Base + 25% Foam + Crosshatch Drizzle",
+    "prepTime": "3 min",
+    "cupSize": "8 oz Short Cup",
+    "servingStandard": "Short size cup, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "55–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/latte_art_gallery.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Caramel + Espresso",
+        "color": "#6B381B",
+        "ratio": 0.25
+      },
+      {
+        "label": "Steamed Milk",
+        "color": "#F5E9D6",
+        "ratio": 0.5
+      },
+      {
+        "label": "Foam + Caramel Etching",
+        "color": "#E6B67A",
+        "ratio": 0.25
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot",
+      "Caramel sauce: 15 ml (+ 3–5 ml for drizzle)",
+      "Fresh chilled milk: 150 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Etching pen",
+      "Short cup, saucer & spoon"
+    ],
+    "steps": [
+      "Add 15 ml caramel sauce into a pre-heated short size cup.",
+      "Extract a single shot of espresso directly into the cup and stir to blend with caramel.",
+      "Steam 150 ml chilled milk to 55–65 °C achieving 25% silky microfoam.",
+      "Pour steamed milk smoothly into the espresso-caramel base.",
+      "Drizzle 3–5 ml caramel sauce on top in a crosshatch and etch with an etching pen."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Upside-down layered macchiato (shot poured through foam)",
+      "Salted caramel macchiato"
+    ],
+    "commonMistakes": [
+      "Not dissolving caramel sauce in hot espresso so it pools at the bottom"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Caramel sauce",
+        "amount": 18,
+        "unit": "ml"
+      },
+      {
+        "name": "Espresso",
+        "amount": 28,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_cappuccino",
+    "number": 11,
+    "name": "Regular Cappuccino",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Classic Balanced 50% Milk / 50% Foam",
+    "prepTime": "3 min",
+    "cupSize": "8 oz Short / 8 oz TA",
+    "servingStandard": "Short size cup (8 oz), spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "150–160 ml",
+    "milkTemperature": "55–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Espresso",
+        "color": "#4A2511",
+        "ratio": 0.22
+      },
+      {
+        "label": "Steamed Milk",
+        "color": "#EFE0C9",
+        "ratio": 0.39
+      },
+      {
+        "label": "Rich Microfoam",
+        "color": "#FFFDF9",
+        "ratio": 0.39
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (or doppio in specialty cafés)",
+      "Fresh chilled milk: 150–160 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Thermometer",
+      "8 oz ceramic cup, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat an 8 oz ceramic cup and extract a fresh single shot of espresso.",
+      "Pour 150–160 ml of fresh chilled milk into a chilled stainless pitcher.",
+      "Purge steam wand, stretch milk for 4–5 seconds for rich microfoam, then roll in a vortex to 55–65 °C.",
+      "Pour cleanly into the center of the espresso achieving a velvety 50% milk / 50% microfoam dome."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in an 8 oz takeaway cup.",
+      "Classic third-wave cappuccinos use wet glossy microfoam rather than dry meringue foam."
+    ],
+    "variations": [
+      "Dry Cappuccino (extra foam)",
+      "Wet Cappuccino (less foam)",
+      "Double-shot Specialty Cappuccino (6 oz)"
+    ],
+    "commonMistakes": [
+      "Overheating milk past 70 °C destroying natural sweetness",
+      "Large soapy bubbles from poor vortex integration"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 155,
+        "unit": "ml"
+      },
+      {
+        "name": "Espresso",
+        "amount": 28,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_aus_cappuccino",
+    "number": 12,
+    "name": "Australian Style Cappuccino",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "25–30% Microfoam + 4 g Cocoa Dusting",
+    "prepTime": "3 min",
+    "cupSize": "8 oz Short / 8 oz TA",
+    "servingStandard": "Short size cup, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "150–160 ml",
+    "milkTemperature": "55–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Espresso",
+        "color": "#4A2511",
+        "ratio": 0.22
+      },
+      {
+        "label": "Silky Milk",
+        "color": "#F3E5D0",
+        "ratio": 0.5
+      },
+      {
+        "label": "Microfoam + Cocoa",
+        "color": "#8B5A3C",
+        "ratio": 0.28
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot",
+      "Fresh chilled milk: 150–160 ml",
+      "Cocoa powder: 4 g"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Cocoa shaker",
+      "8 oz cup, saucer & spoon"
+    ],
+    "steps": [
+      "Extract a fresh single shot of espresso into a pre-heated short size cup.",
+      "Steam 150–160 ml chilled milk to 55–65 °C with 25–30% silky microfoam.",
+      "Pour smoothly into the espresso to form a tight microfoam crown.",
+      "Dust 4 g of fine cocoa powder evenly across the surface."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in an 8 oz takeaway cup.",
+      "Some Australian baristas dust cocoa onto the crema before pouring for dramatic contrast."
+    ],
+    "variations": [
+      "Double-shot Australian Cap",
+      "Cinnamon-cocoa blend dusting"
+    ],
+    "commonMistakes": [
+      "Clumpy cocoa from moisture in the shaker"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 155,
+        "unit": "ml"
+      },
+      {
+        "name": "Cocoa powder",
+        "amount": 4,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_latte",
+    "number": 13,
+    "name": "Café Latte",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Silky Milk + 1 cm (25%) Microfoam | 65 °C",
+    "prepTime": "3 min",
+    "cupSize": "8–10 oz Short / 12 oz TA",
+    "servingStandard": "Short size cup, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "180–200 ml",
+    "milkTemperature": "65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/latte_art_gallery.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Espresso",
+        "color": "#5C321C",
+        "ratio": 0.16
+      },
+      {
+        "label": "Silky Steamed Milk",
+        "color": "#F4E7D4",
+        "ratio": 0.62
+      },
+      {
+        "label": "1 cm Microfoam",
+        "color": "#FFFDF9",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (or doppio for 12 oz)",
+      "Fresh chilled milk: 180–200 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Short cup / 12 oz cup, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a short ceramic cup and extract a single shot of espresso.",
+      "Pour 180–200 ml of fresh chilled milk into a clean pitcher.",
+      "Steam gently (2–3 s stretch) and swirl vigorously up to 65 °C for paint-like glossy milk.",
+      "Pour steadily to integrate espresso and finish with latte art and a 1 cm (25%) microfoam cap."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve Café Latte in a 12 oz takeaway cup."
+    ],
+    "variations": [
+      "Vanilla Latte",
+      "Oat Milk Latte",
+      "Double-shot Latte"
+    ],
+    "commonMistakes": [
+      "Over-stretching milk into thick cappuccino foam",
+      "Pouring too slowly so milk separates before art"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 190,
+        "unit": "ml"
+      },
+      {
+        "name": "Espresso",
+        "amount": 28,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_flat_white",
+    "number": 14,
+    "name": "Flat White",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Double Espresso + 15% Thin Silky Microfoam",
+    "prepTime": "3 min",
+    "cupSize": "6–8 oz Short / 8 oz TA",
+    "servingStandard": "Short size cup, spoon & saucer",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "170–180 ml",
+    "milkTemperature": "65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/latte_art_gallery.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Double Espresso",
+        "color": "#452110",
+        "ratio": 0.25
+      },
+      {
+        "label": "Velvety Milk",
+        "color": "#F3E4CE",
+        "ratio": 0.6
+      },
+      {
+        "label": "15% Glossy Microfoam",
+        "color": "#FFFDF9",
+        "ratio": 0.15
+      }
+    ],
+    "ingredients": [
+      "Double shot of espresso (Doppio)",
+      "Fresh chilled milk: 170–180 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Short cup, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a short cup and pull a balanced double shot of espresso.",
+      "Pour 170–180 ml fresh milk into a chilled pitcher.",
+      "Minimal stretch (1–2 seconds) followed by strong vortex rolling up to 65 °C.",
+      "Pour close to the surface to create thin, glossy microfoam (15% — noticeably thinner than a Latte) with crisp latte art."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve Flat White in an 8 oz takeaway cup.",
+      "Stronger espresso-forward balance than a Café Latte."
+    ],
+    "variations": [
+      "Ristretto Flat White (Melbourne style)",
+      "Oat Flat White"
+    ],
+    "commonMistakes": [
+      "Adding too much air so it becomes a latte or cappuccino"
+    ],
+    "scalableBase": [
+      {
+        "name": "Double espresso",
+        "amount": 42,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 175,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_piccolo",
+    "number": 15,
+    "name": "Piccolo Latte",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Single Espresso + 90 ml Velvety Microfoam",
+    "prepTime": "3 min",
+    "cupSize": "Demitasse / 4 oz Glass",
+    "servingStandard": "Demitasse cup, spoon & wooden tray",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "90 ml",
+    "milkTemperature": "55–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "demitasse",
+    "layers": [
+      {
+        "label": "Single Espresso",
+        "color": "#421F0F",
+        "ratio": 0.3
+      },
+      {
+        "label": "Silky Milk",
+        "color": "#F4E6D2",
+        "ratio": 0.55
+      },
+      {
+        "label": "Microfoam",
+        "color": "#FFFDF9",
+        "ratio": 0.15
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (25–30 ml)",
+      "Fresh chilled milk: 90 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Small 12 oz milk pitcher",
+      "Demitasse cup/glass, spoon & wooden tray"
+    ],
+    "steps": [
+      "Extract a single shot of espresso (or ristretto) into a pre-heated demitasse/piccolo glass.",
+      "Steam 90 ml chilled milk in a small pitcher to 55–65 °C for ultra-silky microfoam.",
+      "Pour neatly with delicate micro-heart or tulip art."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Ristretto Piccolo"
+    ],
+    "commonMistakes": [
+      "Using an oversized 20 oz pitcher for 90 ml milk (impossible to form a proper vortex)"
+    ],
+    "scalableBase": [
+      {
+        "name": "Single espresso",
+        "amount": 28,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 90,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_honey_latte",
+    "number": 16,
+    "name": "Honey Latte",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Layered Irish Glass | 70–75 °C",
+    "prepTime": "3 min",
+    "cupSize": "Irish Glass / 12 oz TA",
+    "servingStandard": "Irish glass, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "120–130 ml",
+    "milkTemperature": "70–75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "tall_glass",
+    "layers": [
+      {
+        "label": "Golden Honey",
+        "color": "#D9942A",
+        "ratio": 0.14
+      },
+      {
+        "label": "Hot Steamed Milk",
+        "color": "#F6EBDC",
+        "ratio": 0.42
+      },
+      {
+        "label": "Espresso Layer",
+        "color": "#4F2714",
+        "ratio": 0.22
+      },
+      {
+        "label": "Whipped Cream & Cinnamon",
+        "color": "#FFFDF9",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Honey: 15 ml",
+      "Espresso: single shot",
+      "Fresh milk: 120–130 ml",
+      "Whipped cream: 30 g",
+      "Cinnamon powder: 1 pinch"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher & thermometer",
+      "Irish glass",
+      "Cream dispenser",
+      "Spoon & saucer"
+    ],
+    "steps": [
+      "Warm an Irish glass and pour 15 ml of natural honey directly into the base.",
+      "Steam 120–130 ml fresh milk up to 70–75 °C.",
+      "Pour steamed milk to fill 80% of the glass, preserving the honey layer below.",
+      "Pour a freshly extracted shot of espresso gently over the back of a spoon to create a distinct floating coffee layer.",
+      "Top with 30 g whipped cream and dust with a pinch of cinnamon."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in a 12 oz cup with the standard recipe."
+    ],
+    "variations": [
+      "Doppio Honey Latte",
+      "Oat Honey Latte"
+    ],
+    "commonMistakes": [
+      "Pouring espresso too fast so layers collapse into a single brown color"
+    ],
+    "scalableBase": [
+      {
+        "name": "Honey",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 130,
+        "unit": "ml"
+      },
+      {
+        "name": "Whipped cream",
+        "amount": 30,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_java_mocha",
+    "number": 17,
+    "name": "Java's Café Mocha",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Real Grated Dark Chocolate + Doppio | 75 °C",
+    "prepTime": "3 min",
+    "cupSize": "Java Mug (10–12 oz)",
+    "servingStandard": "Java Mug, spoon & saucer",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Doppio + Melted Dark Chocolate Milk",
+        "color": "#4F2A1B",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Marshmallows",
+        "color": "#FFFBF4",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Dark chocolate compound (grated): 30 g (+ 2 g garnish)",
+      "Doppio (double espresso)",
+      "Fresh milk: 150 ml",
+      "Whipped cream: 30 g",
+      "Marshmallows: 3 pcs",
+      "Chocolate sauce drizzle"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Cream dispenser",
+      "Java mug, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a Java mug and extract a fresh doppio.",
+      "Place 30 g grated dark chocolate compound and 150 ml milk into a steaming pitcher.",
+      "Steam the milk and chocolate together up to 75 °C until completely melted and silky.",
+      "Pour into the mug up to 1 inch below the rim.",
+      "Top with 30 g whipped cream, chocolate drizzle, 2 g grated chocolate, and 3 marshmallows."
+    ],
+    "baristaNotes": [
+      "Immediately purge and thoroughly wipe the steam wand after steaming chocolate milk!"
+    ],
+    "variations": [
+      "White Chocolate Mocha",
+      "No-whip artisanal latte-art mocha"
+    ],
+    "commonMistakes": [
+      "Not purging steam wand immediately after steaming chocolate",
+      "Under-steaming so chocolate chunks remain unmelted"
+    ],
+    "scalableBase": [
+      {
+        "name": "Grated dark chocolate",
+        "amount": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Whipped cream",
+        "amount": 30,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_mocha_madness",
+    "number": 18,
+    "name": "Mocha Madness",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Dark Chocolate + Caramel + Doppio | 75 °C",
+    "prepTime": "3 min",
+    "cupSize": "Java Mug",
+    "servingStandard": "Java Mug, spoon & saucer",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Caramel Chocolate Espresso Milk",
+        "color": "#5C311D",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Dual Drizzle",
+        "color": "#FAF2E4",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Grated dark chocolate compound: 15 g",
+      "Caramel sauce: 15 ml (15 g)",
+      "Doppio",
+      "Fresh milk: 150 ml",
+      "Whipped cream: 30 g",
+      "Marshmallows: 3 pcs",
+      "Chocolate & caramel drizzle"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Cream dispenser",
+      "Java mug, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a Java mug and extract a doppio.",
+      "Combine 15 g grated dark chocolate, 15 ml caramel sauce, and 150 ml milk in a steaming pitcher.",
+      "Steam mixture together smoothly to 75 °C.",
+      "Pour into mug up to 1 inch below the rim.",
+      "Top with 30 g whipped cream, dual chocolate & caramel drizzle, and 3 marshmallows."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Salted Caramel Mocha Madness"
+    ],
+    "commonMistakes": [
+      "Forgetting to purge steam wand after steaming syrups and chocolate"
+    ],
+    "scalableBase": [
+      {
+        "name": "Dark chocolate",
+        "amount": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Caramel sauce",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_double_grande_latte",
+    "number": 19,
+    "name": "Double Grande Latte",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Doppio + 250 ml Silky Milk | 16 oz",
+    "prepTime": "3 min",
+    "cupSize": "16 oz TA / Dine-In",
+    "servingStandard": "16 oz takeaway cup (or 16 oz dine-in mug)",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "250 ml",
+    "milkTemperature": "55–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/latte_art_gallery.jpg",
+    "vessel": "tall_cup",
+    "layers": [
+      {
+        "label": "Doppio",
+        "color": "#4F2612",
+        "ratio": 0.16
+      },
+      {
+        "label": "Steamed Milk",
+        "color": "#F4E6D2",
+        "ratio": 0.68
+      },
+      {
+        "label": "Silky Microfoam",
+        "color": "#FFFDF9",
+        "ratio": 0.16
+      }
+    ],
+    "ingredients": [
+      "Fresh chilled milk: 250 ml",
+      "Doppio (double espresso)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Large 20 oz pitcher",
+      "16 oz cup"
+    ],
+    "steps": [
+      "Pour 250 ml chilled milk into a 20 oz pitcher and steam to 55–65 °C for velvety microfoam.",
+      "Extract a fresh doppio into a 16 oz cup.",
+      "Pour steamed milk cleanly over the doppio finishing with latte art."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Flavored Double Grande (add 20 ml vanilla/hazelnut/caramel syrup)"
+    ],
+    "commonMistakes": [
+      "Pulling only a single shot for a 16 oz cup leaving it tasting solely of warm milk"
+    ],
+    "scalableBase": [
+      {
+        "name": "Doppio espresso",
+        "amount": 42,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 250,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_double_grande_mocha",
+    "number": 20,
+    "name": "Double Grande Mocha",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "50 g Dark Chocolate + Doppio | 16 oz",
+    "prepTime": "3 min",
+    "cupSize": "16 oz TA / Dine-In",
+    "servingStandard": "16 oz takeaway cup (or dine-in cup)",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "225 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "tall_cup",
+    "layers": [
+      {
+        "label": "Rich Chocolate Doppio",
+        "color": "#4B2618",
+        "ratio": 0.78
+      },
+      {
+        "label": "Whipped Cream & Drizzle",
+        "color": "#FFFBF5",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Dark chocolate compound: 50 g",
+      "Fresh chilled milk: 225 ml",
+      "Doppio",
+      "Whipped cream: 30 g",
+      "Chocolate sauce: 5 ml drizzle"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "20 oz pitcher",
+      "Cream dispenser",
+      "16 oz cup"
+    ],
+    "steps": [
+      "Extract a doppio into a 16 oz cup.",
+      "Add 50 g grated dark chocolate compound and 225 ml chilled milk into a pitcher and steam to 75 °C.",
+      "Pour mixture into the cup up to 1 inch below the rim.",
+      "Top with 30 g whipped cream and 5 ml chocolate drizzle."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Peppermint Grande Mocha",
+      "Extra shot Triple Grande Mocha"
+    ],
+    "commonMistakes": [
+      "Not leaving 1 inch headspace for whipped cream under a takeaway lid"
+    ],
+    "scalableBase": [
+      {
+        "name": "Dark chocolate",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 225,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_cortado",
+    "number": 21,
+    "name": "Cortado",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Double Espresso Cut with 60 ml Silky Milk",
+    "prepTime": "3 min",
+    "cupSize": "5 oz Cup / 8 oz TA",
+    "servingStandard": "Short size 5 oz cup or Gibraltar glass, spoon & saucer",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "60 ml",
+    "milkTemperature": "65–70 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "demitasse",
+    "layers": [
+      {
+        "label": "Double Espresso",
+        "color": "#3C1B0D",
+        "ratio": 0.45
+      },
+      {
+        "label": "Warm Silky Milk",
+        "color": "#F1E1C8",
+        "ratio": 0.45
+      },
+      {
+        "label": "Thin Foam",
+        "color": "#FFFDF9",
+        "ratio": 0.1
+      }
+    ],
+    "ingredients": [
+      "Double shot of espresso (40–45 ml)",
+      "Fresh chilled milk: 60 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Small pitcher",
+      "Thermometer",
+      "5 oz glass/cup, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a 5 oz cup or Gibraltar glass.",
+      "Extract a rich double shot of espresso into the cup.",
+      "Steam 60 ml fresh milk cleanly to 65–70 °C (minimal foam, silky microfoam).",
+      "Pour evenly to cut espresso acidity while keeping intense roasted sweetness."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in an 8 oz cup (fills partially to maintain authentic ratio)."
+    ],
+    "variations": [
+      "Gibraltar",
+      "Cinnamon Cortado"
+    ],
+    "commonMistakes": [
+      "Over-foaming milk — a cortado should have very thin microfoam"
+    ],
+    "scalableBase": [
+      {
+        "name": "Double espresso",
+        "amount": 42,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_honey_cinnamon_latte",
+    "number": 22,
+    "name": "Honey Cinnamon Latte",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Honey & Cinnamon Rim-Coated Rock Glass",
+    "prepTime": "3 min",
+    "cupSize": "Rock Glass",
+    "servingStandard": "Rock glass, spoon & wooden tray",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "180 ml",
+    "milkTemperature": "60–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "tall_glass",
+    "layers": [
+      {
+        "label": "Honey + Doppio",
+        "color": "#5E2F16",
+        "ratio": 0.26
+      },
+      {
+        "label": "Steamed Milk",
+        "color": "#F4E5CE",
+        "ratio": 0.56
+      },
+      {
+        "label": "Cinnamon Foam",
+        "color": "#D6A87C",
+        "ratio": 0.18
+      }
+    ],
+    "ingredients": [
+      "Fresh milk: 180 ml",
+      "Doppio",
+      "Honey: 10–15 ml total (5–7 ml inside + rim coating)",
+      "Cinnamon dust: 3 g (+ 1 pinch garnish)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Rock glass, saucer & spoon"
+    ],
+    "steps": [
+      "Dip and coat the rim of the rock glass lightly with honey and cinnamon dust.",
+      "Extract a doppio directly into the glass and stir in 5–7 ml honey.",
+      "Steam 180 ml milk to 60–65 °C for smooth latte microfoam.",
+      "Pour steamed milk over the honey-doppio base and finish with a pinch of cinnamon."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Iced Honey Cinnamon Latte",
+      "Oat Milk Honey Cinnamon"
+    ],
+    "commonMistakes": [
+      "Over-dipping the rim so honey drips down the outside of the glass"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Honey",
+        "amount": 12,
+        "unit": "ml"
+      },
+      {
+        "name": "Cinnamon",
+        "amount": 3,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_spiced_hazelnut_mocha",
+    "number": 23,
+    "name": "Spiced Hazelnut Mocha",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Dark Chocolate + Hazelnut + Cinnamon | 75 °C",
+    "prepTime": "3 min",
+    "cupSize": "Java Mug",
+    "servingStandard": "Java Mug, spoon & saucer",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "160 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Spiced Hazelnut Mocha",
+        "color": "#4E2919",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Spice",
+        "color": "#FAF1E4",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Dark chocolate compound: 30 g",
+      "Hazelnut syrup: 10 ml",
+      "Cinnamon dust: 2 pinches (+ 2 pinches garnish)",
+      "Doppio",
+      "Steamed milk: 160 ml",
+      "Whipped cream: 30 g",
+      "Marshmallows: 2 pcs",
+      "Chocolate sauce drizzle"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Java mug, saucer & spoon"
+    ],
+    "steps": [
+      "In a pre-heated Java mug, combine 30 g dark chocolate compound, 10 ml hazelnut syrup, and 2 pinches cinnamon.",
+      "Extract a hot doppio into the mug and stir thoroughly until chocolate melts.",
+      "Steam 160 ml milk up to 75 °C with silky latte texture and pour into the mug.",
+      "Top with 30 g whipped cream, chocolate drizzle, 2 pinches cinnamon, and 2 marshmallows."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Cardamom Hazelnut Mocha"
+    ],
+    "commonMistakes": [
+      "Leaving unmelted chocolate lumps at the bottom before pouring milk"
+    ],
+    "scalableBase": [
+      {
+        "name": "Dark chocolate",
+        "amount": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Hazelnut syrup",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 160,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_oats_cookieccino",
+    "number": 24,
+    "name": "Oats Cookieccino",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Oatmeal Cookie + Honey + Cinnamon + Doppio",
+    "prepTime": "4–5 min",
+    "cupSize": "Mug",
+    "servingStandard": "Mug, spoon & saucer",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "180 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Cookie-Infused Doppio Latte",
+        "color": "#7B4F32",
+        "ratio": 0.74
+      },
+      {
+        "label": "Whipped Cream & Cookie",
+        "color": "#FBF3E4",
+        "ratio": 0.26
+      }
+    ],
+    "ingredients": [
+      "Oatmeal cookie: 1 pc (broken into 2 halves)",
+      "Cinnamon powder: 1 pinch (+ garnish)",
+      "Honey: 10 ml",
+      "Milk: 180 ml",
+      "Doppio",
+      "Whipped cream: 30 g"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher & thermometer",
+      "Cream dispenser",
+      "Mug, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat a mug and place half of an oatmeal cookie inside.",
+      "Add 1 pinch of cinnamon powder and 10 ml of honey.",
+      "Extract a hot doppio over the cookie and stir well to soften and infuse.",
+      "Steam 180 ml milk at 75 °C and pour up to 1 inch below the rim.",
+      "Top with 30 g whipped cream, the remaining cookie half, and a pinch of cinnamon."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Oat milk upgrade for double-oat flavor"
+    ],
+    "commonMistakes": [
+      "Not infusing the cookie half with hot espresso first"
+    ],
+    "scalableBase": [
+      {
+        "name": "Milk",
+        "amount": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Honey",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "name": "Whipped cream",
+        "amount": 30,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_turmeric_latte",
+    "number": 25,
+    "name": "Turmeric Latte (Golden Milk)",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "3 g Turmeric + 200 ml Silky Milk | 70 °C",
+    "prepTime": "3 min",
+    "cupSize": "Delight Cup / 12 oz TA",
+    "servingStandard": "Delight cup, spoon & saucer",
+    "espressoDose": "Optional single shot",
+    "espressoYield": "Optional 28 ml",
+    "milkQuantity": "200 ml",
+    "milkTemperature": "70 °C",
+    "ratio": "Standard",
+    "image": "assets/images/latte_art_gallery.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Golden Turmeric Milk",
+        "color": "#E0A43B",
+        "ratio": 0.8
+      },
+      {
+        "label": "Golden Microfoam",
+        "color": "#FBE7B5",
+        "ratio": 0.2
+      }
+    ],
+    "ingredients": [
+      "Turmeric powder: 3 g",
+      "Fresh milk: 200 ml",
+      "Espresso: single shot (Optional — ask guest)"
+    ],
+    "equipment": [
+      "Espresso machine (steam wand)",
+      "Pitcher & thermometer",
+      "Delight cup, saucer & spoon"
+    ],
+    "steps": [
+      "Add 3 g turmeric powder into a pre-heated delight cup.",
+      "Pull a single shot of espresso into the cup if requested by the customer (or add 15 ml hot water to dissolve turmeric into a paste).",
+      "Steam 200 ml fresh milk up to 70 °C with velvety microfoam.",
+      "Pour steamed milk and create latte art with 1 cm foam at the rim."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in a 12 oz cup.",
+      "A tiny pinch of black pepper and ginger enhances curcumin absorption and aroma."
+    ],
+    "variations": [
+      "Dirty Golden Latte (with espresso)",
+      "Honey Oat Turmeric Latte"
+    ],
+    "commonMistakes": [
+      "Dumping milk onto dry turmeric causing floating powder clumps"
+    ],
+    "scalableBase": [
+      {
+        "name": "Turmeric powder",
+        "amount": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 200,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_matcha_latte",
+    "number": 26,
+    "name": "Matcha Latte",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Whisked Ceremonial Matcha + 1 cm Microfoam",
+    "prepTime": "3 min",
+    "cupSize": "6–8 oz Short Cup",
+    "servingStandard": "Short size cup (6–8 oz), spoon & saucer",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "60–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/latte_art_gallery.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Whisked Matcha Milk",
+        "color": "#7BA05B",
+        "ratio": 0.78
+      },
+      {
+        "label": "Silky Green-Tinted Foam",
+        "color": "#E6F0D8",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Matcha powder: 3 g",
+      "Hot water: 30 ml (75–80 °C for whisking)",
+      "Fresh milk: 150 ml"
+    ],
+    "equipment": [
+      "Small pitcher",
+      "Bamboo chasen / mini whisk",
+      "Steaming pitcher & thermometer",
+      "Cappuccino cup & saucer"
+    ],
+    "steps": [
+      "Sift 3 g matcha powder into a small pitcher and add 30 ml hot water (80 °C, not boiling).",
+      "Whisk briskly in a W-motion until completely smooth, glossy, and lump-free.",
+      "Steam 150 ml milk to 60–65 °C for silky latte microfoam.",
+      "Pour whisked matcha into a pre-heated 6–8 oz cup and free-pour milk for a 1 cm foam layer and latte art."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Oat Matcha Latte",
+      "Vanilla Matcha Latte",
+      "Dirty Matcha (add espresso)"
+    ],
+    "commonMistakes": [
+      "Using 95 °C+ boiling water which makes matcha intensely bitter and dull brown-green",
+      "Skipping whisking leading to chalky clumps"
+    ],
+    "scalableBase": [
+      {
+        "name": "Matcha powder",
+        "amount": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Whisking water",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_nepali_tea",
+    "number": 27,
+    "name": "Nepali Tea (Chiya)",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Low-Steam Infused Milk Tea (Masala Option)",
+    "prepTime": "3 min",
+    "cupSize": "Mug",
+    "servingStandard": "Mug, spoon & saucer",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "230 ml",
+    "milkTemperature": "80–85 °C simmer",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Spiced Nepali Milk Tea",
+        "color": "#C58D5B",
+        "ratio": 0.9
+      },
+      {
+        "label": "Warm Tea Froth",
+        "color": "#E8C9A6",
+        "ratio": 0.1
+      }
+    ],
+    "ingredients": [
+      "Hot water: 50 ml",
+      "Milk: 230 ml",
+      "CTC Tea dust: 10 g",
+      "Optional Masala Tea: 2–3 g masala spice powder"
+    ],
+    "equipment": [
+      "Espresso machine steam wand",
+      "Steaming pitcher",
+      "Fine strainer",
+      "Pre-heated mug & saucer"
+    ],
+    "steps": [
+      "Combine 50 ml hot water, 10 g tea dust, and 230 ml milk in a dedicated steaming pitcher (add 2–3 g masala powder for Masala Chiya).",
+      "Steam everything together at low steam pressure for 2 minutes to richly infuse without boiling over.",
+      "Strain smoothly through a fine mesh strainer into a pre-heated mug.",
+      "Serve with sugar on the side."
+    ],
+    "baristaNotes": [
+      "Always purge and sanitize the steam wand thoroughly after steaming tea."
+    ],
+    "variations": [
+      "Himalayan Masala Tea (+2–3 g masala)",
+      "Ginger Cardamom Chiya"
+    ],
+    "commonMistakes": [
+      "Full-blast steam pressure causing milk-tea boil-over"
+    ],
+    "scalableBase": [
+      {
+        "name": "Milk",
+        "amount": 230,
+        "unit": "ml"
+      },
+      {
+        "name": "Hot water",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "Tea dust",
+        "amount": 10,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_hot_lemon_honey",
+    "number": 28,
+    "name": "Hot Lemon with Honey",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Soothing Citrus & Honey Infusion",
+    "prepTime": "3 min",
+    "cupSize": "Mug",
+    "servingStandard": "Mug, spoon & saucer (no lemon slice garnish)",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Honey Lemon Infusion",
+        "color": "#E2B649",
+        "ratio": 0.85
+      }
+    ],
+    "ingredients": [
+      "Honey: 30 ml",
+      "Fresh lemon juice: 15–20 ml",
+      "Hot water: 270 ml",
+      "Optional Ginger variation: 3 g chopped fresh ginger"
+    ],
+    "equipment": [
+      "Hot water boiler/tap",
+      "Pre-heated mug, saucer & spoon"
+    ],
+    "steps": [
+      "Add 30 ml honey and 15–20 ml fresh lemon juice to a pre-heated mug (plus 3 g chopped fresh ginger if requested).",
+      "Pour 270 ml hot water (filling ~75% of mug) and stir gently until honey completely dissolves.",
+      "Serve immediately without lemon slice garnish."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Honey Hot Lemon with Ginger (+3 g fresh ginger)"
+    ],
+    "commonMistakes": [
+      "Not stirring thoroughly so honey sits undissolved at the bottom"
+    ],
+    "scalableBase": [
+      {
+        "name": "Honey",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Fresh lemon juice",
+        "amount": 18,
+        "unit": "ml"
+      },
+      {
+        "name": "Hot water",
+        "amount": 270,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_steamer",
+    "number": 29,
+    "name": "Steamer (Kids Babyccino / Flavored Milk)",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Strictly Baby Temp 55–60 °C",
+    "prepTime": "3 min",
+    "cupSize": "Mug",
+    "servingStandard": "Mug, spoon & saucer",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "250 ml",
+    "milkTemperature": "55–60 °C (Kids Temp)",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Warm Flavored Milk",
+        "color": "#F7ECDC",
+        "ratio": 0.78
+      },
+      {
+        "label": "Gentle Foam",
+        "color": "#FFFDF9",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Fresh chilled milk: 250 ml",
+      "Flavored syrup (Vanilla, Caramel, Hazelnut, or Almond): 30 ml (2 pumps)"
+    ],
+    "equipment": [
+      "Espresso machine steam wand",
+      "Pitcher",
+      "Thermometer (mandatory)",
+      "Mug & saucer"
+    ],
+    "steps": [
+      "Pour 30 ml (2 pumps) of the requested flavored syrup and 250 ml chilled milk into a steaming pitcher.",
+      "Steam strictly to 55–60 °C (Kids / Baby Temperature) verified with a thermometer.",
+      "Pour gently into a warm mug with soft microfoam."
+    ],
+    "baristaNotes": [
+      "Safety Critical: This beverage is designed for children — NEVER overheat above 60 °C as it can scald."
+    ],
+    "variations": [
+      "Mini Babyccino (4 oz plain frothed milk with cocoa dusting)"
+    ],
+    "commonMistakes": [
+      "Eyeballing temperature without a thermometer and serving too hot for kids"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "Flavored syrup",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_hot_chocolate",
+    "number": 30,
+    "name": "Java's Hot Chocolate",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Real Dark Chocolate Compound | 75 °C",
+    "prepTime": "3 min",
+    "cupSize": "Mug",
+    "servingStandard": "Mug, spoon & saucer",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "180 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Velvety Dark Hot Chocolate",
+        "color": "#5A301F",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Marshmallows",
+        "color": "#FFFDF9",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Dark chocolate compound: 15 g (+ chopped garnish)",
+      "Chocolate sauce: 15 g",
+      "Fresh milk: 180 ml",
+      "Whipped cream: 30 g",
+      "Marshmallows: 3 pcs"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Cream dispenser",
+      "Mug, saucer & spoon"
+    ],
+    "steps": [
+      "Combine 15 g dark chocolate compound, 15 g chocolate sauce, and 180 ml milk in a steaming pitcher.",
+      "Steam together at 75 °C until deeply velvety and homogenized.",
+      "Pour into a pre-heated mug up to 1 inch below the rim.",
+      "Top with 30 g whipped cream, chopped chocolate compound, and 3 marshmallows."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Kids Temperature Hot Chocolate (55 °C)",
+      "Spiced Cinnamon Hot Chocolate"
+    ],
+    "commonMistakes": [
+      "Forgetting to clean steam wand immediately after chocolate steaming"
+    ],
+    "scalableBase": [
+      {
+        "name": "Dark chocolate compound",
+        "amount": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Chocolate sauce",
+        "amount": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 180,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_caramel_hot_choc",
+    "number": 31,
+    "name": "Caramel Hot Chocolate",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "Mocha Powder + Dark Chocolate + Caramel | 75 °C",
+    "prepTime": "3 min",
+    "cupSize": "Java Mug / Rock Glass",
+    "servingStandard": "Java Mug, spoon & saucer",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "180 ml",
+    "milkTemperature": "75 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "mug",
+    "layers": [
+      {
+        "label": "Caramel Base",
+        "color": "#C6803A",
+        "ratio": 0.12
+      },
+      {
+        "label": "Steamed Chocolate Milk",
+        "color": "#5A301E",
+        "ratio": 0.64
+      },
+      {
+        "label": "Whipped Cream & Caramel",
+        "color": "#FAF1E2",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Mocha powder: 10–15 g",
+      "Dark chocolate compound: 15 g",
+      "Caramel syrup: 20 ml",
+      "Milk: 180 ml",
+      "Whipped cream: 30 g",
+      "Marshmallows: 2 pcs",
+      "Caramel drizzle"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Java mug, saucer & spoon"
+    ],
+    "steps": [
+      "Add 180 ml milk, 10–15 g mocha powder, and 15 g dark chocolate compound into a steaming pitcher.",
+      "Steam mixture smoothly up to 75 °C.",
+      "Pour 20 ml caramel syrup into a pre-heated Java mug, then pour steamed chocolate mixture up to 1 inch below the rim.",
+      "Top with 30 g whipped cream, caramel drizzle, and 2 marshmallows."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Salted Caramel Hot Chocolate"
+    ],
+    "commonMistakes": [
+      "Not whisking/swirling caramel syrup enough so first sip is overly sweet"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fresh milk",
+        "amount": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Dark chocolate",
+        "amount": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Caramel syrup",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_flavored_tea",
+    "number": 32,
+    "name": "Tea (Flavored Loose / Bag)",
+    "category": "Specialty Hot & Teas",
+    "subtitle": "300 ml Steeped Teapot Service",
+    "prepTime": "2 min",
+    "cupSize": "Teapot / 12 oz TA",
+    "servingStandard": "Teapot with double-wall glass or short cup, saucer & spoon",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "server",
+    "layers": [
+      {
+        "label": "Steeped Aromatic Tea",
+        "color": "#B86628",
+        "ratio": 0.85
+      }
+    ],
+    "ingredients": [
+      "Hot water: 300 ml (80 °C green / 95 °C black & herbal)",
+      "Flavored tea bag: 1 pc (Earl Grey, Chamomile, Peach, Jasmine, etc.)"
+    ],
+    "equipment": [
+      "Water boiler",
+      "Pre-heated teapot",
+      "Double-wall glass, saucer & spoon"
+    ],
+    "steps": [
+      "Pre-heat the teapot with a splash of hot water and discard.",
+      "Place 1 tea bag of the guest's chosen flavor inside and pour 300 ml temperature-appropriate hot water.",
+      "Serve teapot alongside a double-wall glass or short cup and spoon."
+    ],
+    "baristaNotes": [
+      "For takeaway, serve in a 12 oz cup.",
+      "Use 80 °C water for green/white teas to prevent tannic bitterness."
+    ],
+    "variations": [
+      "Honey & lemon on side",
+      "Iced steeped flash-brewed tea"
+    ],
+    "commonMistakes": [
+      "Steeping green tea with boiling 98 °C water"
+    ],
+    "scalableBase": [
+      {
+        "name": "Hot water",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "Tea bag",
+        "amount": 1,
+        "unit": "pc"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_latte",
+    "number": 33,
+    "name": "Iced Latte",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Cascading Doppio over Chilled Milk & Ice",
+    "prepTime": "3 min",
+    "cupSize": "Highball / Grande Glass",
+    "servingStandard": "Highball / Grande glass, straw & sugar syrup on side",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "180 ml cold",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Milk + Ice",
+        "color": "#F3E7D6",
+        "ratio": 0.68
+      },
+      {
+        "label": "Cascading Doppio",
+        "color": "#5C2E16",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Ice: 8–12 cubes",
+      "Doppio (double espresso)",
+      "Fresh chilled milk: 180 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Highball glass",
+      "Straw"
+    ],
+    "steps": [
+      "Add 8–12 ice cubes into a clean highball / grande glass.",
+      "Pour 180 ml fresh chilled milk over the ice.",
+      "Extract a fresh doppio and pour slowly over the ice cubes to create striking marbling.",
+      "Serve with a straw and optional sugar syrup on the side."
+    ],
+    "baristaNotes": [
+      "Use a Flat Lid for takeaway cold beverages without whipped cream."
+    ],
+    "variations": [
+      "Iced Oat Latte",
+      "Iced Vanilla Latte (+15 ml vanilla syrup)",
+      "Iced Hazelnut Latte"
+    ],
+    "commonMistakes": [
+      "Pouring hot espresso into glass first which melts all the ice before milk enters"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      },
+      {
+        "name": "Ice cubes",
+        "amount": 10,
+        "unit": "cubes"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_cappuccino",
+    "number": 34,
+    "name": "Iced Cappuccino",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Shaken Espresso + Cold Foam Cap",
+    "prepTime": "3 min",
+    "cupSize": "Highball / Grande Glass",
+    "servingStandard": "Highball glass, straw & sugar syrup on side",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "155 ml + 4 tbsp foam",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Milk",
+        "color": "#F1E3CE",
+        "ratio": 0.48
+      },
+      {
+        "label": "Shaken Espresso",
+        "color": "#613119",
+        "ratio": 0.28
+      },
+      {
+        "label": "Cold Foam Cap",
+        "color": "#FFFDF9",
+        "ratio": 0.2
+      }
+    ],
+    "ingredients": [
+      "Ice: 8–10 cubes (+ 6 cubes for shaking)",
+      "Doppio",
+      "Fresh chilled milk: 150–160 ml",
+      "Milk foam: 4 tbsp (for topping)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Cocktail shaker",
+      "Highball glass, spoon & straw"
+    ],
+    "steps": [
+      "Place 8–10 ice cubes and 150–160 ml chilled milk into a highball glass.",
+      "Extract a doppio into a shaker with 6 ice cubes and shake vigorously for 10 seconds to create rich espresso crema foam.",
+      "Pour shaken espresso smoothly over the milk.",
+      "Spoon 4 tablespoons of chilled milk foam on top and serve with a straw."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Freddo Cappuccino (Greek cold-foamed style)",
+      "Cocoa-dusted Iced Cap"
+    ],
+    "commonMistakes": [
+      "Skipping the vigorous shake, losing signature frothy body"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 155,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_americano",
+    "number": 35,
+    "name": "Iced Americano",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Crisp Doppio over Ice & 180 ml Cold Water",
+    "prepTime": "3 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass, straw & sugar syrup on side",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Water & Ice",
+        "color": "#4E2716",
+        "ratio": 0.72
+      },
+      {
+        "label": "Espresso Crema Float",
+        "color": "#A36234",
+        "ratio": 0.2
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Chilled filtered water: 180 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Highball glass, straw, spoon"
+    ],
+    "steps": [
+      "Fill a highball glass with 10–12 solid ice cubes and add 180 ml chilled water.",
+      "Extract a doppio into a shot pitcher and pour gently over the chilled water and ice.",
+      "Serve with a straw and optional sugar syrup (use Flat Lid for takeaway)."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Iced Americano with orange twist",
+      "Sparkling Espresso Tonic"
+    ],
+    "commonMistakes": [
+      "Extracting hot espresso directly onto bare ice without water (causes rapid thermal shock and dilution)"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled water",
+        "amount": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_caramel_macchiato",
+    "number": 36,
+    "name": "Iced Caramel Macchiato",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Caramel-Drizzled Walls + Layered Espresso",
+    "prepTime": "3 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass & straw",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Caramel-Streaked Milk",
+        "color": "#F3E5D0",
+        "ratio": 0.56
+      },
+      {
+        "label": "Espresso-Caramel Layer",
+        "color": "#6D391D",
+        "ratio": 0.26
+      },
+      {
+        "label": "Foam + Caramel",
+        "color": "#E5B475",
+        "ratio": 0.14
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Chilled milk: 150 ml",
+      "Caramel sauce: 30 ml (2 pumps) + 3–5 ml wall drizzle",
+      "Milk foam topping"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Squeeze bottle",
+      "Highball glass & straw"
+    ],
+    "steps": [
+      "Drizzle the inside walls of a highball glass with 3–5 ml caramel sauce.",
+      "Add 10–12 ice cubes and pour in 150 ml chilled milk.",
+      "In a small pitcher, combine 30 ml caramel sauce with a freshly pulled doppio and stir until melted.",
+      "Pour the espresso-caramel blend over the top of the ice and milk.",
+      "Crown with milk foam and a caramel drizzle."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Vanilla syrup base with caramel top drizzle"
+    ],
+    "commonMistakes": [
+      "Adding cold caramel sauce directly to iced milk where it solidifies at the bottom"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Caramel sauce",
+        "amount": 34,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_mocha",
+    "number": 37,
+    "name": "Iced Mocha",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Blended Dark Chocolate Espresso over Ice",
+    "prepTime": "3 min",
+    "cupSize": "Mocha / Pilsner Glass",
+    "servingStandard": "Mocha / Pilsner glass, straw & long spoon (Dome Lid for TA)",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "110 ml",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Dark Mocha + Ice",
+        "color": "#4D2618",
+        "ratio": 0.72
+      },
+      {
+        "label": "Whipped Cream & Stick",
+        "color": "#FFFDF9",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Chilled milk: 110 ml",
+      "Dark chocolate compound: 25 g",
+      "Mocha powder: 25 g",
+      "Whipped cream: 30 g",
+      "Chocolate sauce: 3–5 ml",
+      "Chocolate stick: 1 pc"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Blender",
+      "Mocha/Pilsner glass, long spoon & straw"
+    ],
+    "steps": [
+      "Place 10–12 ice cubes into a Mocha/Pilsner glass.",
+      "Blend doppio, 25 g dark chocolate compound, 25 g mocha powder, and 110 ml chilled milk until completely dissolved.",
+      "Pour the rich chocolate-espresso blend over the ice cubes in the glass.",
+      "Top with 30 g whipped cream, 3–5 ml chocolate drizzle, and 1 chocolate wafer stick."
+    ],
+    "baristaNotes": [
+      "Use a Dome Lid for takeaway cold beverages topped with whipped cream."
+    ],
+    "variations": [
+      "Iced White Mocha",
+      "No-whip Iced Dark Mocha"
+    ],
+    "commonMistakes": [
+      "Not blending the chocolate compound and powder fully, leaving gritty sediment"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 110,
+        "unit": "ml"
+      },
+      {
+        "name": "Dark chocolate",
+        "amount": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Mocha powder",
+        "amount": 25,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_espresso_on_rock",
+    "number": 38,
+    "name": "Espresso on the Rock",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Chilled Rock Glass + Citrus Rim Garnish",
+    "prepTime": "3 min",
+    "cupSize": "Chilled Rock Glass",
+    "servingStandard": "Chilled rock glass, spoon & saucer",
+    "espressoDose": "9–11 g",
+    "espressoYield": "25–30 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Espresso + Citrus",
+        "color": "#34170B",
+        "ratio": 0.65
+      }
+    ],
+    "ingredients": [
+      "Espresso: single shot (doppio on request)",
+      "Ice: 4 cubes",
+      "Lemon slice: 1 slice (for rim & garnish)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Chilled rock glass, saucer & spoon"
+    ],
+    "steps": [
+      "Take a chilled rock glass and add 4 crystal ice cubes.",
+      "Extract a single shot of espresso (or doppio on request) directly over the ice.",
+      "Rub the fresh lemon slice around the rim to release aromatic citrus oils and garnish."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Espresso Romano (hot with lemon twist)",
+      "Orange peel twist"
+    ],
+    "commonMistakes": [
+      "Using warm glass that immediately melts the 4 ice cubes"
+    ],
+    "scalableBase": [
+      {
+        "name": "Espresso",
+        "amount": 28,
+        "unit": "ml"
+      },
+      {
+        "name": "Ice cubes",
+        "amount": 4,
+        "unit": "cubes"
+      }
+    ]
+  },
+  {
+    "id": "rec_spanish_iced_latte",
+    "number": 39,
+    "name": "Spanish Iced Latte",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Sweetened Condensed Milk + Doppio",
+    "prepTime": "3 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass & paper straw",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "150 ml + 25 ml condensed",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Condensed Milk Base",
+        "color": "#EFE0C2",
+        "ratio": 0.22
+      },
+      {
+        "label": "Chilled Milk + Ice",
+        "color": "#F7EFE2",
+        "ratio": 0.48
+      },
+      {
+        "label": "Doppio Float",
+        "color": "#582B14",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Condensed milk: 25 ml",
+      "Doppio",
+      "Chilled milk: 150 ml (25 ml to dissolve + 125 ml main)",
+      "Ice: 8–10 cubes"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Highball glass, spoon & paper straw"
+    ],
+    "steps": [
+      "Add 25 ml condensed milk and 25 ml chilled milk into a highball glass and stir thoroughly until completely dissolved.",
+      "Add 8–10 ice cubes and pour in the remaining 125 ml chilled milk.",
+      "Extract a fresh doppio and pour slowly from the top for a dramatic layered presentation.",
+      "Serve with a paper straw."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Hot Spanish Latte",
+      "Cinnamon Spanish Iced Latte"
+    ],
+    "commonMistakes": [
+      "Not pre-mixing condensed milk so it sticks stubbornly to the glass bottom"
+    ],
+    "scalableBase": [
+      {
+        "name": "Condensed milk",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "name": "Chilled milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_matcha",
+    "number": 40,
+    "name": "Iced Matcha Latte",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "5 g Whisked Matcha Layered over Chilled Milk",
+    "prepTime": "3 min",
+    "cupSize": "Tall Glass",
+    "servingStandard": "Tall glass & paper straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "170 ml",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Milk + Ice",
+        "color": "#F6F0E5",
+        "ratio": 0.62
+      },
+      {
+        "label": "Emerald Matcha Layer",
+        "color": "#648F47",
+        "ratio": 0.3
+      }
+    ],
+    "ingredients": [
+      "Ice: 8–10 cubes",
+      "Matcha powder: 5 g",
+      "Hot water: 50 ml (75–80 °C for whisking)",
+      "Fresh chilled milk: 170 ml"
+    ],
+    "equipment": [
+      "Small pitcher",
+      "Whisk",
+      "Tall glass & paper straw"
+    ],
+    "steps": [
+      "Whisk 5 g matcha powder with 50 ml hot water (80 °C) until glossy and completely lump-free.",
+      "Add 8–10 ice cubes into a tall glass and pour in 170 ml chilled milk.",
+      "Pour the emerald matcha mixture slowly over the ice so it forms a vibrant green top layer.",
+      "Serve with a paper straw."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Iced Strawberry Matcha Latte",
+      "Iced Oat Matcha with vanilla"
+    ],
+    "commonMistakes": [
+      "Using cold water to whisk matcha causing stubborn dry lumps"
+    ],
+    "scalableBase": [
+      {
+        "name": "Matcha powder",
+        "amount": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Whisking water",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "Chilled milk",
+        "amount": 170,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_cortado",
+    "number": 41,
+    "name": "Iced Cortado",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Shaken Frothy Chilled Milk + Doppio",
+    "prepTime": "3 min",
+    "cupSize": "Rock Glass",
+    "servingStandard": "Rock glass",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "4 °C",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Shaken Cold Milk",
+        "color": "#F2E4CE",
+        "ratio": 0.6
+      },
+      {
+        "label": "Doppio Float",
+        "color": "#4C2310",
+        "ratio": 0.3
+      }
+    ],
+    "ingredients": [
+      "Doppio",
+      "Ice cubes: 6 pcs",
+      "Chilled milk: 150 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Cocktail shaker",
+      "Rock glass"
+    ],
+    "steps": [
+      "Combine 6 ice cubes and 150 ml chilled milk in a cocktail shaker and shake vigorously until frothy and icy cold.",
+      "Pour shaken milk and ice into a rock glass.",
+      "Extract a fresh doppio and gently float it on top."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Classic 1:1 Iced Cortado (60 ml milk + 45 ml doppio over 1 large ice sphere)"
+    ],
+    "commonMistakes": [
+      "Stirring instead of shaking milk, missing the light aerated texture"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_lemon_tea",
+    "number": 42,
+    "name": "Iced Lemon Tea",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Freshly Brewed Tea + 20 ml Fresh Lemon",
+    "prepTime": "3 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass, straw & sugar syrup on side",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Amber Citrus Iced Tea",
+        "color": "#B35D21",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Black tea: 3 tea bags",
+      "Hot water: 240 ml",
+      "Fresh lemon juice: 20 ml"
+    ],
+    "equipment": [
+      "Hot water tap",
+      "Steeping mug",
+      "Highball glass, straw"
+    ],
+    "steps": [
+      "Steep 3 black tea bags in 240 ml hot water until brisk and rich amber.",
+      "Fill a highball glass with 10–12 ice cubes and pour in the steeped tea.",
+      "Squeeze 20 ml fresh lemon juice on top and serve with straw and sugar syrup on the side."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Mint Iced Lemon Tea",
+      "Honey-sweetened Iced Lemon Tea"
+    ],
+    "commonMistakes": [
+      "Over-steeping tea bags past 4 minutes creating cloudy astringency"
+    ],
+    "scalableBase": [
+      {
+        "name": "Hot water",
+        "amount": 240,
+        "unit": "ml"
+      },
+      {
+        "name": "Tea bags",
+        "amount": 3,
+        "unit": "pcs"
+      },
+      {
+        "name": "Fresh lemon juice",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_iced_peach_tea",
+    "number": 43,
+    "name": "Iced Peach Tea",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "Chilled Peach Infusion over Ice",
+    "prepTime": "3 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chilled Peach Tea",
+        "color": "#D97F38",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Chilled water: 180–240 ml",
+      "Peach foster / puree base: 50–60 g"
+    ],
+    "equipment": [
+      "Blender or shaker",
+      "Highball glass, spoon & straw"
+    ],
+    "steps": [
+      "Fill a highball glass with 10–12 ice cubes.",
+      "Combine 50–60 g peach foster and 180–240 ml chilled water in a shaker or blender and mix smoothly.",
+      "Pour over the ice cubes and serve with a straw."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Black Tea Peach Iced Tea (swap water for chilled black tea)"
+    ],
+    "commonMistakes": [
+      "Under-mixing peach base so fruit syrup settles at the bottom"
+    ],
+    "scalableBase": [
+      {
+        "name": "Peach foster",
+        "amount": 55,
+        "unit": "g"
+      },
+      {
+        "name": "Chilled water",
+        "amount": 200,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_blended_caramel_macchiato",
+    "number": 44,
+    "name": "Blended Caramel Macchiato",
+    "category": "Blended & Refreshers",
+    "subtitle": "Creamy Blended Doppio + Caramel Walls",
+    "prepTime": "3 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass & straw (Dome Lid for TA)",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "60 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Blended Caramel Espresso",
+        "color": "#B37A4B",
+        "ratio": 0.72
+      },
+      {
+        "label": "Whipped Cream & Caramel",
+        "color": "#FFFDF8",
+        "ratio": 0.25
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Chilled milk: 60 ml",
+      "Caramel sauce: 45 ml (3 pumps) + 3–5 ml garnish",
+      "Whipped cream: 30 g"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Commercial blender",
+      "Squeeze bottle",
+      "Highball glass & straw"
+    ],
+    "steps": [
+      "Drizzle 3–5 ml caramel sauce inside the walls of a highball glass.",
+      "Add 10–12 ice cubes, 60 ml chilled milk, 45 ml caramel sauce, and a fresh doppio into a blender.",
+      "Blend on high until velvety smooth with zero ice chunks.",
+      "Pour into the caramel-lined glass, top with 30 g whipped cream, and drizzle with caramel."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Espresso Affogato-style float on top"
+    ],
+    "commonMistakes": [
+      "Over-blending which melts ice into watery slush"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "name": "Caramel sauce",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "name": "Doppio",
+        "amount": 42,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_blended_mocha",
+    "number": 45,
+    "name": "Blended Mocha",
+    "category": "Blended & Refreshers",
+    "subtitle": "Dark Chocolate + Mocha Powder + Doppio",
+    "prepTime": "3 min",
+    "cupSize": "Mocha Glass",
+    "servingStandard": "Mocha glass, straw & mandatory long spoon",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "60 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Blended Dark Mocha",
+        "color": "#5B3120",
+        "ratio": 0.74
+      },
+      {
+        "label": "Whipped Cream & Stick",
+        "color": "#FFFDF9",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Chilled milk: 60 ml",
+      "Dark chocolate compound: 25 g",
+      "Mocha powder: 25 g",
+      "Whipped cream: 30 g",
+      "Chocolate sauce: 2–3 ml",
+      "Chocolate stick: 1 pc"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Blender",
+      "Mocha glass, long spoon & straw"
+    ],
+    "steps": [
+      "Add 10–12 ice cubes, 60 ml chilled milk, 25 g dark chocolate compound, 25 g mocha powder, and a fresh doppio to the blender.",
+      "Blend until thick, smooth, and cohesive.",
+      "Pour into a mocha glass, top with 30 g whipped cream, drizzle 2–3 ml chocolate sauce, and garnish with 1 chocolate stick."
+    ],
+    "baristaNotes": [
+      "Long spoon is mandatory while serving Blended Mocha."
+    ],
+    "variations": [
+      "Mint Blended Mocha"
+    ],
+    "commonMistakes": [
+      "Adding too much milk causing separation between foam and liquid"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "name": "Dark chocolate",
+        "amount": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Mocha powder",
+        "amount": 25,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_double_fun_vanilla_mocha",
+    "number": 46,
+    "name": "Blended Double Fun Vanilla Mocha",
+    "category": "Blended & Refreshers",
+    "subtitle": "Blended Vanilla Mocha + Vanilla Ice Cream Scoop",
+    "prepTime": "3–4 min",
+    "cupSize": "Mocha Glass",
+    "servingStandard": "Mocha glass, mandatory long spoon & straw",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Blended Vanilla Mocha",
+        "color": "#683B26",
+        "ratio": 0.7
+      },
+      {
+        "label": "Vanilla Ice Cream Scoop",
+        "color": "#FAF0DC",
+        "ratio": 0.28
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Mocha powder: 40 g",
+      "Vanilla syrup: 20 ml",
+      "Vanilla ice cream: 1 scoop (80–90 g)",
+      "Chocolate drizzle: 3 ml",
+      "Chocolate stick: 1 pc"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Blender",
+      "Ice-cream scooper",
+      "Mocha glass, long spoon & straw"
+    ],
+    "steps": [
+      "Add 10–12 ice cubes, 40 g mocha powder, 20 ml vanilla syrup, and a fresh doppio to a blender and blend smooth.",
+      "Pour into a mocha glass leaving headspace for ice cream.",
+      "Top with 1 scoop (80–90 g) vanilla ice cream, drizzle 3 ml chocolate sauce, and add 1 chocolate stick."
+    ],
+    "baristaNotes": [
+      "Long spoon is mandatory when serving Double Fun Vanilla Mocha."
+    ],
+    "variations": [
+      "Hazelnut Fun Mocha"
+    ],
+    "commonMistakes": [
+      "Overfilling glass before scooping vanilla ice cream"
+    ],
+    "scalableBase": [
+      {
+        "name": "Mocha powder",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Vanilla syrup",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Vanilla ice cream",
+        "amount": 85,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_browniccino",
+    "number": 47,
+    "name": "Blended Java's Browniccino",
+    "category": "Blended & Refreshers",
+    "subtitle": "Blended with Real Chocolate Brownie",
+    "prepTime": "3–4 min",
+    "cupSize": "Mocha Glass",
+    "servingStandard": "Mocha glass, mandatory long spoon & straw",
+    "espressoDose": "16–18 g",
+    "espressoYield": "40–45 ml",
+    "milkQuantity": "60 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Rich Brownie Espresso Blend",
+        "color": "#4D2618",
+        "ratio": 0.74
+      },
+      {
+        "label": "Whipped Cream & Brownie",
+        "color": "#FAF1E6",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Doppio",
+      "Chocolate brownie: 50 g (+ 3 small garnish slices)",
+      "Chilled milk: 60 ml (if needed for smooth blend)",
+      "Mocha powder: 45 g",
+      "Whipped cream: 30 g",
+      "Chocolate sauce: 3 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Blender",
+      "Mocha glass, long spoon & straw"
+    ],
+    "steps": [
+      "Add 10–12 ice cubes, 45 g mocha powder, 50 g real chocolate brownie, and a freshly pulled doppio into a blender.",
+      "Blend thoroughly (add 60 ml cold milk if too thick to vortex smoothly).",
+      "Pour into a mocha glass, top with 30 g whipped cream, drizzle 3 ml chocolate sauce, and crown with 3 brownie bites."
+    ],
+    "baristaNotes": [
+      "Long spoon is mandatory while serving Java's Browniccino."
+    ],
+    "variations": [
+      "Walnut Browniccino"
+    ],
+    "commonMistakes": [
+      "Using stale dry brownie that creates gritty texture"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chocolate brownie",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Mocha powder",
+        "amount": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Chilled milk",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_java_chips_frappe",
+    "number": 48,
+    "name": "Java Chips Frappe",
+    "category": "Blended & Refreshers",
+    "subtitle": "Lungo 1:3.3 + Condensed Milk + Chunky Chips",
+    "prepTime": "5 min",
+    "cupSize": "Tall Glass",
+    "servingStandard": "Tall glass, mandatory long spoon & straw",
+    "espressoDose": "17–18 g",
+    "espressoYield": "56–60 ml Lungo",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:3.3 Lungo",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Chunky Java Chip Frappe",
+        "color": "#583020",
+        "ratio": 0.74
+      },
+      {
+        "label": "Whipped Cream & Chips",
+        "color": "#FFFDF9",
+        "ratio": 0.24
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Lungo: 1:3.3 ratio (60 ml)",
+      "Condensed milk: 40 ml",
+      "Chocolate sauce: 30 ml (+ wall garnish)",
+      "Chocolate chips: 40 g (35 g pulsed + 5 g garnish)",
+      "Whipped cream: 30 ml liquid cream (blend) + whipped topping"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Blender",
+      "Tall glass, long spoon & straw"
+    ],
+    "steps": [
+      "Add 10–12 ice cubes, freshly pulled 60 ml Lungo, 40 ml condensed milk, 30 ml liquid whipped cream, and 30 ml chocolate sauce to blender; blend smooth.",
+      "Add 35 g chocolate chips and pulse for ONLY 5 seconds to keep a signature chunky texture.",
+      "Swirl chocolate sauce inside the tall glass walls and pour in the frappe.",
+      "Top with whipped cream and sprinkle the remaining 5 g chocolate chips."
+    ],
+    "baristaNotes": [
+      "Lungo 1:3.3 Reference: 17 g dose → 56 ml yield | 18 g dose → 60 ml yield.",
+      "Long spoon is mandatory while serving Java Chips Frappe."
+    ],
+    "variations": [
+      "White Chocolate Chip Frappe"
+    ],
+    "commonMistakes": [
+      "Blending chocolate chips from the start — pulverizes them instead of keeping chunky chips"
+    ],
+    "scalableBase": [
+      {
+        "name": "Lungo",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "name": "Condensed milk",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "name": "Chocolate chips",
+        "amount": 40,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_blended_matcha",
+    "number": 49,
+    "name": "Blended Matcha Tea",
+    "category": "Blended & Refreshers",
+    "subtitle": "Matcha + Vanilla Ice Cream Frappe",
+    "prepTime": "5 min",
+    "cupSize": "Tall Glass",
+    "servingStandard": "Tall glass, mandatory long spoon & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Creamy Matcha Frappe",
+        "color": "#729E54",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Matcha",
+        "color": "#F3F8EB",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Matcha powder: 5 g (+ 2 g garnish)",
+      "Fresh milk: 150 ml",
+      "Vanilla ice cream: 80 g",
+      "Whipped cream: 30 g"
+    ],
+    "equipment": [
+      "Blender",
+      "Tall glass, long spoon & straw"
+    ],
+    "steps": [
+      "Combine 10–12 ice cubes, 5 g matcha powder, 150 ml milk, and 80 g vanilla ice cream in a blender.",
+      "Blend until lush, smooth, and vibrant green.",
+      "Pour into a tall glass, top with 30 g whipped cream, and dust with 2 g matcha powder."
+    ],
+    "baristaNotes": [
+      "Long spoon is mandatory while serving Blended Matcha Tea."
+    ],
+    "variations": [
+      "White Chocolate Blended Matcha"
+    ],
+    "commonMistakes": [
+      "Under-blending leaving matcha flecks on the blender walls"
+    ],
+    "scalableBase": [
+      {
+        "name": "Matcha powder",
+        "amount": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Fresh milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Vanilla ice cream",
+        "amount": 80,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_seasonal_smoothie",
+    "number": 50,
+    "name": "Blended Seasonal Smoothies",
+    "category": "Blended & Refreshers",
+    "subtitle": "Banana / Mango / Papaya / Blueberry",
+    "prepTime": "5 min",
+    "cupSize": "Tall Glass",
+    "servingStandard": "Tall glass, long spoon & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Seasonal Fruit Smoothie",
+        "color": "#E5A03C",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Fruit",
+        "color": "#FFFBF4",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Yogurt: 80 ml",
+      "Chilled milk: 80 ml",
+      "Seasonal fruit / blueberry filling: 80 g (+ 2 garnish slices)",
+      "Vanilla ice cream: 1 scoop (80–90 g)",
+      "Whipped cream: 30 g"
+    ],
+    "equipment": [
+      "Blender",
+      "Chopping board & knife",
+      "Ice-cream scooper",
+      "Tall glass, long spoon & straw"
+    ],
+    "steps": [
+      "Add 80 ml yogurt, 80 ml chilled milk, 1 scoop vanilla ice cream, and 80 g guest-selected seasonal fruit into a blender.",
+      "Blend until thick, silky, and completely smooth.",
+      "Pour into a tall glass, crown with 30 g whipped cream, and garnish with 2 fresh fruit slices."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Mango Smoothie",
+      "Banana Smoothie",
+      "Papaya Smoothie",
+      "Blueberry Smoothie"
+    ],
+    "commonMistakes": [
+      "Not trimming fibrous skins or seeds thoroughly"
+    ],
+    "scalableBase": [
+      {
+        "name": "Yogurt",
+        "amount": 80,
+        "unit": "ml"
+      },
+      {
+        "name": "Chilled milk",
+        "amount": 80,
+        "unit": "ml"
+      },
+      {
+        "name": "Seasonal fruit",
+        "amount": 80,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_oreo_shake",
+    "number": 51,
+    "name": "Oreo Cookies Shake",
+    "category": "Blended & Refreshers",
+    "subtitle": "Vanilla-Flavored Oreo Cookies + Ice Cream",
+    "prepTime": "5 min",
+    "cupSize": "Tall / Pilsner / Mocha Glass",
+    "servingStandard": "Tall glass, mandatory long spoon & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "150 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Cookies & Cream Shake",
+        "color": "#CFC6BC",
+        "ratio": 0.76
+      },
+      {
+        "label": "Whipped Cream & Oreo",
+        "color": "#FFFDF9",
+        "ratio": 0.22
+      }
+    ],
+    "ingredients": [
+      "Ice: 6–8 cubes",
+      "Chilled milk: 150 ml",
+      "Oreo cookies (vanilla-flavored only): 4 pcs (3 blended + 1 garnish)",
+      "Vanilla ice cream: 1 scoop (80–90 g)",
+      "Sugar syrup: 15 ml",
+      "Whipped cream: 30 g"
+    ],
+    "equipment": [
+      "Blender",
+      "Tall/Mocha glass, long spoon & straw"
+    ],
+    "steps": [
+      "Add 6–8 ice cubes, 3 vanilla Oreo cookies, 150 ml chilled milk, 1 scoop vanilla ice cream, and 15 ml sugar syrup into a blender.",
+      "Blend until creamy with fine speckled cookie crumbs.",
+      "Pour into a tall glass, top with 30 g whipped cream, and perch 1 whole Oreo cookie on top."
+    ],
+    "baristaNotes": [
+      "Use vanilla-flavored Oreo cookies only; long spoon is mandatory."
+    ],
+    "variations": [
+      "Espresso Oreo Shake (Dirty Oreo)"
+    ],
+    "commonMistakes": [
+      "Blending all 4 cookies and forgetting the whole garnish cookie"
+    ],
+    "scalableBase": [
+      {
+        "name": "Chilled milk",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Vanilla ice cream",
+        "amount": 85,
+        "unit": "g"
+      },
+      {
+        "name": "Oreo cookies",
+        "amount": 4,
+        "unit": "pcs"
+      }
+    ]
+  },
+  {
+    "id": "rec_ice_cream_shake",
+    "number": 52,
+    "name": "Ice Cream Shakes",
+    "category": "Blended & Refreshers",
+    "subtitle": "4 Scoops Thick Classic Milkshake",
+    "prepTime": "3 min",
+    "cupSize": "Tall Glass",
+    "servingStandard": "Tall glass & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "160 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Thick Classic Milkshake",
+        "color": "#F1C6C6",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Chilled milk: 160 ml",
+      "Ice cream (customer's choice): 4 scoops (320–360 g)"
+    ],
+    "equipment": [
+      "Blender",
+      "Ice-cream scooper",
+      "Tall glass & straw"
+    ],
+    "steps": [
+      "Add 4 generous scoops (320–360 g) of customer's chosen ice cream and 160 ml chilled milk into a blender.",
+      "Blend briefly until thick and pourable without overheating.",
+      "Pour into a chilled tall glass and serve with a wide straw."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Strawberry",
+      "Belgian Chocolate",
+      "Vanilla Bean",
+      "Espresso Malt"
+    ],
+    "commonMistakes": [
+      "Over-blending which warms and thins out the milkshake"
+    ],
+    "scalableBase": [
+      {
+        "name": "Ice cream",
+        "amount": 340,
+        "unit": "g"
+      },
+      {
+        "name": "Chilled milk",
+        "amount": 160,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_mint_lemonade",
+    "number": 53,
+    "name": "Blended Mint Lemonade",
+    "category": "Blended & Refreshers",
+    "subtitle": "Vibrant Crushed Fresh Mint Slush",
+    "prepTime": "3 min",
+    "cupSize": "Tall Glass",
+    "servingStandard": "Tall glass & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Fresh Mint Citrus Slush",
+        "color": "#6BA347",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Ice: 12–14 cubes",
+      "Water: 180 ml",
+      "Fresh lemon juice: 25 ml",
+      "Fresh mint leaves: 12–13 g (1 handful)",
+      "Raw sugar: 20 g"
+    ],
+    "equipment": [
+      "Blender",
+      "Knife & citrus squeezer",
+      "Tall glass & straw"
+    ],
+    "steps": [
+      "Add 12–14 ice cubes, 25 ml fresh lemon juice, 12–13 g fresh mint leaves, 180 ml water, and 20 g raw sugar into a blender.",
+      "Blend on high until slushy and vibrant emerald green.",
+      "Pour into a tall glass and garnish with a fresh mint sprig and lemon slice."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Ginger Mint Lemonade",
+      "Honey Mint Lemonade"
+    ],
+    "commonMistakes": [
+      "Including bitter mint stems instead of tender leaves"
+    ],
+    "scalableBase": [
+      {
+        "name": "Water",
+        "amount": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Lemon juice",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "name": "Raw sugar",
+        "amount": 20,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_virgin_mojito",
+    "number": 54,
+    "name": "Virgin Mojito",
+    "category": "Blended & Refreshers",
+    "subtitle": "Muddled Lemon, Fresh Mint & Sparkling Soda",
+    "prepTime": "3 min",
+    "cupSize": "16 oz Tall Glass",
+    "servingStandard": "Tall 16 oz glass & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Muddled Citrus & Mint Soda",
+        "color": "#DCE8D5",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Ice: 10–12 cubes",
+      "Soda water: 240 ml",
+      "Fresh lemon: 4–5 slices",
+      "Fresh mint leaves: 12–13 g",
+      "Sugar syrup: 20 ml"
+    ],
+    "equipment": [
+      "Muddler",
+      "Bar spoon",
+      "16 oz tall glass & straw"
+    ],
+    "steps": [
+      "Place 4–5 lemon slices, 12–13 g fresh mint leaves, and 20 ml sugar syrup into a 16 oz tall glass.",
+      "Gently muddle to press juice and aromatic oils without shredding mint into bitter shreds.",
+      "Fill with 10–12 ice cubes and top with 240 ml chilled soda water.",
+      "Lift gently with a bar spoon and garnish with fresh mint and lemon."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Green Apple Mojito",
+      "Watermelon Mojito"
+    ],
+    "commonMistakes": [
+      "Crushing mint aggressively into mush, releasing bitter chlorophyll"
+    ],
+    "scalableBase": [
+      {
+        "name": "Soda water",
+        "amount": 240,
+        "unit": "ml"
+      },
+      {
+        "name": "Sugar syrup",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Mint leaves",
+        "amount": 12,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_watermelon_breeze",
+    "number": 55,
+    "name": "Watermelon Lemonade Breeze",
+    "category": "Blended & Refreshers",
+    "subtitle": "Fresh Blended Watermelon + Muddled Mint + Soda",
+    "prepTime": "3–4 min",
+    "cupSize": "Highball Glass",
+    "servingStandard": "Highball glass & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Fresh Watermelon Fizz",
+        "color": "#E2535A",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Fresh watermelon: 180 g",
+      "Lemon juice: 20 ml",
+      "Raw sugar: 15 g",
+      "Ice cubes: 8–10 (4–5 blended + 4–5 in glass)",
+      "Soda: 40 ml",
+      "Fresh mint: 5 g"
+    ],
+    "equipment": [
+      "Blender",
+      "Muddler",
+      "Highball glass & straw"
+    ],
+    "steps": [
+      "Blend 180 g seedless watermelon, 20 ml lemon juice, 15 g raw sugar, and 4–5 ice cubes until smooth.",
+      "Gently muddle 5 g fresh mint leaves inside a highball glass and add 4–5 remaining ice cubes.",
+      "Pour in the blended watermelon refresher, top with 40 ml chilled soda, and garnish with mint & lemon."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Strawberry Watermelon Breeze"
+    ],
+    "commonMistakes": [
+      "Blending soda inside the blender (causes explosive foaming and flat drink)"
+    ],
+    "scalableBase": [
+      {
+        "name": "Watermelon",
+        "amount": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Lemon juice",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Soda",
+        "amount": 40,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_abc_juice",
+    "number": 56,
+    "name": "ABC Juice",
+    "category": "Blended & Refreshers",
+    "subtitle": "Fresh Pressed Apple • Beetroot • Carrot",
+    "prepTime": "4–5 min",
+    "cupSize": "Spanish Iced Latte Glass",
+    "servingStandard": "Chilled tall glass",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Ruby Pressed ABC Juice",
+        "color": "#9B1D36",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Fresh Apple: 300 g",
+      "Fresh Beetroot: 120 g",
+      "Fresh Carrot: 200 g"
+    ],
+    "equipment": [
+      "Cold-press / centrifugal juicer",
+      "Peeler, knife & chopping board",
+      "Precision scale",
+      "Tall glass"
+    ],
+    "steps": [
+      "Thoroughly wash all produce; peel carrot and beetroot.",
+      "Weigh exact quantities: 300 g apple, 120 g beetroot, 200 g carrot.",
+      "Cut into large uniform dice and process through a juicer.",
+      "Pour immediately into a chilled glass and serve fresh."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "ABC + 5 g fresh ginger zing"
+    ],
+    "commonMistakes": [
+      "Letting pressed juice oxidize on the counter instead of serving immediately"
+    ],
+    "scalableBase": [
+      {
+        "name": "Apple",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Carrot",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Beetroot",
+        "amount": 120,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "rec_avo_banana_shake",
+    "number": 57,
+    "name": "Avo Banana Shake",
+    "category": "Blended & Refreshers",
+    "subtitle": "Nutrient-Rich Creamy Avocado Banana Almond Shake",
+    "prepTime": "4 min",
+    "cupSize": "Spanish Iced Latte Glass",
+    "servingStandard": "Tall glass with chopped almonds & mint leaf",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "180 ml",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Creamy Avocado Banana Shake",
+        "color": "#B9CE8B",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Ripe Avocado: 80 g",
+      "Ripe Banana: 1 pc (70–80 g)",
+      "Milk: 180 ml",
+      "Almonds: 20 g (+ garnish)",
+      "Honey: 15 ml",
+      "Yogurt: 50 ml",
+      "Ice cubes: 4 pcs"
+    ],
+    "equipment": [
+      "Blender",
+      "Knife & scale",
+      "Tall glass"
+    ],
+    "steps": [
+      "Combine 80 g ripe avocado, 1 banana (70–80 g), 180 ml milk, 20 g almonds, 15 ml honey, 50 ml yogurt, and 4 ice cubes in a blender.",
+      "Blend thoroughly until silky, thick, and lush pastel green.",
+      "Pour into a tall glass and garnish with chopped almonds and a fresh mint leaf."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Dairy-free Oat & Coconut Yogurt Avo Shake"
+    ],
+    "commonMistakes": [
+      "Using under-ripe avocado causing a bitter, waxy texture"
+    ],
+    "scalableBase": [
+      {
+        "name": "Avocado",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Banana",
+        "amount": 75,
+        "unit": "g"
+      },
+      {
+        "name": "Milk",
+        "amount": 180,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_espresso",
+    "number": 58,
+    "name": "Espresso (Single & Doppio)",
+    "category": "Espresso Classics",
+    "subtitle": "Foundation 1:2 to 1:2.5 Extraction",
+    "prepTime": "2 min",
+    "cupSize": "30–45 ml (Demitasse)",
+    "servingStandard": "Pre-heated demitasse cup, saucer & demitasse spoon",
+    "espressoDose": "16–18 g (double) / 9–11 g (single)",
+    "espressoYield": "40–45 ml / 25–30 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:2 to 1:2.5",
+    "image": "assets/images/espresso_extraction.jpg",
+    "vessel": "demitasse",
+    "layers": [
+      {
+        "label": "Espresso Body",
+        "color": "#34190E",
+        "ratio": 0.72
+      },
+      {
+        "label": "Hazelnut Crema",
+        "color": "#C68B59",
+        "ratio": 0.28
+      }
+    ],
+    "ingredients": [
+      "Single shot: 9–11 g finely ground coffee → 25–30 ml yield",
+      "Double shot (Doppio): 16–18 g finely ground coffee → 40–45 ml yield (1:2.5 Himalayan Java standard) or 32–36 g (1:2 modern specialty)"
+    ],
+    "equipment": [
+      "Espresso machine (9 bar, 88–92 °C)",
+      "Burr grinder",
+      "Tamper & WDT",
+      "Precision scale",
+      "Demitasse cup"
+    ],
+    "steps": [
+      "Purge the group head for 2 seconds to flush stale water and stabilize temperature.",
+      "Wipe the portafilter basket completely dry, dose 16–18 g (double) or 9–11 g (single), and distribute evenly.",
+      "Tamp level and firm until the puck is fully compressed with clean basket walls.",
+      "Lock the portafilter smoothly into the group head and start extraction immediately.",
+      "Aim for a honey-like stream with tiger striping, reaching 40–45 ml (or 32–36 g) in 25–30 seconds.",
+      "Serve immediately in a pre-heated demitasse with cup handle and spoon on the customer's right."
+    ],
+    "baristaNotes": [
+      "Always place cup handle and spoon on the customer's right-hand side.",
+      "Ratios vary by roast profile: light roasts often shine at 1:2.2–1:2.5, dark roasts at 1:1.8–1:2."
+    ],
+    "variations": [
+      "Single Espresso (Solo)",
+      "Double Espresso (Doppio)",
+      "Triple Espresso"
+    ],
+    "commonMistakes": [
+      "Wet portafilter basket causing channeling",
+      "Letting coffee sit in hot group head before pressing brew"
+    ],
+    "scalableBase": [
+      {
+        "name": "Fine espresso coffee",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Target espresso yield",
+        "amount": 40,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_ristretto",
+    "number": 59,
+    "name": "Ristretto",
+    "category": "Espresso Classics",
+    "subtitle": "Restricted Syrupy Shot | 1:1.5 Ratio",
+    "prepTime": "2 min",
+    "cupSize": "22–30 ml (Demitasse)",
+    "servingStandard": "Pre-heated demitasse cup, saucer & spoon",
+    "espressoDose": "18 g",
+    "espressoYield": "25–27 g (~25 ml)",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:1.5",
+    "image": "assets/images/espresso_extraction.jpg",
+    "vessel": "demitasse",
+    "layers": [
+      {
+        "label": "Syrupy Ristretto",
+        "color": "#2A1208",
+        "ratio": 0.7
+      },
+      {
+        "label": "Dense Crema",
+        "color": "#B8733B",
+        "ratio": 0.3
+      }
+    ],
+    "ingredients": [
+      "Fine coffee dose: 18 g",
+      "Target yield: 25–27 g / ~25 ml (1:1.5 ratio)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Burr grinder",
+      "Tamper",
+      "Scale",
+      "Demitasse cup"
+    ],
+    "steps": [
+      "Dial grinder slightly finer than standard espresso to slow flow while maintaining 25–30 s contact time.",
+      "Dose 18 g, distribute with WDT, and tamp level.",
+      "Extract at 9 bar and stop at 25–27 g (1:1.5 ratio).",
+      "Serve immediately for maximum syrupy sweetness and low bitterness."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Double Ristretto base for Flat White",
+      "Ristretto Cortado"
+    ],
+    "commonMistakes": [
+      "Simply cutting a normal shot early at 15 seconds (creates sour under-extraction instead of true ristretto)"
+    ],
+    "scalableBase": [
+      {
+        "name": "Extra-fine coffee",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Ristretto yield",
+        "amount": 27,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_long_black",
+    "number": 60,
+    "name": "Long Black",
+    "category": "Espresso Classics",
+    "subtitle": "Australian Intense Black | 120 ml Water",
+    "prepTime": "2–3 min",
+    "cupSize": "6 oz Cup",
+    "servingStandard": "Pre-heated 6 oz ceramic cup, saucer & spoon",
+    "espressoDose": "18 g",
+    "espressoYield": "40 ml",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:3 espresso:water",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Intense Black Coffee",
+        "color": "#2E150B",
+        "ratio": 0.8
+      },
+      {
+        "label": "Intact Golden Crema",
+        "color": "#C68B59",
+        "ratio": 0.2
+      }
+    ],
+    "ingredients": [
+      "Double Espresso (Doppio): 40 ml",
+      "Hot water: 110–120 ml (90–92 °C)"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Grinder",
+      "Tamper",
+      "6 oz cup & saucer"
+    ],
+    "steps": [
+      "Add 110–120 ml of 90–92 °C water into a pre-heated 6 oz cup first.",
+      "Pull a double shot of espresso directly over the water surface so the crema floats completely intact.",
+      "Serve immediately without stirring."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Short Black",
+      "Double Ristretto Long Black"
+    ],
+    "commonMistakes": [
+      "Pouring water over espresso (destroys crema)",
+      "Using too much water and losing punchy body"
+    ],
+    "scalableBase": [
+      {
+        "name": "Doppio espresso",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "name": "Hot water",
+        "amount": 120,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_breve",
+    "number": 61,
+    "name": "Café Breve",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Espresso + Steamed Half-and-Half Cream",
+    "prepTime": "3 min",
+    "cupSize": "6–8 oz Cup",
+    "servingStandard": "Pre-heated ceramic cup, saucer & spoon",
+    "espressoDose": "18 g",
+    "espressoYield": "36–40 ml",
+    "milkQuantity": "140 ml half-and-half",
+    "milkTemperature": "60–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Double Espresso",
+        "color": "#452110",
+        "ratio": 0.25
+      },
+      {
+        "label": "Steamed Half & Half",
+        "color": "#F7E9CE",
+        "ratio": 0.62
+      },
+      {
+        "label": "Rich Cream Foam",
+        "color": "#FFFDF7",
+        "ratio": 0.13
+      }
+    ],
+    "ingredients": [
+      "Double shot of espresso",
+      "Chilled half-and-half (50% milk / 50% light cream): 140 ml"
+    ],
+    "equipment": [
+      "Espresso machine",
+      "Pitcher",
+      "Thermometer",
+      "Ceramic cup & saucer"
+    ],
+    "steps": [
+      "Extract a double shot of espresso into a pre-heated ceramic cup.",
+      "Pour 140 ml chilled half-and-half into a pitcher; stretch briefly (fat dampens foam) and steam to 60–65 °C.",
+      "Pour velvety, ultra-rich steamed half-and-half over the espresso."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Vanilla Breve",
+      "Iced Breve"
+    ],
+    "commonMistakes": [
+      "Overheating high-fat cream causing scorched butter notes"
+    ],
+    "scalableBase": [
+      {
+        "name": "Double espresso",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "name": "Half-and-half",
+        "amount": 140,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_cafe_au_lait",
+    "number": 62,
+    "name": "Café au Lait",
+    "category": "Hot Espresso & Milk",
+    "subtitle": "Equal Parts Brewed Coffee & Steamed Milk",
+    "prepTime": "4 min",
+    "cupSize": "10 oz Bowl / Mug",
+    "servingStandard": "Pre-heated ceramic mug or French bowl",
+    "espressoDose": "Filter brew",
+    "espressoYield": "120 ml coffee",
+    "milkQuantity": "120 ml",
+    "milkTemperature": "60–65 °C",
+    "ratio": "Standard",
+    "image": "assets/images/espresso_classics.jpg",
+    "vessel": "cup",
+    "layers": [
+      {
+        "label": "Filter Coffee",
+        "color": "#5C2E18",
+        "ratio": 0.45
+      },
+      {
+        "label": "Steamed Milk",
+        "color": "#F3E5D0",
+        "ratio": 0.45
+      },
+      {
+        "label": "Light Foam",
+        "color": "#FFFDF9",
+        "ratio": 0.1
+      }
+    ],
+    "ingredients": [
+      "Freshly brewed dark-medium filter coffee: 120 ml",
+      "Steamed fresh milk: 120 ml"
+    ],
+    "equipment": [
+      "V60 / French Press / Batch brewer",
+      "Steam wand & pitcher",
+      "10 oz mug"
+    ],
+    "steps": [
+      "Brew 120 ml of rich filter or French Press coffee.",
+      "Steam 120 ml fresh milk to 60–65 °C with a thin 1 cm layer of microfoam.",
+      "Pour brewed coffee and steamed milk into the mug simultaneously for a mellow 1:1 balance."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "New Orleans Chicory Café au Lait",
+      "Oat Café au Lait"
+    ],
+    "commonMistakes": [
+      "Using weak filter coffee that gets completely lost in the milk"
+    ],
+    "scalableBase": [
+      {
+        "name": "Filter coffee",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "name": "Steamed milk",
+        "amount": 120,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_cold_brew",
+    "number": 63,
+    "name": "Cold Brew Coffee",
+    "category": "Iced Coffees & Teas",
+    "subtitle": "14–18 Hour Cold Immersion Concentrate",
+    "prepTime": "14–18 hr steep (2 min serve)",
+    "cupSize": "12 oz Highball",
+    "servingStandard": "Highball glass over crystal ice with flat lid for TA",
+    "espressoDose": "100 g coarse batch",
+    "espressoYield": "~650 ml concentrate",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "1:8 concentrate",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Velvety Cold Brew + Ice",
+        "color": "#2E150B",
+        "ratio": 0.88
+      }
+    ],
+    "ingredients": [
+      "Coarsely ground coffee: 100 g (batch)",
+      "Filtered cold water: 800 ml (1:8 concentrate) or 1200 ml (1:12 ready-to-drink)",
+      "Serving: 120 ml concentrate + 60 ml cold water/milk + 10 ice cubes"
+    ],
+    "equipment": [
+      "Cold brew steeping vessel",
+      "Paper or fine mesh filter",
+      "Precision scale",
+      "Highball glass"
+    ],
+    "steps": [
+      "Grind medium-roast coffee coarse (like raw sea salt) and combine 100 g coffee with 800 ml cold filtered water.",
+      "Stir gently to ensure full saturation with no dry clumps, cover, and steep 14–18 hours refrigerated or at cool room temp.",
+      "Strain slowly through a fine sieve followed by a paper filter for crystal clarity.",
+      "To serve, pour 120 ml concentrate over 10 ice cubes and dilute with 60 ml chilled water (or milk)."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Nitro Cold Brew",
+      "Cold Brew Tonic with orange peel",
+      "Vanilla Sweet Cream Cold Brew"
+    ],
+    "commonMistakes": [
+      "Steeping over 24 hours producing woody/fermented off-flavors",
+      "Grinding too fine causing clogged filters and bitter silt"
+    ],
+    "scalableBase": [
+      {
+        "name": "Coarse coffee",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cold filtered water",
+        "amount": 800,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "rec_classic_frappe",
+    "number": 64,
+    "name": "Classic Whipped Frappé",
+    "category": "Blended & Refreshers",
+    "subtitle": "Whipped Foamy Iced Coffee",
+    "prepTime": "3 min",
+    "cupSize": "12 oz Tall Glass",
+    "servingStandard": "Tall glass & straw",
+    "espressoDose": "N/A",
+    "espressoYield": "N/A",
+    "milkQuantity": "N/A",
+    "milkTemperature": "N/A",
+    "ratio": "Standard",
+    "image": "assets/images/iced_and_blended.jpg",
+    "vessel": "iced_glass",
+    "layers": [
+      {
+        "label": "Iced Milk Coffee",
+        "color": "#7B4A2D",
+        "ratio": 0.55
+      },
+      {
+        "label": "Thick Whipped Coffee Foam",
+        "color": "#D8B38C",
+        "ratio": 0.38
+      }
+    ],
+    "ingredients": [
+      "Instant spray-dried coffee (or chilled doppio): 2 tsp / 40 ml",
+      "Cold water: 120 ml",
+      "Sugar: 1–2 tsp (optional)",
+      "Evaporated or chilled milk: 40 ml",
+      "Ice: 8 cubes"
+    ],
+    "equipment": [
+      "Handheld frother / shaker",
+      "Tall glass & straw"
+    ],
+    "steps": [
+      "Add coffee, optional sugar, and 30 ml cold water into a tall glass or shaker.",
+      "Whip vigorously for 20–30 seconds until thick, glossy, caramel-colored foam forms.",
+      "Add 8 ice cubes, pour in remaining cold water and chilled milk, and serve with a straw."
+    ],
+    "baristaNotes": [
+      "Values are standardized café starting guidelines; adjust grind and ratio for bean origin and roast date."
+    ],
+    "variations": [
+      "Sketo (no sugar)",
+      "Metrio (medium sweet)",
+      "Glyko (sweet)"
+    ],
+    "commonMistakes": [
+      "Adding milk before whipping (milk fat prevents dense coffee foam from rising)"
+    ],
+    "scalableBase": [
+      {
+        "name": "Cold water",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "name": "Chilled milk",
+        "amount": 40,
+        "unit": "ml"
+      }
+    ]
+  }
+]

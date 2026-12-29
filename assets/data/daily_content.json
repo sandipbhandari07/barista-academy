@@ -1,0 +1,66 @@
+{
+  "tips": [
+    {
+      "title": "Stir Your Dial-In Espresso",
+      "body": "Espresso stratifies in the cup—always stir thoroughly with a spoon before tasting during morning calibration so you judge true balance, not just crema.",
+      "moduleId": "mod_05"
+    },
+    {
+      "title": "Purge After Every Grind Change",
+      "body": "Commercial grinders retain 4–8 g of coffee in the chute. Always purge after adjusting burrs so your next shot reflects the new grind size.",
+      "moduleId": "mod_04"
+    },
+    {
+      "title": "Stop Steaming 3 °C Early",
+      "body": "Thermal carryover pushes milk up another 3–5 °C after you close the steam valve. Cut steam at 61 °C to land smoothly in the 65 °C sweetness sweet spot.",
+      "moduleId": "mod_07"
+    },
+    {
+      "title": "Never Tap After Tamping",
+      "body": "Knocking the portafilter wall with your tamper cracks the compacted puck away from the basket perimeter and guarantees edge channeling.",
+      "moduleId": "mod_05"
+    },
+    {
+      "title": "Follow the Three-Cloth Rule",
+      "body": "Keep one damp cloth for the steam wand, one dry cloth for portafilter baskets, and one for counters—never cross-contaminate!",
+      "moduleId": "mod_12"
+    },
+    {
+      "title": "Rinse Paper Filters Thoroughly",
+      "body": "Pre-wetting V60 and Chemex filters washes away papery cardboard notes and pre-heats your glass server simultaneously.",
+      "moduleId": "mod_10"
+    },
+    {
+      "title": "Stretch Cold, Roll Warm",
+      "body": "Finish introducing air into milk before the pitcher feels warm to your hand (~37 °C), leaving plenty of vortex time to polish bubbles into satin.",
+      "moduleId": "mod_07"
+    },
+    {
+      "title": "Handle & Spoon on the Right",
+      "body": "Classic café presentation places every ceramic cup handle and teaspoon neatly on the customer's right-hand side—with latte art facing upright.",
+      "moduleId": "mod_09"
+    },
+    {
+      "title": "Check Water Alkalinity First",
+      "body": "If bright Ethiopian coffee tastes flat and chalky no matter how you dial in grind size, test your water's KH alkalinity (target ~40 ppm).",
+      "moduleId": "mod_13"
+    },
+    {
+      "title": "Rest Fresh Espresso Beans",
+      "body": "Beans roasted 1–2 days ago release heavy CO₂ that repels brew water. Rest espresso roasts 7–14 days for syrupy, predictable shots.",
+      "moduleId": "mod_02"
+    }
+  ],
+  "facts": [
+    "Filter coffee is roughly 98.5% water and 1.5% dissolved coffee solids—while classic espresso is ~90% water and 10% dissolved solids!",
+    "Coffee beans are actually the paired seeds inside a bright crimson tropical stone fruit called a coffee cherry.",
+    "Light and dark roasted coffee beans contain nearly identical caffeine by weight—caffeine survives normal roasting temperatures virtually unchanged.",
+    "Over 800 distinct volatile aromatic compounds have been identified in roasted coffee—more than double the number found in fine red wine!",
+    "Milk tastes dramatically sweeter at 55–65 °C without adding sugar because warm lactose dissolves more readily across tongue receptors.",
+    "A single 'peaberry' occurs in about 5% of coffee cherries when only one round seed fertilizes instead of the usual two flat-sided halves.",
+    "The world's entire commercial coffee supply grows inside the tropical 'Bean Belt' between 23.5° North and 23.5° South latitude.",
+    "Only about 30% of a roasted coffee bean is water-soluble; professional baristas target dissolving 18–22% for peak sweetness without bitterness.",
+    "Espresso machines pull shots at 9 Bar (9× atmospheric sea-level pressure), while steam boilers operate at just 1.1–1.5 Bar for dry milk steam.",
+    "Chemex bonded paper filters are 20–30% thicker than standard cone filters, trapping micro-oils for tea-like crystal clarity."
+  ]
+}

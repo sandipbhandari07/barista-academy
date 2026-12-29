@@ -1,0 +1,227 @@
+[
+  {
+    "id": "eq_espresso_machine",
+    "name": "Commercial Espresso Machine",
+    "category": "Core Machines",
+    "svg": "assets/illustrations/equip_espresso_machine.svg",
+    "photo": "assets/images/cafe_operations.jpg",
+    "purpose": "Extracts concentrated espresso under stable 9-bar pressure and 88–92 °C temperature while providing dry 1.1–1.5 bar steam for milk texturing.",
+    "howToUse": [
+      "Verify boiler pressure (1.1–1.5 bar steam) and PID brew temp (88–92 °C) before service.",
+      "Purge each group head for 2 seconds prior to locking in the portafilter.",
+      "Engage pump immediately after locking portafilter to prevent scorching dry coffee grounds.",
+      "Purge steam wand before and immediately after every milk pitcher."
+    ],
+    "correctHandling": "Never lock the portafilter with excessive slam force—turn firmly to ~6 o'clock until sealed to preserve the rubber group gasket.",
+    "cleaningMethod": "Water backflush between rushes; daily chemical backflush with espresso detergent using blind basket; soak shower screens and baskets overnight weekly.",
+    "commonMistakes": [
+      "Skipping pre-shot purge",
+      "Leaving portafilter unlocked so it cools down",
+      "Letting milk bake onto the steam wand"
+    ]
+  },
+  {
+    "id": "eq_burr_grinder",
+    "name": "Commercial Burr Coffee Grinder",
+    "category": "Grinding",
+    "svg": "assets/illustrations/equip_grinder.svg",
+    "photo": "assets/images/coffee_grinding.jpg",
+    "purpose": "Reduces roasted whole beans into highly uniform particles (flat or conical burrs) essential for even espresso or filter extraction.",
+    "howToUse": [
+      "Keep only fresh beans needed for the current shift in the hopper.",
+      "Adjust finer ONLY while burrs are spinning (or empty) to avoid jamming.",
+      "Purge 4–6 g of grounds after any grind-size adjustment to flush old-setting retention.",
+      "Weigh output dose regularly on a 0.1 g scale to verify timed dosing."
+    ],
+    "correctHandling": "Never pour water into the burr chamber; watch out for foreign stones in light-roast single origins.",
+    "cleaningMethod": "Empty and wash bean hopper daily to remove rancid coffee oils; vacuum chute weekly; disassemble and dry-brush burrs every 1–2 weeks.",
+    "commonMistakes": [
+      "Dialing finer while motor is stopped with beans jammed between burrs",
+      "Never purging retention after changing grind size"
+    ]
+  },
+  {
+    "id": "eq_portafilter",
+    "name": "Portafilter & Precision Baskets",
+    "category": "Espresso",
+    "svg": "assets/illustrations/equip_portafilter.svg",
+    "photo": "assets/images/espresso_equipment.jpg",
+    "purpose": "Holds the precision-perforated filter basket (single 9–11 g, double 16–18 g, or triple 20–22 g) and locks onto the group head to contain 9 bar of pressure.",
+    "howToUse": [
+      "Keep the portafilter resting locked in the group head whenever idle to stay thermally stable.",
+      "Knock out spent puck, wipe basket completely dry with a dedicated towel before dosing.",
+      "Check spout alignment or use a bottomless (naked) portafilter for channeling diagnostics."
+    ],
+    "correctHandling": "Rest spouts flat on a silicone tamping mat or tamping fork—never tamp directly on counter granite.",
+    "cleaningMethod": "Rinse under group head after every shot; soak metal body (keep wood handles out!) in hot espresso detergent solution at closing.",
+    "commonMistakes": [
+      "Dosing into a wet basket",
+      "Soaking wooden handles in detergent water"
+    ]
+  },
+  {
+    "id": "eq_tamper",
+    "name": "Calibrated Espresso Tamper",
+    "category": "Puck Prep",
+    "svg": "assets/illustrations/equip_tamper.svg",
+    "photo": "assets/images/espresso_equipment.jpg",
+    "purpose": "Compacts distributed coffee grounds into a dense, perfectly level puck of uniform resistance so pressurized water extracts evenly.",
+    "howToUse": [
+      "Match tamper diameter to basket (typically 58.5 mm for 58 mm precision baskets).",
+      "Align wrist straight with elbow at 90° and apply firm, level downward pressure until grounds stop compressing (~12–15 kg / 25–30 lb).",
+      "Lift cleanly straight up without tapping the side of the portafilter."
+    ],
+    "correctHandling": "Place tamper upright on its base or dedicated silicone mat; avoid dropping because even tiny base dents distort puck edges.",
+    "cleaningMethod": "Wipe stainless base dry after each service and wash with mild warm soapy water daily.",
+    "commonMistakes": [
+      "Tamping at an angle (causes one-sided channeling)",
+      "Tapping portafilter side after tamping (cracks puck seal)"
+    ]
+  },
+  {
+    "id": "eq_wdt",
+    "name": "WDT & Distribution Tools",
+    "category": "Puck Prep",
+    "svg": "assets/illustrations/equip_wdt.svg",
+    "photo": "assets/images/espresso_equipment.jpg",
+    "purpose": "Weiss Distribution Technique (WDT) uses thin 0.3–0.4 mm needles to break clumps and homogenize coffee bed density from bottom to top prior to tamping.",
+    "howToUse": [
+      "Attach a magnetic dosing funnel to prevent grounds spilling over.",
+      "Stir deeply from the bottom of the basket upward in small overlapping circles, finishing with a gentle surface rake.",
+      "Give one gentle vertical tap on the mat to settle the bed, then tamp level."
+    ],
+    "correctHandling": "Store upright in its protective stand so fine needles never bend or poke baristas.",
+    "cleaningMethod": "Brush needles dry daily and wipe with food-safe alcohol weekly.",
+    "commonMistakes": [
+      "Using thick needles (>0.5 mm) which plow trenches instead of declumping",
+      "Only skimming the top 2 mm instead of reaching the bottom"
+    ]
+  },
+  {
+    "id": "eq_milk_pitcher",
+    "name": "Stainless Steel Milk Pitcher",
+    "category": "Milk & Latte Art",
+    "svg": "assets/illustrations/equip_milk_pitcher.svg",
+    "photo": "assets/images/milk_steaming.jpg",
+    "purpose": "Conducts temperature feedback to the barista's palm, promotes a smooth milk vortex during steaming, and shapes the milk stream via its spout for latte art.",
+    "howToUse": [
+      "Select pitcher size to match milk volume (12 oz for cortado/piccolo/flat white, 20 oz for lattes/double beverages).",
+      "Fill cold milk right below the base of the spout crease to leave room for 20–40% volume expansion.",
+      "Swirl aggressively after steaming to polish glossy wet-paint microfoam before pouring."
+    ],
+    "correctHandling": "Keep dedicated, color-coded pitchers for dairy vs oat/soy/almond milks to prevent allergen cross-contact.",
+    "cleaningMethod": "Rinse thoroughly with cold water immediately after each drink; sanitize in commercial dishwasher or hot sanitizer at shift close.",
+    "commonMistakes": [
+      "Overfilling pitcher past the spout crease",
+      "Re-steaming previously heated milk"
+    ]
+  },
+  {
+    "id": "eq_scale",
+    "name": "Precision Barista Scale (0.1 g)",
+    "category": "Calibration",
+    "svg": "assets/illustrations/equip_scale.svg",
+    "photo": "assets/images/espresso_equipment.jpg",
+    "purpose": "Measures coffee dose, espresso yield, and pour-over water weight to 0.1 g accuracy with an integrated shot/brew timer.",
+    "howToUse": [
+      "Tare the portafilter or cup before dosing or pulling espresso.",
+      "Monitor both weight (g) and elapsed time (s) simultaneously to hit exact brew ratios (e.g., 18 g in → 36–45 g out in 25–30 s).",
+      "Place on a level, vibration-free surface away from steam blasts."
+    ],
+    "correctHandling": "Never submerge the scale; use its silicone heat pad to shield electronics from hot espresso cups and carafes.",
+    "cleaningMethod": "Wipe gently with a slightly damp microfiber cloth and calibrate periodically using a 100 g calibration weight.",
+    "commonMistakes": [
+      "Measuring espresso purely by volume (crema volume varies dramatically by roast freshness)",
+      "Letting cup touch the espresso machine grate while weighing"
+    ]
+  },
+  {
+    "id": "eq_knock_box",
+    "name": "Barista Knock Box",
+    "category": "Espresso",
+    "svg": "assets/illustrations/equip_knock_box.svg",
+    "photo": "assets/images/espresso_equipment.jpg",
+    "purpose": "Safely absorbs the impact of knocking spent espresso pucks out of portafilters via a cushioned vulcanized rubber knock bar.",
+    "howToUse": [
+      "Invert portafilter swiftly and tap the metal rim firmly—not the basket edge alone—onto the rubber bar.",
+      "Empty regularly before coffee pucks pile up to touch the bar."
+    ],
+    "correctHandling": "Inspect rubber sleeve periodically; replace if split so metal-on-metal impact doesn't dent portafilters.",
+    "cleaningMethod": "Empty compostable grounds at close and wash box and removable bar with hot soapy water daily to prevent mold.",
+    "commonMistakes": [
+      "Letting wet coffee grounds sit overnight growing white mold",
+      "Banging the handle instead of the head"
+    ]
+  },
+  {
+    "id": "eq_thermometer",
+    "name": "Milk Steaming Thermometer",
+    "category": "Milk & Latte Art",
+    "svg": "assets/illustrations/equip_thermometer.svg",
+    "photo": "assets/images/milk_steaming.jpg",
+    "purpose": "Accurately monitors milk temperature in real time to hit Kids (45–50 °C / 55–60 °C), Regular (55–65 °C), and Extra Hot (70–75 °C) targets.",
+    "howToUse": [
+      "Clip probe vertically inside the pitcher so the sensing tip sits mid-liquid without touching the bottom metal.",
+      "Shut off steam 3–5 °C BEFORE the target temperature to account for thermal carryover.",
+      "Essential for beginners and mandatory for Kids Steamers."
+    ],
+    "correctHandling": "Never bend the bimetal probe stem; calibrate in an ice-water slurry (0 °C / 32 °F) monthly.",
+    "cleaningMethod": "Rinse and wipe probe with a dedicated food-safe sanitizer cloth immediately after use.",
+    "commonMistakes": [
+      "Waiting until the needle hits 65 °C before turning steam off (carryover pushes milk past 72 °C)"
+    ]
+  },
+  {
+    "id": "eq_shot_glass",
+    "name": "Graduated Espresso Shot Glass",
+    "category": "Espresso",
+    "svg": "assets/illustrations/equip_shot_glass.svg",
+    "photo": "assets/images/espresso_extraction.jpg",
+    "purpose": "Displays espresso volume (ml/oz), crema thickness, and extraction color layering—especially useful for iced drinks, layered macchiatos, and visual training.",
+    "howToUse": [
+      "Pre-warm before pulling hot drinks so glass doesn't sap shot heat.",
+      "Observe the three distinct layers: dark heart, caramel body, and golden-hazelnut crema."
+    ],
+    "correctHandling": "Avoid pouring boiling water into freezer-chilled glass to prevent thermal shock cracking.",
+    "cleaningMethod": "Rinse immediately after pouring so coffee oils don't stain volume markings.",
+    "commonMistakes": [
+      "Letting espresso sit in a cold shot glass for over 30 seconds before pouring"
+    ]
+  },
+  {
+    "id": "eq_cleaning_brush",
+    "name": "Group-Head & Grinder Cleaning Brushes",
+    "category": "Sanitation",
+    "svg": "assets/illustrations/equip_cleaning_brush.svg",
+    "photo": "assets/images/espresso_equipment.jpg",
+    "purpose": "Keeps group-head gaskets, shower screens, grinder chutes, and work surfaces free of trapped rancid coffee grounds.",
+    "howToUse": [
+      "Use an angled group-head brush with water fins while pulsing hot water to scrub coffee grounds from the group gasket.",
+      "Keep a separate dry natural-bristle brush exclusively for grinder chutes and counter sweeping."
+    ],
+    "correctHandling": "Never mix wet group-head brushes with dry grinder brushes—moisture causes clumping and rust in grinders.",
+    "cleaningMethod": "Wash group brush with espresso detergent weekly; replace frayed bristles promptly.",
+    "commonMistakes": [
+      "Using a wet brush inside the coffee grinder",
+      "Burning knuckles by skipping water-deflecting group brush handles"
+    ]
+  },
+  {
+    "id": "eq_water_filter",
+    "name": "Commercial Water Filtration System",
+    "category": "Water Science",
+    "svg": "assets/illustrations/equip_water_filter.svg",
+    "photo": "assets/images/cafe_operations.jpg",
+    "purpose": "Removes chlorine, off-odors, sediment, and excess scale-forming calcium while preserving ideal magnesium and bicarbonate buffer for sweet coffee extraction.",
+    "howToUse": [
+      "Test incoming and filtered water monthly using GH/KH drop kits and a digital TDS meter.",
+      "Target 75–150 ppm TDS, 50–85 ppm total hardness, and ~40 ppm alkalinity (SCA guidelines)."
+    ],
+    "correctHandling": "Log cartridge installation date and flow-meter liters; replace cartridges before bypass capacity expires.",
+    "cleaningMethod": "Flush new carbon/resin cartridges thoroughly to drain before connecting to espresso machine boilers.",
+    "commonMistakes": [
+      "Using completely distilled 0 ppm water (causes flat coffee AND corrodes boilers)",
+      "Ignoring scale buildup until solenoid valves clog"
+    ]
+  }
+]

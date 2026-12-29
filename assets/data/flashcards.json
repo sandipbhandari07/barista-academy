@@ -1,0 +1,450 @@
+[
+  {
+    "id": "fc01",
+    "deckId": "deck_terminology",
+    "front": "Terroir",
+    "back": "The unique combination of altitude, climate, volcanic soil, rainfall, and micro-environment that gives coffee its regional flavor identity.",
+    "hint": "Think origin taste"
+  },
+  {
+    "id": "fc02",
+    "deckId": "deck_terminology",
+    "front": "Specialty Coffee (SCA)",
+    "back": "Arabica coffee scoring 80+ points on the SCA 100-point cupping scale with zero Category 1 primary green defects.",
+    "hint": "Minimum score?"
+  },
+  {
+    "id": "fc03",
+    "deckId": "deck_terminology",
+    "front": "Third-Wave Coffee",
+    "back": "Artisanal coffee movement treating coffee like fine wine—emphasizing farm traceability, lighter terroir-focused roasting, and precision craft brewing.",
+    "hint": "Coffee waves"
+  },
+  {
+    "id": "fc04",
+    "deckId": "deck_terminology",
+    "front": "Washed Process",
+    "back": "Removing cherry skin and fermenting away fruit mucilage in water before drying—producing crisp acidity and clean terroir clarity.",
+    "hint": "Wet process"
+  },
+  {
+    "id": "fc05",
+    "deckId": "deck_terminology",
+    "front": "Natural Process",
+    "back": "Drying the whole intact coffee cherry in the sun before hulling—imparting jammy fruit sweetness and syrupy full body.",
+    "hint": "Dry process"
+  },
+  {
+    "id": "fc06",
+    "deckId": "deck_terminology",
+    "front": "Degassing",
+    "back": "Natural release of trapped CO₂ gas from roasted coffee beans over 5–21 days post-roast so extraction stabilizes.",
+    "hint": "Why rest beans?"
+  },
+  {
+    "id": "fc07",
+    "deckId": "deck_terminology",
+    "front": "Blooming",
+    "back": "Initial 30–45 s pre-wetting pour (2–3× coffee weight) in filter brewing that lets CO₂ escape for even saturation.",
+    "hint": "First pour"
+  },
+  {
+    "id": "fc08",
+    "deckId": "deck_terminology",
+    "front": "Crema",
+    "back": "Golden-hazelnut emulsified foam of coffee oils and trapped CO₂ bubbles floating atop freshly pulled espresso.",
+    "hint": "Top espresso layer"
+  },
+  {
+    "id": "fc09",
+    "deckId": "deck_equipment",
+    "front": "3-Way Solenoid Valve",
+    "back": "Electromagnetic valve that relieves pressurized water off the espresso puck into the drip tray when brewing stops, leaving a dry knockable puck.",
+    "hint": "Prevents sneeze"
+  },
+  {
+    "id": "fc10",
+    "deckId": "deck_equipment",
+    "front": "OPV (Over-Pressure Valve)",
+    "back": "Spring-calibrated internal valve that caps espresso pump brew pressure smoothly at target 9 Bar.",
+    "hint": "Pressure regulator"
+  },
+  {
+    "id": "fc11",
+    "deckId": "deck_equipment",
+    "front": "PID Controller",
+    "back": "Proportional-Integral-Derivative electronic thermostat keeping espresso boiler brew temperature rock-steady within ±0.2 °C.",
+    "hint": "Thermal accuracy"
+  },
+  {
+    "id": "fc12",
+    "deckId": "deck_equipment",
+    "front": "WDT Tool",
+    "back": "Weiss Distribution Technique tool with thin 0.3–0.4 mm needles used to declump and level grounds inside the basket before tamping.",
+    "hint": "Puck prep needles"
+  },
+  {
+    "id": "fc13",
+    "deckId": "deck_equipment",
+    "front": "Blind Basket",
+    "back": "Solid unperforated portafilter basket used for daily pressurized water and chemical detergent backflushing.",
+    "hint": "Cleaning basket"
+  },
+  {
+    "id": "fc14",
+    "deckId": "deck_equipment",
+    "front": "Grinder Retention",
+    "back": "Coffee grounds left trapped inside the burr chamber/chute between doses—must be purged (4–6 g) whenever grind size changes.",
+    "hint": "Always purge!"
+  },
+  {
+    "id": "fc15",
+    "deckId": "deck_equipment",
+    "front": "Flat vs Conical Burrs",
+    "back": "Flat burrs yield unimodal clarity & bright sweetness; conical burrs run cooler and create classic syrupy espresso body.",
+    "hint": "Burr geometry"
+  },
+  {
+    "id": "fc16",
+    "deckId": "deck_equipment",
+    "front": "Three-Cloth Rule",
+    "back": "Sanitation standard keeping 3 separate cloths: (1) Damp steam-wand cloth, (2) Dry portafilter basket cloth, (3) Counter spill cloth.",
+    "hint": "Bar hygiene"
+  },
+  {
+    "id": "fc17",
+    "deckId": "deck_espresso",
+    "front": "Standard Machine Benchmarks",
+    "back": "Brew Pressure: 9 Bar | Steam Pressure: 1.1–1.5 Bar | Shower Head: 88–92 °C | Hot Water Tap: 95–98 °C.",
+    "hint": "Core numbers"
+  },
+  {
+    "id": "fc18",
+    "deckId": "deck_espresso",
+    "front": "Single & Double Espresso Standards",
+    "back": "Single Spout: 9–11 g in → 25–30 ml out | Double Spout: 16–18 g in → 40–45 ml out (1:2.5 manual standard; 1:2 modern specialty starting point).",
+    "hint": "Dose & Yield"
+  },
+  {
+    "id": "fc19",
+    "deckId": "deck_espresso",
+    "front": "Ristretto / Normale / Lungo",
+    "back": "Ristretto ~1:1.5 (syrupy, punchy) | Normale ~1:2 (balanced) | Standard Café ~1:2.5 | Lungo ~1:3–1:3.3 (55–60 ml, lighter & longer).",
+    "hint": "Ratio spectrum"
+  },
+  {
+    "id": "fc20",
+    "deckId": "deck_espresso",
+    "front": "Channeling",
+    "back": "High-pressure water drilling uneven tunnels through weak spots/clumps in a coffee puck—tastes simultaneously sour and dry/astringent.",
+    "hint": "Bottomless spritz"
+  },
+  {
+    "id": "fc21",
+    "deckId": "deck_espresso",
+    "front": "Under-Extraction Symptoms",
+    "back": "Fast shot (<22 s), pale thin body, sharp sour/salty taste, short hollow finish. First fix: grind FINER.",
+    "hint": "Too fast & sour"
+  },
+  {
+    "id": "fc22",
+    "deckId": "deck_espresso",
+    "front": "Over-Extraction Symptoms",
+    "back": "Slow sluggish shot (>35 s), dark thin crema, harsh bitter/astringent/burnt taste. First fix: grind COARSER.",
+    "hint": "Too slow & bitter"
+  },
+  {
+    "id": "fc23",
+    "deckId": "deck_espresso",
+    "front": "Pre-Infusion",
+    "back": "Low-pressure wetting phase (2–4 bar for 3–8 s) gently saturating the dry puck to seal micro-cracks before full 9-bar pressure hits.",
+    "hint": "Gentle start"
+  },
+  {
+    "id": "fc24",
+    "deckId": "deck_espresso",
+    "front": "Dialing-In Golden Rule",
+    "back": "Lock Dose & Target Yield first, adjust ONLY Grind Size one step at a time, purge retention, stir espresso, and taste.",
+    "hint": "One variable!"
+  },
+  {
+    "id": "fc25",
+    "deckId": "deck_beans",
+    "front": "Arabica vs Robusta",
+    "back": "Arabica: oval, S-crease, 1.2–1.5% caffeine, high altitude, sweet & aromatic. Robusta: round, straight crease, 2.2–2.7% caffeine, thick crema & earthy.",
+    "hint": "Two big species"
+  },
+  {
+    "id": "fc26",
+    "deckId": "deck_beans",
+    "front": "Liberica & Excelsa",
+    "back": "Liberica (~1–2% supply) has large asymmetrical beans with smoky/woody/jackfruit notes; Excelsa (Liberica var.) adds tart dark-fruit complexity.",
+    "hint": "Rare species"
+  },
+  {
+    "id": "fc27",
+    "deckId": "deck_beans",
+    "front": "Quaker Defect",
+    "back": "Unripe coffee bean lacking sugars that stays pale tan after roasting and creates papery, raw-peanut flavors.",
+    "hint": "Pale roast bean"
+  },
+  {
+    "id": "fc28",
+    "deckId": "deck_beans",
+    "front": "Peaberry",
+    "back": "Natural single round seed formed inside ~5% of coffee cherries when only one ovule fertilizes instead of two.",
+    "hint": "Single round seed"
+  },
+  {
+    "id": "fc29",
+    "deckId": "deck_beans",
+    "front": "Maillard Reaction",
+    "back": "Chemical reaction between amino acids and sugars starting ~150 °C that generates brown pigments and complex roasted coffee aromas.",
+    "hint": "Browning chemistry"
+  },
+  {
+    "id": "fc30",
+    "deckId": "deck_beans",
+    "front": "First Crack vs Second Crack",
+    "back": "First Crack (~196–205 °C): loud popcorn snap marking light-medium readiness. Second Crack (~224–230 °C): rapid crackle pushing oils to surface for dark roasts.",
+    "hint": "Roast milestones"
+  },
+  {
+    "id": "fc31",
+    "deckId": "deck_beans",
+    "front": "Development Time Ratio (DTR)",
+    "back": "Percentage of total roast duration occurring after First Crack (typically 14–22%), balancing vibrant acidity vs caramel sweetness.",
+    "hint": "Post-crack %"
+  },
+  {
+    "id": "fc32",
+    "deckId": "deck_beans",
+    "front": "Light vs Dark Solubility",
+    "back": "Dark roasts are brittle and porous so they extract FASTER and prefer cooler water (86–90 °C); dense light roasts extract slower and shine at 92–94 °C.",
+    "hint": "Water temp link"
+  },
+  {
+    "id": "fc33",
+    "deckId": "deck_recipes",
+    "front": "Flat White Standard",
+    "back": "Double Espresso + 170–180 ml steamed milk (65 °C) with thin 15% velvety microfoam. Served in Short cup / 8 oz TA.",
+    "hint": "Thinner than Latte"
+  },
+  {
+    "id": "fc34",
+    "deckId": "deck_recipes",
+    "front": "Café Latte Standard",
+    "back": "Single Espresso + 180–200 ml steamed milk (65 °C) with 1 cm (25%) silky microfoam. Served in Short cup / 12 oz TA.",
+    "hint": "25% foam"
+  },
+  {
+    "id": "fc35",
+    "deckId": "deck_recipes",
+    "front": "Regular vs Australian Cappuccino",
+    "back": "Regular: Single + 150–160 ml milk, 50% foam (55–65 °C). Australian: 25–30% microfoam + 4 g cocoa dusting. Both 8 oz.",
+    "hint": "Foam & cocoa"
+  },
+  {
+    "id": "fc36",
+    "deckId": "deck_recipes",
+    "front": "Cortado vs Piccolo",
+    "back": "Cortado: Double Espresso + 60 ml silky milk (5 oz cup, 70 °C). Piccolo: Single Espresso + 90 ml microfoam (demitasse, 55–65 °C).",
+    "hint": "Small strong milk"
+  },
+  {
+    "id": "fc37",
+    "deckId": "deck_recipes",
+    "front": "Java's Café Mocha",
+    "back": "Doppio + 30 g grated dark chocolate compound steamed with 150 ml milk to 75 °C, topped with 30 g whipped cream, drizzle, 2 g chocolate & 3 marshmallows.",
+    "hint": "Real dark chocolate"
+  },
+  {
+    "id": "fc38",
+    "deckId": "deck_recipes",
+    "front": "Kids Steamer Safety Rule",
+    "back": "250 ml chilled milk + 30 ml flavored syrup steamed STRICTLY to 55–60 °C (Baby Temp) verified by thermometer. Never overheat!",
+    "hint": "Child safety"
+  },
+  {
+    "id": "fc39",
+    "deckId": "deck_recipes",
+    "front": "Cold Takeaway Lid Rule",
+    "back": "Flat Lids for cold beverages WITHOUT whipped cream (Iced Latte, Iced Americano). Dome Lids for cold/blended drinks TOPPED with whipped cream.",
+    "hint": "Flat vs Dome"
+  },
+  {
+    "id": "fc40",
+    "deckId": "deck_recipes",
+    "front": "Mandatory Long Spoon Drinks",
+    "back": "Blended Mocha, Double Fun Vanilla Mocha, Browniccino, Java Chips Frappe, Blended Matcha Tea, and Oreo Cookies Shake MUST be served with a long spoon.",
+    "hint": "Serving standard"
+  },
+  {
+    "id": "fc41",
+    "deckId": "deck_brewing",
+    "front": "Hario V60 Standard",
+    "back": "20 g medium-coarse coffee : 320 ml water (1:16), 85–90 °C, 3 pours (60 ml bloom 45 s + 130 ml + 130 ml), 3:00–3:30 min.",
+    "hint": "3 pours"
+  },
+  {
+    "id": "fc42",
+    "deckId": "deck_brewing",
+    "front": "AeroPress Inverted Standard",
+    "back": "20 g medium-coarse coffee : 280 ml water (1:14), 60 ml bloom 45 s + stir + steep, invert and press gently (3:00–3:30 min).",
+    "hint": "Stop at hiss!"
+  },
+  {
+    "id": "fc43",
+    "deckId": "deck_brewing",
+    "front": "French Press Standard",
+    "back": "20–25 g coarse coffee at 1:14 ratio, 45 s bloom + stir, steep 3:30–4:00 min, press gently and decant immediately.",
+    "hint": "Full immersion"
+  },
+  {
+    "id": "fc44",
+    "deckId": "deck_brewing",
+    "front": "Chemex Standard",
+    "back": "Medium-coarse grind, 1:15–1:16 ratio, 92–94 °C, 4:00–4:30 min; place triple-ply filter side across spout channel for crystal clarity.",
+    "hint": "Thick bonded paper"
+  },
+  {
+    "id": "fc45",
+    "deckId": "deck_brewing",
+    "front": "Moka Pot Best Practice",
+    "back": "Pre-fill bottom chamber with hot ~90 °C water below safety valve, fill funnel level with fine-medium grounds (DO NOT tamp), brew on low heat, halt before sputtering.",
+    "hint": "No tamping!"
+  },
+  {
+    "id": "fc46",
+    "deckId": "deck_brewing",
+    "front": "Cold Brew Standard",
+    "back": "Extra-coarse grind steeped 14–18 hours in cold filtered water at 1:8 (concentrate) or 1:12 (ready-to-drink); double-filter for smooth low-acid sweetness.",
+    "hint": "Cold steep"
+  },
+  {
+    "id": "fc47",
+    "deckId": "deck_brewing",
+    "front": "Turkish Coffee (Cezve)",
+    "back": "Extra-fine flour powder (<150 µm) at ~1:9–1:10 ratio heated gently without stirring until thick foam rises; remove right before boiling.",
+    "hint": "Never hard boil"
+  },
+  {
+    "id": "fc48",
+    "deckId": "deck_brewing",
+    "front": "Commercial Batch Brew",
+    "back": "60 g coffee per liter (~1:16.7), medium-coarse grind, 92–95 °C, 4:30–5:30 min into insulated thermal airpot; discard after 60–90 min.",
+    "hint": "60 g/L rule"
+  },
+  {
+    "id": "fc49",
+    "deckId": "deck_latte_art",
+    "front": "High vs Low Pour Physics",
+    "back": "HIGH pour (5–7 cm) pierces under crema to build mahogany canvas; LOW pour (touching surface) floats crisp white microfoam for art.",
+    "hint": "Height controls contrast"
+  },
+  {
+    "id": "fc50",
+    "deckId": "deck_latte_art",
+    "front": "Cup Tilt Angle",
+    "back": "Tilt cup 40–45° toward the pitcher at start to minimize drop distance, leveling smoothly as liquid approaches the rim.",
+    "hint": "Shorten drop"
+  },
+  {
+    "id": "fc51",
+    "deckId": "deck_latte_art",
+    "front": "Classic Heart Execution",
+    "back": "Integrate to 60% → drop spout at center to bloom white orb → lift spout 4 cm → draw thin stream straight forward to form point.",
+    "hint": "Lift before cut!"
+  },
+  {
+    "id": "fc52",
+    "deckId": "deck_latte_art",
+    "front": "Tulip Push-Pause Rhythm",
+    "back": "Integrate to 55% → push white lobe & stop → place spout behind & push lobe 2 into lobe 1 so it wraps → add heart → lift & slice.",
+    "hint": "Wrap crescents"
+  },
+  {
+    "id": "fc53",
+    "deckId": "deck_latte_art",
+    "front": "Classic Rosetta Wiggle",
+    "back": "Relaxed wrist-pivot oscillation (3–4/sec) while retreating steadily backward, ending with a tiny heart and thin lifted stem cut.",
+    "hint": "Wrist, not elbow"
+  },
+  {
+    "id": "fc54",
+    "deckId": "deck_latte_art",
+    "front": "Graceful Swan Sequence",
+    "back": "Pour base → half-rosetta wing right-of-center → glide along wing's left edge → lift & sweep S-curve neck → drop tiny heart head.",
+    "hint": "Advanced asymmetric"
+  },
+  {
+    "id": "fc55",
+    "deckId": "deck_latte_art",
+    "front": "Cup Handle Orientation",
+    "back": "Hold cup handle pointing at 3 o'clock while pouring straight ahead so finished latte art faces right-handed guests upright.",
+    "hint": "Guest view"
+  },
+  {
+    "id": "fc56",
+    "deckId": "deck_latte_art",
+    "front": "Free Pour vs Etching",
+    "back": "Free pouring relies strictly on pitcher flow and foam buoyancy; etching draws crisp lines through caramel/chocolate sauce with an etching pen.",
+    "hint": "Two techniques"
+  },
+  {
+    "id": "fc57",
+    "deckId": "deck_science",
+    "front": "SCA Water Target Specs",
+    "back": "TDS: 75–150 ppm | General Hardness (GH): 50–85 ppm | Alkalinity (KH): ~40 ppm | pH: 6.5–7.5 | Free Chlorine: 0 ppm.",
+    "hint": "98.5% of filter coffee"
+  },
+  {
+    "id": "fc58",
+    "deckId": "deck_science",
+    "front": "Magnesium vs Calcium",
+    "back": "Magnesium (Mg²⁺) binds fruity, sweet flavor compounds cleanly; Calcium (Ca²⁺) enhances creamy body but causes boiler scale in excess.",
+    "hint": "Good minerals"
+  },
+  {
+    "id": "fc59",
+    "deckId": "deck_science",
+    "front": "Alkalinity (KH) Impact",
+    "back": "Bicarbonate buffers coffee acidity: too high (>80 ppm) makes coffee flat & chalky; too low (<15 ppm) leaves harsh vinegary sourness.",
+    "hint": "Acid buffer"
+  },
+  {
+    "id": "fc60",
+    "deckId": "deck_science",
+    "front": "Extraction Yield Formula",
+    "back": "EY % = (Beverage Weight × Brew TDS %) ÷ Dry Coffee Dose. Classic balanced SCA sweet spot = 18–22%.",
+    "hint": "Math of balance"
+  },
+  {
+    "id": "fc61",
+    "deckId": "deck_science",
+    "front": "Strength (TDS %) Benchmarks",
+    "back": "Filter coffee ≈ 1.15–1.45% TDS (~98.6% water). Espresso ≈ 8–12% TDS (~90% water). Strength is controlled mainly by Brew Ratio.",
+    "hint": "Concentration"
+  },
+  {
+    "id": "fc62",
+    "deckId": "deck_science",
+    "front": "Order of Flavor Extraction",
+    "back": "1st: Bright Acids & Salts (fast) → 2nd: Sugars & Caramel Sweetness (middle) → 3rd: Heavy Bitter Tannins & Astringency (slow).",
+    "hint": "Solubility order"
+  },
+  {
+    "id": "fc63",
+    "deckId": "deck_science",
+    "front": "Milk Temperature Science",
+    "back": "Kids: 45–50 °C (Steamer 55–60 °C) | Regular Sweet Spot: 55–65 °C | Extra Hot: 70–75 °C. Above 70 °C whey proteins denature and scald.",
+    "hint": "Lactose sweet spot"
+  },
+  {
+    "id": "fc64",
+    "deckId": "deck_science",
+    "front": "Temperature Carryover",
+    "back": "Steamed milk rises an additional 3–5 °C after closing the steam valve—always stop steaming slightly early!",
+    "hint": "Stop at 61 °C for 65 °C"
+  }
+]

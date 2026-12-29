@@ -1,0 +1,181 @@
+[
+  {
+    "id": "la_heart",
+    "name": "Classic Heart",
+    "difficulty": "Beginner",
+    "svg": "assets/illustrations/latte_heart.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Glossy wet-paint microfoam, ~20–25% volume expansion (55–65 °C).",
+    "cupPositioning": "Tilt cup 35–45° toward the pitcher so milk reaches the center smoothly without breaking crema.",
+    "pouringAngle": "Start high (6–8 cm) for integration, then drop spout almost touching the liquid surface.",
+    "pouringSpeed": "Steady medium stream to integrate (fill to 60%), gentle confident push in center, then lift and slice cleanly through.",
+    "steps": [
+      "Swirl espresso to smooth crema and polish steamed milk until glossy.",
+      "Tilt cup 40° and pour from 6 cm high in slow circles to sink milk beneath crema until cup is 60% full.",
+      "Lower pitcher spout directly onto the crema just past center and increase flow slightly until a white orb blooms.",
+      "Hold steady as the circle expands while gradually leveling the cup.",
+      "Lift pitcher 4 cm and draw a thin stream straight forward through the orb to form the heart's pointed tip."
+    ],
+    "commonMistakes": [
+      "Starting the white pour too early (before 60% full)",
+      "Forgetting to lift the spout before slicing through (drags thick foam smudge)"
+    ],
+    "practiceExercise": "Practice pouring water with 1 drop of dish soap (steamed like milk) into dark soy-sauce/food-colored water to master flow control and height transitions."
+  },
+  {
+    "id": "la_tulip",
+    "name": "3-Stack Tulip",
+    "difficulty": "Beginner-Intermediate",
+    "svg": "assets/illustrations/latte_tulip.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Silky, slightly fluid microfoam (~20% expansion) so stacked lobes wrap gracefully.",
+    "cupPositioning": "Tilt 40° at start, leveling steadily as each petal stacks.",
+    "pouringAngle": "Spout nearly kissing the crema during each push, lifted cleanly between pauses.",
+    "pouringSpeed": "Rhythmic burst-pause-push cadence: push lobe 1, stop, push lobe 2 into lobe 1, stop, finish with mini heart.",
+    "steps": [
+      "Integrate milk cleanly from 6 cm height until cup is 55% full.",
+      "Drop spout close at center-back and pour a small white dot, pushing gently forward, then cut flow cleanly.",
+      "Place spout just behind the first dot and push a second lobe into it so the first wraps around like a crescent.",
+      "Pour a third smaller heart-dot at the top.",
+      "Lift spout 4 cm and slice cleanly from top to bottom through all three layers."
+    ],
+    "commonMistakes": [
+      "Hesitating too long between pours so foam stiffens",
+      "Pushing too far back instead of driving into the previous petal"
+    ],
+    "practiceExercise": "Master a clean 2-stack (monk's head + heart) 10 times in a row before adding the third layer."
+  },
+  {
+    "id": "la_rosetta",
+    "name": "Classic Rosetta",
+    "difficulty": "Intermediate",
+    "svg": "assets/illustrations/latte_rosetta.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Fluid, super-fine microfoam (~15–20% expansion); overly thick foam will clump leaves together.",
+    "cupPositioning": "Start at 45° tilt and synchronize un-tilting smoothly as you draw backward.",
+    "pouringAngle": "Pitcher spout resting right on the cup rim, pivoting from the wrist—not the entire arm.",
+    "pouringSpeed": "Consistent rhythmic side-to-side wrist wiggle (3–4 oscillations/sec) while retreating slowly backward.",
+    "steps": [
+      "Integrate espresso and milk smoothly to 55% cup capacity.",
+      "Drop spout close at the center to anchor a base wave.",
+      "Begin a relaxed, rhythmic wrist wiggle side-to-side while slowly drifting backward toward the rim.",
+      "Pause wiggle at the top edge to form a tiny final heart.",
+      "Lift pitcher 5 cm and draw a razor-thin line straight down the center stem."
+    ],
+    "commonMistakes": [
+      "Shaking the whole elbow instead of pivoting smoothly from the wrist",
+      "Pulling backward too fast creating stretched, sparse lines"
+    ],
+    "practiceExercise": "Practice dry wrist-wiggle cadence with a pencil or water pitcher to build effortless symmetry."
+  },
+  {
+    "id": "la_stacked_tulip",
+    "name": "5-Stack Tulip",
+    "difficulty": "Intermediate-Advanced",
+    "svg": "assets/illustrations/latte_stacked_tulip.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Ultra-smooth, thin glossy microfoam (~15–18% stretch) for crisp thin petal separation.",
+    "cupPositioning": "Deep 45° tilt allowing early low-surface pours around 45–50% cup fill.",
+    "pouringAngle": "Tight spout proximity to maximize contrast between dark crema rings and white petals.",
+    "pouringSpeed": "Brisk, crisp micro-pushes with sharp stops so cup doesn't overflow before the 5th stack.",
+    "steps": [
+      "Integrate cleanly only to 45–50% so plenty of room remains for 5 layers.",
+      "Pour a wide foundational base petal by wiggling slightly while pushing forward.",
+      "Stack layers 2, 3, and 4 using progressively shorter, sharper pushes right into the center of each previous crescent.",
+      "Finish with a delicate 5th top heart.",
+      "Lift high and pull cleanly through the center axis."
+    ],
+    "commonMistakes": [
+      "Overfilling during integration so layers 4 and 5 spill over the rim",
+      "Inconsistent flow causing uneven lopsided petals"
+    ],
+    "practiceExercise": "Count out loud 'base — two — three — four — five — cut' to lock down smooth cadence."
+  },
+  {
+    "id": "la_leaf",
+    "name": "Botanical Leaf (Slowsetta)",
+    "difficulty": "Intermediate",
+    "svg": "assets/illustrations/latte_leaf.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Silky medium-thin microfoam (~18–20% stretch).",
+    "cupPositioning": "40° tilt transitioning smoothly to flat.",
+    "pouringAngle": "Low spout tucked tightly into the surface for bold broad leaf lobes.",
+    "pouringSpeed": "Slower, wider wrist oscillation (1.5–2 oscillations/sec) than a classic rosetta.",
+    "steps": [
+      "Integrate to 55% keeping dark uniform canvas.",
+      "Lower spout and push forward slightly to create a wide rounded leaf base.",
+      "Use slow, deliberate wide wrist arcs as you retreat slowly to create plump, distinct foliage ribs.",
+      "Cap with a pointed heart tip, lift high, and slice smoothly down the spine."
+    ],
+    "commonMistakes": [
+      "Wiggling too fast which turns the bold slowsetta into a crowded thin rosetta"
+    ],
+    "practiceExercise": "Focus on exaggerating the pause at the left and right edges of each wiggle."
+  },
+  {
+    "id": "la_winged_tulip",
+    "name": "Winged Tulip",
+    "difficulty": "Advanced",
+    "svg": "assets/illustrations/latte_winged_tulip.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Thin, highly fluid microfoam (~15% stretch) capable of wrapping completely around the cup walls.",
+    "cupPositioning": "Maximum 45–50° tilt; cup rotation is vital so the initial base wraps deep into wings.",
+    "pouringAngle": "Spout angled steeply down into the crema center for maximum momentum.",
+    "pouringSpeed": "Strong initial push + wiggle for wide wrapping base, then controlled stacked hearts.",
+    "steps": [
+      "Integrate cleanly to 45% maintaining a deep mahogany canvas.",
+      "Drop spout deep in the center with high flow + gentle wiggle to drive milk forward so it curls backward along both cup edges, forming symmetrical wings.",
+      "Pause briefly, then stack 2–3 crisp hearts directly into the cradle of the wings.",
+      "Lift high and cut cleanly down the centerline."
+    ],
+    "commonMistakes": [
+      "Weak initial push that fails to wrap around the cup sides",
+      "Foam too thick to flow into graceful curved wings"
+    ],
+    "practiceExercise": "Practice ONLY the winged base wrap until the foam curls past the cup midline on both sides."
+  },
+  {
+    "id": "la_swan",
+    "name": "Graceful Swan",
+    "difficulty": "Advanced",
+    "svg": "assets/illustrations/latte_swan.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Silky, highly controlled microfoam (~15–18% expansion) with sharp spout pitcher.",
+    "cupPositioning": "Tilt 45°; gently rotate the cup slightly off-center when drawing the neck.",
+    "pouringAngle": "Low spout for wing rosetta, lifted cleanly while drawing the S-curve neck.",
+    "pouringSpeed": "Rhythmic rosetta wiggle for the body/wing, then slow, delicate thin stream for neck and tiny final head heart.",
+    "steps": [
+      "Integrate to 50% and pour a foundational base layer at the lower center.",
+      "Pour a half-rosetta slightly right-of-center to form the feathered wing, stopping midway instead of pulling down the center.",
+      "Slide the thin stream down the left edge of the wing to the base, then sweep smoothly upward in an elegant 'S' curve for the neck.",
+      "Drop spout briefly at the top of the neck to form a tiny heart head, then pull a tiny beak horizontally."
+    ],
+    "commonMistakes": [
+      "Cutting through the middle of the wing instead of sweeping along its edge",
+      "Making the neck too thick by dropping the pitcher too low"
+    ],
+    "practiceExercise": "Practice pouring asymmetrical half-rosettas before attempting the S-curve neck sweep."
+  },
+  {
+    "id": "la_etched_caramel",
+    "name": "Etched Caramel Crosshatch",
+    "difficulty": "Beginner",
+    "svg": "assets/illustrations/latte_etched_caramel.svg",
+    "photo": "assets/images/latte_art_gallery.jpg",
+    "milkTexture": "Slightly denser velvety microfoam (~25% foam) so sauce sits crisp on top without sinking.",
+    "cupPositioning": "Flat and stable on the counter.",
+    "pouringAngle": "Hold caramel squeeze bottle 5 cm above foam; hold etching pen vertically.",
+    "pouringSpeed": "Quick, even parallel lines followed by decisive alternating pen strokes.",
+    "steps": [
+      "Pour a smooth white foam cap (like a Caramel Macchiato) leaving 5 mm below rim.",
+      "Drizzle thin parallel lines of caramel sauce across the foam surface (or concentric spiral rings).",
+      "Wipe the etching pen tip clean, then drag gently across the lines in alternating directions (or outward/inward rays for a web/flower).",
+      "Serve promptly before foam relaxes."
+    ],
+    "commonMistakes": [
+      "Using cold, overly thick caramel that sinks holes into the foam",
+      "Dragging the etching pen too deeply below the foam layer"
+    ],
+    "practiceExercise": "Practice concentric spiral + 8 alternating inward/outward spokes to create a symmetrical spiderweb flower."
+  }
+]

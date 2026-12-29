@@ -1,0 +1,58 @@
+[
+  {
+    "id": "deck_terminology",
+    "title": "Coffee Terminology",
+    "subtitle": "Essential café, origin & sensory vocabulary",
+    "icon": "menu_book",
+    "color": "#6F4E37"
+  },
+  {
+    "id": "deck_equipment",
+    "title": "Barista Equipment",
+    "subtitle": "Machine parts, grinders & bar tools",
+    "icon": "precision_manufacturing",
+    "color": "#3B241B"
+  },
+  {
+    "id": "deck_espresso",
+    "title": "Espresso Mastery",
+    "subtitle": "Ratios, extraction variables & puck prep",
+    "icon": "local_cafe",
+    "color": "#8C5230"
+  },
+  {
+    "id": "deck_beans",
+    "title": "Coffee Beans & Roasts",
+    "subtitle": "Species, varieties, defects & roast chemistry",
+    "icon": "spa",
+    "color": "#5D7A58"
+  },
+  {
+    "id": "deck_recipes",
+    "title": "Standardized Recipes",
+    "subtitle": "Dosing, milk volumes, temps & vessels",
+    "icon": "receipt_long",
+    "color": "#C68B59"
+  },
+  {
+    "id": "deck_brewing",
+    "title": "Brewing Methods",
+    "subtitle": "Grinds, ratios & times across 10 brewers",
+    "icon": "filter_alt",
+    "color": "#4D7C8A"
+  },
+  {
+    "id": "deck_latte_art",
+    "title": "Latte Art Patterns",
+    "subtitle": "Angles, milk texture & pouring choreography",
+    "icon": "favorite",
+    "color": "#B5483A"
+  },
+  {
+    "id": "deck_science",
+    "title": "Water & Coffee Science",
+    "subtitle": "GH, KH, TDS, EY % & milk chemistry",
+    "icon": "science",
+    "color": "#4E4A6F"
+  }
+]

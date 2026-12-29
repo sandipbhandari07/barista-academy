@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bgWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E8"/>
+      <stop offset="100%" stop-color="#E7D3BC"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C3828"/>
+      <stop offset="100%" stop-color="#2A1710"/>
+    </linearGradient>
+    <radialGradient id="cremaGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D99B52"/>
+      <stop offset="65%" stop-color="#A66A38"/>
+      <stop offset="100%" stop-color="#6F4324"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6D3CE"/>
+      <stop offset="40%" stop-color="#F5F3F0"/>
+      <stop offset="75%" stop-color="#AFA9A2"/>
+      <stop offset="100%" stop-color="#8A847D"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D8E2E6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B4B2A"/>
+      <stop offset="50%" stop-color="#5A3319"/>
+      <stop offset="100%" stop-color="#3B2010"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="18" fill="url(#bgWarm)"/>
+  
+  <ellipse cx="160" cy="106" rx="84" ry="80" fill="#DDD0C2" opacity="0.5"/>
+  <circle cx="160" cy="100" r="76" fill="#FFFFFF"/>
+  <path d="M 232 88 C 254 88, 254 112, 232 112" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="160" cy="100" r="65" fill="url(#cremaGrad)"/>
+  <circle cx="160" cy="100" r="61" fill="none" stroke="#8C542B" stroke-width="2" opacity="0.45"/>
+  
+  <path d="M160 56 C128 78, 126 116, 160 140 C194 116, 192 78, 160 56 Z" fill="#FCF9F4"/>
+  <path d="M160 64 L160 136 M160 82 L143 96 M160 82 L177 96 M160 100 L140 116 M160 100 L180 116" stroke="#A66A38" stroke-width="2.5" stroke-linecap="round"/>
+
+
+</svg>

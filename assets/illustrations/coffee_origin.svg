@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bgWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E8"/>
+      <stop offset="100%" stop-color="#E7D3BC"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C3828"/>
+      <stop offset="100%" stop-color="#2A1710"/>
+    </linearGradient>
+    <radialGradient id="cremaGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D99B52"/>
+      <stop offset="65%" stop-color="#A66A38"/>
+      <stop offset="100%" stop-color="#6F4324"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6D3CE"/>
+      <stop offset="40%" stop-color="#F5F3F0"/>
+      <stop offset="75%" stop-color="#AFA9A2"/>
+      <stop offset="100%" stop-color="#8A847D"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D8E2E6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B4B2A"/>
+      <stop offset="50%" stop-color="#5A3319"/>
+      <stop offset="100%" stop-color="#3B2010"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="18" fill="url(#bgWarm)"/>
+  
+  <circle cx="160" cy="100" r="64" fill="#5D7A58" opacity="0.2"/>
+  <path d="M160 156 C160 120, 156 90, 160 56" stroke="#4D6648" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M160 98 C126 88, 114 68, 132 54 C150 64, 158 80, 160 98 Z" fill="#5D7A58"/>
+  <path d="M160 88 C194 78, 206 58, 188 44 C170 54, 162 70, 160 88 Z" fill="#6F8F68"/>
+  <circle cx="144" cy="122" r="18" fill="#B5483A"/>
+  <circle cx="176" cy="118" r="18" fill="#9E382C"/>
+  <circle cx="160" cy="138" r="17" fill="#C95948"/>
+  <circle cx="139" cy="116" r="4" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="171" cy="112" r="4" fill="#FFFFFF" opacity="0.4"/>
+
+</svg>

@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "mod_01",
+    "number": 1,
+    "title": "Introduction to Coffee",
+    "subtitle": "History, origins, coffee plant anatomy, processing, supply chain, and third-wave specialty coffee culture.",
+    "level": "Beginner",
+    "estimatedMinutes": 25,
+    "heroImage": "assets/images/hero_barista.jpg",
+    "svg": "assets/illustrations/coffee_origin.svg",
+    "relatedQuizCategory": "coffee_knowledge",
+    "interactiveType": "cherry_anatomy",
+    "lessons": [
+      {
+        "id": "les_01_01",
+        "moduleId": "mod_01",
+        "title": "History, Origins & Global Coffee Belt",
+        "readMinutes": 6,
+        "subtitle": "From Ethiopian highlands to worldwide specialty coffee culture.",
+        "image": "assets/illustrations/coffee_origin.svg",
+        "interactiveWidget": null,
+        "introduction": "Coffee began in the misty highlands of Ethiopia before traveling across Yemen, the Middle East, Europe, and the Americas to become one of humanity's most cherished agricultural crafts.",
+        "beginnerExplanation": "Coffee trees grow naturally in the 'Bean Belt'—a tropical band between the Tropics of Cancer and Capricorn (23.5° N to 23.5° S) where rich volcanic soil, steady rainfall, and warm days meet cool mountain nights.",
+        "technicalExplanation": "Botanically, Coffea arabica originated in southwestern Ethiopia and South Sudan. Commercial cultivation expanded via Yemen's port of Mocha in the 15th century, Dutch East India trade routes in Java, and French/Portuguese introductions into Latin America. Today, Brazil, Vietnam, Colombia, Indonesia, and Ethiopia lead global production across three primary flavor regions: Latin America (nutty, chocolate, balanced), East Africa (floral, citrus, berry), and Asia-Pacific (earthy, herbal, heavy body).",
+        "keyTerms": [
+          {
+            "term": "Bean Belt",
+            "definition": "Equatorial growing band between 23.5°N and 23.5°S ideal for coffee cultivation."
+          },
+          {
+            "term": "Terroir",
+            "definition": "Combined influence of altitude, climate, soil minerals, and micro-environment on cup flavor."
+          },
+          {
+            "term": "Coffeehouse Culture",
+            "definition": "Social spaces originating as Qahveh Khaneh in the Middle East that evolved into modern cafés."
+          }
+        ],
+        "steps": [
+          "Identify the three major producing regions: Latin America, Africa, and Asia-Pacific.",
+          "Correlate elevation with bean density: higher altitude (1,400–2,200 masl) slows cherry maturation and concentrates sugars and organic acids.",
+          "Taste coffees from two contrasting origins side by side (e.g., washed Ethiopian vs natural Brazilian) to experience terroir firsthand."
+        ],
+        "practicalExample": "A high-altitude Ethiopian Yirgacheffe (1,900 masl) typically expresses jasmine and bergamot notes, while a lower-altitude Brazilian Cerrado (1,000 masl) highlights toasted hazelnut and milk chocolate.",
+        "proTips": [
+          "Read coffee bag labels carefully: origin, region, altitude, variety, and process tell you how the cup will behave before you open the bag.",
+          "Higher-elevation beans are physically denser and often benefit from slightly hotter brewing water (92–94 °C)."
+        ],
+        "commonMistakes": [
+          "Assuming 'darker roast' equals 'higher quality'—dark roasting masks delicate regional terroir.",
+          "Confusing country of roasting with country of origin."
+        ],
+        "revisionPoints": [
+          "Coffee originated in Ethiopia and spread globally through Yemen and maritime trade.",
+          "Coffee grows in the tropical Bean Belt across Latin America, Africa, and Asia-Pacific.",
+          "Higher growing altitudes produce denser beans with brighter acidity and complex aromatics."
+        ],
+        "checkpoint": {
+          "question": "Which geographic zone is known as the global 'Coffee Bean Belt'?",
+          "options": [
+            "Between the Tropics of Cancer and Capricorn (23.5°N – 23.5°S)",
+            "Northern Mediterranean coastline",
+            "Sub-arctic mountainous zones",
+            "Only South America below 30°S"
+          ],
+          "correctIndex": 0,
+          "explanation": "Coffee thrives in tropical equatorial highlands between 23.5°N and 23.5°S where frost is absent and rainfall is abundant."
+        }
+      },
+      {
+        "id": "les_01_02",
+        "moduleId": "mod_01",
+        "title": "Coffee Plant Anatomy, Cherries & Processing",
+        "readMinutes": 8,
+        "subtitle": "From red coffee cherry layers to washed, honey, and natural processing.",
+        "image": "assets/illustrations/coffee_origin.svg",
+        "interactiveWidget": "cherry_anatomy",
+        "introduction": "What we call a coffee 'bean' is actually the roasted seed found inside a bright red or yellow stone fruit called a coffee cherry.",
+        "beginnerExplanation": "Each coffee cherry contains two flat-sided seeds nestled inside sweet fruity mucilage and protective hulls. How farmers harvest and remove those fruit layers dramatically transforms how the coffee tastes in your cup.",
+        "technicalExplanation": "From outside in, a ripe coffee cherry consists of: Exocarp (outer skin), Mesocarp (sweet pectin-rich pulp/mucilage), Endocarp (protective parchment/pergamino), Spermoderm (silverskin/chaff), and the Endosperm (the green coffee seed). Selective hand-picking harvests only ripe red cherries, whereas strip-picking or mechanical harvesting gathers mixed ripeness. Post-harvest processing splits into Washed (wet fermentation removes mucilage before drying → crisp acidity & clarity), Natural/Dry (whole cherry dries around seed → heavy body, tropical fruit sweetness), and Honey/Pulped Natural (skin removed, controlled mucilage left during drying → syrupy balance).",
+        "keyTerms": [
+          {
+            "term": "Mucilage",
+            "definition": "Sticky, sugar-rich fruit layer surrounding the parchment that drives fermentation flavor."
+          },
+          {
+            "term": "Peaberry",
+            "definition": "Natural single round seed (~5% of cherries) formed when only one ovule fertilizes."
+          },
+          {
+            "term": "Washed Process",
+            "definition": "Depulping and fermenting off mucilage before drying for clean, transparent acidity."
+          },
+          {
+            "term": "Natural Process",
+            "definition": "Drying the intact cherry in the sun before hulling, yielding jammy berry sweetness and fuller body."
+          }
+        ],
+        "steps": [
+          "Harvest selectively at peak Brix sugar ripeness (typically deep crimson or golden yellow).",
+          "Sort cherries via floatation tanks to separate dense ripe fruit from under-ripe or insect-damaged floaters.",
+          "Process via Washed, Honey, or Natural method and dry evenly on raised African beds to 10.5–12% moisture.",
+          "Rest parchment coffee, hull to green beans, sort by screen size and density, and pack in GrainPro hermetic bags."
+        ],
+        "practicalExample": "Using identical Ethiopian beans, a Washed lot brewed on V60 yields crisp lemon and black tea clarity, while a Natural lot yields lush blueberry jam and silky body.",
+        "proTips": [
+          "Natural-processed beans are slightly more brittle and porous—dial your grinder a touch coarser or shorten brew time slightly to prevent over-extraction.",
+          "Always explain processing method to curious customers; it's one of the fastest ways to match their flavor preference."
+        ],
+        "commonMistakes": [
+          "Thinking coffee is a legume or nut instead of a tropical fruit seed.",
+          "Ignoring moisture control during drying, which leads to moldy or phenolic defects."
+        ],
+        "revisionPoints": [
+          "Cherry layers: Skin → Pulp/Mucilage → Parchment → Silverskin → Coffee Seed.",
+          "Washed = clean & bright; Honey = sweet & balanced; Natural = fruity & full-bodied.",
+          "Selective hand-picking of ripe cherries is foundational for specialty coffee sweetness."
+        ],
+        "checkpoint": {
+          "question": "Which processing method dries the entire intact coffee cherry around the seed before hulling?",
+          "options": [
+            "Washed (Wet) Process",
+            "Natural (Dry) Process",
+            "Swiss Water Process",
+            "Semi-Washed Wet-Hulled"
+          ],
+          "correctIndex": 1,
+          "explanation": "In the Natural (Dry) process, whole cherries dry in the sun with skin and mucilage intact, imparting intense fruity sweetness and heavier body."
+        }
+      },
+      {
+        "id": "les_01_03",
+        "moduleId": "mod_01",
+        "title": "Supply Chain, Specialty Coffee & Third-Wave Culture",
+        "readMinutes": 7,
+        "subtitle": "Commercial vs specialty coffee, coffee waves, and essential barista terminology.",
+        "image": "assets/images/hero_barista.jpg",
+        "interactiveWidget": null,
+        "introduction": "Understanding the journey from smallholder farm to espresso cup empowers baristas to honor every hand along the coffee supply chain.",
+        "beginnerExplanation": "Coffee culture evolved through three waves: First Wave made coffee affordable and convenient in supermarkets; Second Wave popularized espresso bars and flavored milk drinks; Third Wave treats coffee like fine wine—highlighting origin, transparency, precision brewing, and sustainability.",
+        "technicalExplanation": "The Specialty Coffee Association (SCA) defines 'Specialty Coffee' as Arabica green coffee with zero Category 1 primary defects, minimal secondary defects, and a cupping score of 80 points or higher on a 100-point scale evaluated by certified Q-Graders. Commercial commodity coffee prioritizes high yield and low cost (often blending Robusta and lower-grade Arabica roasted dark for uniformity), whereas specialty coffee emphasizes direct trade traceability, ethical farm-gate pricing, light-to-medium roasting to showcase terroir, and calibrated extraction.",
+        "keyTerms": [
+          {
+            "term": "Specialty Coffee",
+            "definition": "Coffee scoring 80+ points on the SCA 100-point cupping protocol with zero primary defects."
+          },
+          {
+            "term": "Third-Wave Coffee",
+            "definition": "Movement celebrating coffee as an artisanal culinary product focused on origin, freshness, and craft brewing."
+          },
+          {
+            "term": "Direct Trade",
+            "definition": "Roasters sourcing directly from producers to pay quality premiums and foster long-term partnerships."
+          },
+          {
+            "term": "Q-Grader",
+            "definition": "Licensed sensory professional certified by the Coffee Quality Institute to score coffees objectively."
+          }
+        ],
+        "steps": [
+          "Trace the supply chain: Producer/Farm → Washing Station/Mill → Exporter → Importer → Roaster → Café Barista → Guest.",
+          "Compare commodity vs specialty bags by checking roast date (specialty always prints exact roast date, not just a 2-year 'best by' date).",
+          "Learn core daily café terms: Dose, Yield, Crema, Microfoam, Dialing-In, Bloom, and Extraction."
+        ],
+        "practicalExample": "When a guest asks why a single-origin pour-over costs more than diner drip coffee, a barista can warmly explain selective hand-harvesting, 86-point specialty grading, fresh small-batch roasting, and transparent farmer compensation.",
+        "proTips": [
+          "Be welcoming and approachable—third-wave hospitality means making specialty coffee accessible, never snobbish.",
+          "Remember the barista is the final steward of months of agricultural work: poor grinding or stale milk ruins even a 90-point microlot."
+        ],
+        "commonMistakes": [
+          "Using elitist jargon with guests instead of simple flavor descriptors like 'chocolatey' or 'citrusy'.",
+          "Overlooking roast date when stocking café hoppers."
+        ],
+        "revisionPoints": [
+          "Specialty coffee requires an SCA cupping score of 80+ points and zero primary defects.",
+          "First Wave = commodity convenience; Second Wave = café experience; Third Wave = artisanal origin & craft.",
+          "The barista is the final link in a global agricultural supply chain."
+        ],
+        "checkpoint": {
+          "question": "What minimum cupping score out of 100 must a coffee achieve to be classified as 'Specialty Coffee' by the SCA?",
+          "options": [
+            "70 points",
+            "75 points",
+            "80 points",
+            "90 points"
+          ],
+          "correctIndex": 2,
+          "explanation": "Specialty Coffee must score 80 points or higher on the SCA 100-point sensory cupping scale with zero primary green defects."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_02",
+    "number": 2,
+    "title": "Coffee Beans & Varieties",
+    "subtitle": "Arabica, Robusta, Liberica, Excelsa, varieties, grading, defects, blends vs single-origin, and storage.",
+    "level": "Beginner",
+    "estimatedMinutes": 24,
+    "heroImage": "assets/images/coffee_beans_roast.jpg",
+    "svg": "assets/illustrations/coffee_origin.svg",
+    "relatedQuizCategory": "coffee_beans",
+    "lessons": [
+      {
+        "id": "les_02_01",
+        "moduleId": "mod_02",
+        "title": "The Four Coffee Species: Arabica, Robusta, Liberica & Excelsa",
+        "readMinutes": 8,
+        "subtitle": "Botanical, chemical, visual, and flavor differences between major coffee species.",
+        "image": "assets/images/coffee_beans_roast.jpg",
+        "interactiveWidget": null,
+        "introduction": "Over 120 species of Coffea exist in nature, yet four species define the global coffee trade: Arabica, Robusta (Canephora), Liberica, and Excelsa.",
+        "beginnerExplanation": "Arabica makes up ~60% of world production and dominates specialty coffee for its sweetness and complex fruit/floral aroma. Robusta (~38%) packs nearly double the caffeine, grows at lower altitudes with strong pest resistance, and delivers heavy crema and earthy bitterness.",
+        "technicalExplanation": "Chemically, Coffea arabica (44 chromosomes) contains ~60% more lipids and nearly twice the sucrose of Coffea canephora/Robusta (22 chromosomes), yielding brighter acidity and aromatic complexity with ~1.2–1.5% caffeine. Robusta contains ~2.2–2.7% caffeine and higher chlorogenic acids (producing rubbery/earthy bitterness when poorly processed, though fine Robusta is emerging). Coffea liberica (~1–2% global share, prominent in Malaysia/Philippines) has large asymmetrical teardrop beans with smoky, woody, jackfruit aromatics. Excelsa (botanically classified under Liberica var. dewevrei) contributes tart, fruity, dark-berry depth in traditional Southeast Asian blends.",
+        "keyTerms": [
+          {
+            "term": "Coffea arabica",
+            "definition": "High-altitude species prized for aromatic complexity, balanced acidity, and ~1.2–1.5% caffeine."
+          },
+          {
+            "term": "Coffea canephora (Robusta)",
+            "definition": "Hardy low-altitude species with ~2.2–2.7% caffeine, thick crema, and bold bitter body."
+          },
+          {
+            "term": "Coffea liberica",
+            "definition": "Large asymmetrical bean species yielding bold smoky, floral, and tropical jackfruit notes."
+          },
+          {
+            "term": "Excelsa",
+            "definition": "Sub-variety of Liberica famous for tart, fruity, mysterious dark-roast complexity."
+          }
+        ],
+        "steps": [
+          "Inspect visual cues: Arabica is oval with an S-shaped center crease; Robusta is smaller, rounder, with a straight crease.",
+          "Compare roast smell: Arabica smells sweet, nutty, or floral; Robusta leans towards toasted peanut, dark cocoa, and woody spice.",
+          "Recognize Italian espresso blends that intentionally include 10–20% quality Robusta for thick crema and punch through milk."
+        ],
+        "practicalExample": "An espresso house blend of 85% washed Colombian Arabica + 15% fine Indian Robusta cuts cleanly through steamed milk in lattes while producing rich, lingering crema.",
+        "proTips": [
+          "Never dismiss all Robusta blindly—modern 'Fine Robusta' lots scored above 80 points are transforming specialty espresso blends.",
+          "Remember caffeine acts as the plant's natural insecticide, which is why lower-altitude Robusta produces nearly twice as much."
+        ],
+        "commonMistakes": [
+          "Confusing '100% Arabica' with automatic specialty quality—low-grade defective Arabica can taste worse than well-processed Fine Robusta.",
+          "Assuming Liberica and Arabica roast at the same speed (larger Liberica beans require gentler airflow and heat transfer)."
+        ],
+        "revisionPoints": [
+          "Arabica: oval bean, S-crease, 1.2–1.5% caffeine, sweet & complex.",
+          "Robusta: round bean, straight crease, 2.2–2.7% caffeine, heavy body & thick crema.",
+          "Liberica & Excelsa offer distinctive smoky, woody, and tart fruity specialty profiles."
+        ],
+        "checkpoint": {
+          "question": "How can you visually distinguish a typical Arabica bean from a Robusta bean?",
+          "options": [
+            "Arabica is oval with an S-shaped center crease; Robusta is rounder with a straight crease",
+            "Arabica is always pitch black; Robusta is light tan",
+            "Robusta is twice the size of Liberica",
+            "Arabica has no center cut"
+          ],
+          "correctIndex": 0,
+          "explanation": "Arabica beans are elongated ovals featuring a curved S-shaped center crease, whereas Robusta beans are smaller, rounder, and have a straighter center cut."
+        }
+      },
+      {
+        "id": "les_02_02",
+        "moduleId": "mod_02",
+        "title": "Varieties, Single-Origin vs Blends, Grading & Defects",
+        "readMinutes": 8,
+        "subtitle": "Bourbon, Typica, Gesha, SL28, SCA defect grading, and blend formulation.",
+        "image": "assets/images/coffee_beans_roast.jpg",
+        "interactiveWidget": null,
+        "introduction": "Just like grape varietals in wine (Pinot Noir vs Cabernet), coffee varieties shape sweetness, acidity, and aromatic character.",
+        "beginnerExplanation": "Classic heirloom varieties like Typica and Bourbon yield balanced caramel sweetness, while Gesha (Geisha) is celebrated for explosive jasmine and peach aromatics, and Kenyan SL28 delivers electric blackcurrant juiciness.",
+        "technicalExplanation": "Roasters choose Single-Origin coffees (from one farm, cooperative, or region) to highlight seasonal terroir—typically shining in filter brews and rotating espresso menus. Blends combine 2–4 origins year-round to balance sweetness, body, and acidity consistently across harvest seasons (e.g., Brazilian base for chocolate body + Colombian mid-note + Ethiopian highlight). Green coffee grading inspects 350 g samples: Category 1 (Primary) defects—full black, full sour, pod/cherry, large stones/sticks, severe insect damage—immediately disqualify specialty status. Category 2 (Secondary) defects include quakers (unripe pale beans after roasting), broken/chipped beans, shells, and partial blacks.",
+        "keyTerms": [
+          {
+            "term": "Single-Origin",
+            "definition": "Coffee traceable to one specific region, estate, or washing station showcasing distinct terroir."
+          },
+          {
+            "term": "Espresso Blend",
+            "definition": "Strategic combination of multiple origins engineered for balanced sweetness, crema, and year-round consistency."
+          },
+          {
+            "term": "Quaker",
+            "definition": "Unripe coffee bean lacking sugars that fails to brown during roasting and tastes like dry cardboard or raw peanut."
+          },
+          {
+            "term": "Primary Defect",
+            "definition": "Severe flaw (full black, full sour, mold, foreign matter) that ruins cup quality—zero allowed in specialty coffee."
+          }
+        ],
+        "steps": [
+          "Learn key varieties: Typica, Bourbon, Caturra, Catuai, Pacamara, SL28/SL34, Castillo, and Gesha.",
+          "Inspect roasted beans when filling hoppers: pick out any pale yellow 'quakers' or rare tiny stones.",
+          "Match coffee type to service goal: use consistent chocolate-forward blends for milk-based espresso menus and expressive single origins for V60/AeroPress."
+        ],
+        "practicalExample": "Himalayan Java's signature espresso roast aims for 'Mild Acidity, Medium Sweetness, and Dark Chocolate Bitterness'—a classic balanced profile designed to shine both solo and in milk.",
+        "proTips": [
+          "A single 'full sour' or 'phenolic' defective bean can spoil an entire espresso shot or cupping bowl.",
+          "Track harvest seasonality (Northern Hemisphere arrives spring/summer; Southern Hemisphere arrives autumn/winter) to keep blends tasting fresh."
+        ],
+        "commonMistakes": [
+          "Assuming 'Single-Origin' is always superior to a well-crafted specialty espresso blend.",
+          "Ignoring visual bean inspection before pouring into grinder hoppers."
+        ],
+        "revisionPoints": [
+          "Varieties (Bourbon, Typica, Gesha, SL28, Caturra) dramatically influence aroma and sweetness.",
+          "Specialty green coffee allows zero Category 1 primary defects per 350 g sample.",
+          "Single origins highlight unique seasonal terroir; blends guarantee balanced year-round café consistency."
+        ],
+        "checkpoint": {
+          "question": "What is a 'quaker' in roasted specialty coffee?",
+          "options": [
+            "A bean roasted past second crack",
+            "An unripe bean lacking sugars that stays pale after roasting and tastes papery/peanutty",
+            "A double-seeded peaberry",
+            "A stone caught in the grinder"
+          ],
+          "correctIndex": 1,
+          "explanation": "Quakers are immature, unripe beans that lack sufficient sucrose for Maillard browning during roasting, leaving them visibly pale and imparting unpleasant dry, papery flavors."
+        }
+      },
+      {
+        "id": "les_02_03",
+        "moduleId": "mod_02",
+        "title": "Coffee Freshness, Degassing & Proper Storage",
+        "readMinutes": 8,
+        "subtitle": "Protecting volatile aromatics from oxygen, light, heat, and moisture.",
+        "image": "assets/images/coffee_beans_roast.jpg",
+        "interactiveWidget": null,
+        "introduction": "Coffee is a perishable agricultural product—once roasted, it immediately begins releasing CO₂ gas and gradually losing hundreds of delicate aromatic compounds.",
+        "beginnerExplanation": "Too fresh (1–3 days post-roast) can actually hurt espresso extraction because excessive CO₂ gas repels water and creates gassy, uneven shots! Most specialty beans peak after a resting period called degassing.",
+        "technicalExplanation": "During roasting, pressurized CO₂ forms inside the porous bean matrix. Filter roasts typically peak 5–14 days post-roast; espresso roasts benefit from 7–21 days of resting so gas release stabilizes. Coffee's four enemies are Oxygen (oxidizes lipids → rancid/stale cardboard notes), Light (UV degrades aromatics), Heat (accelerates oxidation), and Moisture (destroys crispness and risks mold). Once ground, surface area increases dramatically and up to 60% of volatile aromatics escape within 15–30 minutes—making grind-on-demand non-negotiable.",
+        "keyTerms": [
+          {
+            "term": "Degassing",
+            "definition": "Natural release of trapped CO₂ from freshly roasted beans over days to weeks."
+          },
+          {
+            "term": "One-Way Valve",
+            "definition": "Degassing valve on coffee bags allowing CO₂ to escape while blocking oxygen from entering."
+          },
+          {
+            "term": "Oxidation",
+            "definition": "Chemical breakdown of roasted coffee oils and aromatics when exposed to air, causing flat stale flavors."
+          }
+        ],
+        "steps": [
+          "Check the roast date on every bag before opening for bar service.",
+          "Rest espresso beans 7–14 days post-roast (starting guideline; light roasts may need up to 21 days) before heavy espresso service.",
+          "Store unopened bags in a cool, dark, dry cupboard (18–22 °C) away from espresso machine heat.",
+          "Keep opened bags sealed airtight with excess air squeezed out, and never store daily-use beans in the refrigerator."
+        ],
+        "practicalExample": "If a barista pulls espresso using 2-day-old beans, the shot swells with massive pale bubbly crema and tastes sour and metallic because trapped CO₂ blocks water contact. Resting the same beans to Day 10 delivers syrupy sweetness.",
+        "proTips": [
+          "Never refrigerate coffee beans—frequent temperature swings cause condensation moisture inside the bag and beans absorb fridge odors.",
+          "For long-term preservation of rare microlots, vacuum-seal single doses and freeze below -18 °C without refreezing."
+        ],
+        "commonMistakes": [
+          "Leaving bags open beside a steaming espresso machine.",
+          "Pre-grinding kilos of coffee hours before service.",
+          "Filling the grinder hopper completely to the lid during slow shifts so beans go stale overnight."
+        ],
+        "revisionPoints": [
+          "Coffee's 4 enemies: Oxygen, Light, Heat, and Moisture.",
+          "Rest espresso beans ~7–14 days post-roast for stable degassing.",
+          "Always grind on demand—ground coffee loses peak aromatics within minutes."
+        ],
+        "checkpoint": {
+          "question": "Why should baristas avoid storing daily-use coffee beans in a standard refrigerator?",
+          "options": [
+            "Cold temperatures remove caffeine",
+            "Condensation moisture and fridge food odors rapidly degrade coffee flavor",
+            "Beans turn into Robusta",
+            "Refrigerators stop one-way valves from working"
+          ],
+          "correctIndex": 1,
+          "explanation": "Opening chilled bags in warm café air creates condensation on the beans, and porous roasted coffee readily absorbs surrounding food odors."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_03",
+    "number": 3,
+    "title": "Coffee Roasting Science",
+    "subtitle": "Roast levels, Maillard reaction, first & second crack, development time, roast curves, equipment, and roast defects.",
+    "level": "Intermediate",
+    "estimatedMinutes": 24,
+    "heroImage": "assets/images/coffee_beans_roast.jpg",
+    "svg": "assets/illustrations/coffee_origin.svg",
+    "relatedQuizCategory": "coffee_knowledge",
+    "interactiveType": "roast_curve",
+    "lessons": [
+      {
+        "id": "les_03_01",
+        "moduleId": "mod_03",
+        "title": "Roasting Fundamentals, Chemistry & Roast Curves",
+        "readMinutes": 9,
+        "subtitle": "Drying, Maillard browning, caramelization, first crack, second crack, and development time ratio.",
+        "image": "assets/images/coffee_beans_roast.jpg",
+        "interactiveWidget": "roast_curve",
+        "introduction": "Raw green coffee seeds smell like grassy peas and are rock-hard. Roasting applies controlled heat to unlock over 800 volatile flavor compounds.",
+        "beginnerExplanation": "Roasting unfolds in clear stages: Drying evaporates moisture; Browning (Maillard reaction) creates rich savory-sweet aromas; First Crack sounds like popcorn popping as steam expands the bean; Development Time builds body and sweetness; Second Crack fractures cell walls and brings oils to the surface.",
+        "technicalExplanation": "Inside a drum or fluid-bed roaster, green beans drop into a preheated drum (~180–200 °C charge temp) and hit a 'Turning Point' before climbing steadily. Drying lasts until ~150 °C (yellowing). Between 150–195 °C, the Maillard reaction fuses amino acids and reducing sugars into melanoidins and aroma precursors, alongside Strecker degradation and sugar caramelization (~170 °C+). At ~196–205 °C, internal water vapor and CO₂ rupture the bean structure in an exothermic 'First Crack'. Development Time Ratio (DTR)—the percentage of total roast time spent after First Crack (typically 14–22%)—governs acidity vs sweetness balance. Around 224–230 °C, cellulose fibers snap in a quieter crackling 'Second Crack', pushing oils onto the bean exterior and driving smoky roast-dominant bitterness.",
+        "keyTerms": [
+          {
+            "term": "Maillard Reaction",
+            "definition": "Non-enzymatic chemical reaction between amino acids and sugars (150 °C+) creating complex aroma and brown color."
+          },
+          {
+            "term": "First Crack",
+            "definition": "Audible popcorn-like snap (~196–205 °C) caused by internal steam pressure expanding the coffee bean."
+          },
+          {
+            "term": "Second Crack",
+            "definition": "Faster, quieter Rice-Krispies-like crackle (~224–230 °C) where cell matrix fractures and surface oils emerge."
+          },
+          {
+            "term": "Development Time Ratio (DTR)",
+            "definition": "Percentage of total roast duration occurring after First Crack—critical for cup balance."
+          },
+          {
+            "term": "Rate of Rise (RoR)",
+            "definition": "Speed at which bean temperature climbs (°C per minute); smoothly declining RoR prevents baked flavors."
+          }
+        ],
+        "steps": [
+          "Phase 1 — Drying (0–4 min, up to 150 °C): Green shifts to pale yellow; smells like hay and toasted bread.",
+          "Phase 2 — Maillard & Caramelization (4–8 min, 150–196 °C): Cinnamon to chestnut brown; sweet caramel and nutty aromas surge.",
+          "Phase 3 — First Crack & Development (8–11 min, 196–215 °C): Beans expand ~60% in volume, lose ~12–18% weight, and develop balanced flavor.",
+          "Phase 4 — Rapid Cooling: Drop beans immediately into a high-airflow cooling tray to drop below 40 °C within 4 minutes and halt carryover cooking."
+        ],
+        "practicalExample": "A washed Kenyan coffee dropped 1:15 after First Crack (15% DTR, 206 °C) bursts with juicy grapefruit acidity, whereas dropping the same bean 2:30 after First Crack (23% DTR, 214 °C) softens acidity into caramelized dark berry and cocoa.",
+        "proTips": [
+          "Drum roasters conduct heat through cast iron plus convective air (classic body & sweetness); fluid-bed air roasters use hot air suspension (ultra-clean acidity).",
+          "Understand roast color helps you predict brew temperature: lighter roasts need hotter water (92–94 °C) to extract stubborn dense cell walls."
+        ],
+        "commonMistakes": [
+          "Confusing bean color with roast quality—fast scorching can make the outside dark while the center stays raw and grassy.",
+          "Allowing Rate of Rise to crash flat during development, resulting in dull 'baked' flavors."
+        ],
+        "revisionPoints": [
+          "Roasting stages: Drying → Maillard/Caramelization → First Crack → Development → (Optional Second Crack) → Rapid Cooling.",
+          "First Crack (~196–205 °C) marks light-medium readiness; Second Crack (~224–230 °C) signals dark roast.",
+          "DTR (14–22% typical) balances origin brightness against caramel sweetness."
+        ],
+        "checkpoint": {
+          "question": "Which chemical reaction between amino acids and sugars starting around 150 °C produces hundreds of coffee's brown pigments and aromatic compounds?",
+          "options": [
+            "Photosynthesis",
+            "Maillard Reaction",
+            "Pasteurization",
+            "Saponification"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Maillard reaction combines amino acids and reducing sugars above ~150 °C to generate melanoidins and key toasted, nutty, and savory-sweet coffee aromatics."
+        }
+      },
+      {
+        "id": "les_03_02",
+        "moduleId": "mod_03",
+        "title": "Roast Levels, Flavor Impact & Identifying Roast Defects",
+        "readMinutes": 8,
+        "subtitle": "Light, medium, medium-dark, and dark roasts—plus spotting scorching, tipping, under-development, and baking.",
+        "image": "assets/images/coffee_beans_roast.jpg",
+        "interactiveWidget": null,
+        "introduction": "Every extra 15 seconds in the roaster shifts the balance from origin terroir toward roast-derived caramelization and smoke.",
+        "beginnerExplanation": "Light roasts taste bright, floral, and tea-like with dry matte beans; Medium roasts balance sweet caramel, chocolate, and gentle fruit; Medium-Dark roasts deliver rich cocoa and velvety body with light oil specks; Dark roasts feature glossy oily surfaces and intense smoky bitterness.",
+        "technicalExplanation": "Physically, darker roasting degrades chlorogenic acids and organic acids (citric, malic) while increasing bean porosity and solubility—meaning dark roasts extract MUCH faster and require cooler water (86–90 °C) and coarser grinds or shorter ratios than light roasts. Common roast defects every barista should recognize visually and sensorially: Scorching (black charred flat bean faces from overly hot charge temp → bitter burnt notes), Tipping (charred bean tips from excessive heat rate), Under-developed / Green (grassy, sour, peanutty taste from dropping too soon after First Crack), Baked (flat, cardboard-sweet, zero vibrancy from stalled heat energy), and Quakering (unripe pale beans).",
+        "keyTerms": [
+          {
+            "term": "Light Roast",
+            "definition": "Dropped shortly after First Crack (196–205 °C); dry matte light brown, high acidity, maximum origin clarity."
+          },
+          {
+            "term": "Medium Roast",
+            "definition": "Dropped between First and Second Crack (210–218 °C); balanced acidity, sweetness, caramel and chocolate notes."
+          },
+          {
+            "term": "Medium-Dark Roast",
+            "definition": "Dropped at onset of Second Crack (220–225 °C); rich bittersweet cocoa, fuller body, slight surface oil sheen."
+          },
+          {
+            "term": "Dark Roast",
+            "definition": "Dropped past Second Crack (228 °C+); glossy dark oil coating, low acidity, dominant smoky/charcoal bitterness."
+          },
+          {
+            "term": "Scorching / Tipping",
+            "definition": "Roast defect leaving burnt dark spots on flat bean surfaces or tips due to excessive conductive heat."
+          }
+        ],
+        "steps": [
+          "Examine bean surface: completely dry matte = Light/Medium; tiny oil pinpoints = Medium-Dark; slick dark sheen = Dark.",
+          "Compare bean weight & brittleness: darker beans are lighter, puffier, and crush easily between fingers.",
+          "Adjust café recipe to roast level: Light roast → hotter water (92–94 °C) & longer ratio (1:2.2–2.5); Dark roast → cooler water (88–90 °C) & tighter ratio (1:1.8–2.0)."
+        ],
+        "practicalExample": "When a café switches from a dark Italian roast to a medium-light single-origin espresso, the barista must grind noticeably finer, raise brew temp from 89 °C to 93 °C, and extend yield to avoid sharp sourness.",
+        "proTips": [
+          "Contrary to popular myth, light and dark roasts have nearly identical caffeine by weight—in fact, by scoop volume, dense light-roast beans contain slightly MORE caffeine!",
+          "Inspect ground coffee color as well as whole-bean color; Agtron color meters measure both to detect uneven inside-vs-outside roasting."
+        ],
+        "commonMistakes": [
+          "Brewing light-roast and dark-roast coffees at the exact same grind size and temperature.",
+          "Believing dark roasts have more caffeine because they taste stronger."
+        ],
+        "revisionPoints": [
+          "Light = bright origin clarity; Medium = sweet balanced; Medium-Dark = rich cocoa; Dark = smoky & oily.",
+          "Darker roasts are more porous and soluble, so they extract faster and prefer lower water temperatures.",
+          "Watch for roast defects: scorching, tipping, baked flatness, and grassy under-development."
+        ],
+        "checkpoint": {
+          "question": "Compared to a light roast, how does a dark-roasted coffee bean behave during brewing?",
+          "options": [
+            "It is denser and harder to extract, requiring 96 °C water",
+            "It is more porous and soluble, extracting faster and performing better with slightly cooler water",
+            "It contains twice as much caffeine",
+            "It cannot be used for espresso"
+          ],
+          "correctIndex": 1,
+          "explanation": "Extended roasting breaks down cell walls, making dark-roast beans brittle, porous, and highly soluble—so they extract much faster and can turn bitter if brewed too hot."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_04",
+    "number": 4,
+    "title": "Coffee Grinding Mastery",
+    "subtitle": "Burr vs blade, flat vs conical burrs, grind sizes, consistency, retention, calibration, and dialing in.",
+    "level": "Beginner",
+    "estimatedMinutes": 24,
+    "heroImage": "assets/images/coffee_grinding.jpg",
+    "svg": "assets/illustrations/equip_grinder.svg",
+    "relatedQuizCategory": "coffee_equipment",
+    "interactiveType": "grind_comparison",
+    "lessons": [
+      {
+        "id": "les_04_01",
+        "moduleId": "mod_04",
+        "title": "Why Grinding Matters: Burr vs Blade & Flat vs Conical",
+        "readMinutes": 8,
+        "subtitle": "How particle surface area and burr geometry govern extraction quality.",
+        "image": "assets/images/coffee_grinding.jpg",
+        "interactiveWidget": null,
+        "introduction": "Ask any champion barista where to invest first, and the answer is unanimous: the grinder matters even more than the espresso machine.",
+        "beginnerExplanation": "Grinding increases the coffee's surface area so water can dissolve flavor compounds in seconds or minutes. Blade grinders chop beans unevenly into boulders and dust; burr grinders crush beans evenly between two precision-machined cutting rings.",
+        "technicalExplanation": "Extraction depends on uniform particle size distribution (PSD). Blade grinders create wildly uneven chunks (boulders under-extract sourly while micro-fines over-extract bitterly in the exact same cup!). Burr grinders regulate gap spacing to the micron. Flat burrs (two parallel horizontal discs) tend to produce a tighter unimodal particle distribution—yielding brighter clarity, crisp acidity, and sweeter filter/modern espresso. Conical burrs (a cone nesting inside a ring) run at lower RPM with less heat and slightly more bimodal fines—often delivering rich syrupy body, forgiving dialing-in, and classic chocolate espresso texture.",
+        "keyTerms": [
+          {
+            "term": "Particle Size Distribution (PSD)",
+            "definition": "Spread of fine, target, and coarse particles produced by a grinder—narrower PSD yields sweeter, cleaner coffee."
+          },
+          {
+            "term": "Fines",
+            "definition": "Microscopic dust particles (<100 µm) that extract rapidly, add body, or clog filters/cause bitterness in excess."
+          },
+          {
+            "term": "Flat Burrs",
+            "definition": "Two parallel toothed rings prized for unimodal clarity and vibrant sweetness."
+          },
+          {
+            "term": "Conical Burrs",
+            "definition": "Cone-and-ring burr set prized for low retention, cooler grinding, and rich velvety espresso body."
+          }
+        ],
+        "steps": [
+          "Always choose a stepless or fine-stepped burr grinder over a spinning blade chopper.",
+          "Inspect freshly ground espresso between thumb and forefinger: it should feel finer than table salt yet slightly gritty—clumping lightly when pinched, not powdery like flour.",
+          "Replace steel burrs when dulled (typically every 300–500 kg of coffee for standard steel burrs; 2,000+ kg for titanium/SSP-coated burrs)."
+        ],
+        "practicalExample": "Switching a café from worn dull burrs to aligned sharp 64 mm flat burrs immediately reduces bitter astringency and unlocks vibrant sweetness at the exact same brew recipe.",
+        "proTips": [
+          "A grinder's burr alignment is just as important as burr diameter—misaligned burrs produce excessive fines.",
+          "Never judge grind consistency purely by eye; taste and shot timing reveal true particle uniformity."
+        ],
+        "commonMistakes": [
+          "Buying an expensive espresso machine while pairing it with a cheap blade grinder.",
+          "Running commercial burrs for years without checking wear or replacing blades."
+        ],
+        "revisionPoints": [
+          "Grind size controls extraction speed by altering total exposed surface area and water flow resistance.",
+          "Burr grinders crush uniformly; blade grinders chop unevenly into bitter dust and sour boulders.",
+          "Flat burrs emphasize clarity; conical burrs emphasize velvety body and forgiving calibration."
+        ],
+        "checkpoint": {
+          "question": "Why do blade grinders consistently produce harsh, unbalanced coffee compared to burr grinders?",
+          "options": [
+            "They heat beans to 200 °C",
+            "They chop unevenly into simultaneous sour boulders and bitter microscopic dust",
+            "They remove essential coffee oils",
+            "They can only grind Robusta beans"
+          ],
+          "correctIndex": 1,
+          "explanation": "Spinning blades randomly shatter beans into both large under-extracting boulders and powdery over-extracting fines, producing sour and bitter flavors simultaneously."
+        }
+      },
+      {
+        "id": "les_04_02",
+        "moduleId": "mod_04",
+        "title": "Grind Size Spectrum, Calibration, Retention & Dialing In",
+        "readMinutes": 9,
+        "subtitle": "Interactive grind spectrum, grinder retention, micro-adjustments, and systematic dialing in.",
+        "image": "assets/images/coffee_grinding.jpg",
+        "interactiveWidget": "grind_comparison",
+        "introduction": "Dialing in is the daily morning ritual of calibrating your grinder so espresso or filter coffee tastes sweet, balanced, and vibrant.",
+        "beginnerExplanation": "Finer grinds slow water flow and increase extraction (fixing sourness); coarser grinds speed up water flow and reduce extraction (fixing bitterness). Every brewing method demands its own distinct grind zone.",
+        "technicalExplanation": "Grinder retention is the weight of old ground coffee trapped inside the grinding chamber and exit chute (ranging from 0.2 g in single-dose grinders to 6–10 g in traditional commercial doser grinders). Whenever you change grind size, you MUST purge the retention volume so your next test shot reflects the new setting—not yesterday's old setting! Also remember: always adjust a grinder FINER while the burrs are spinning (or completely empty) so trapped beans don't wedge between discs and stall the motor. Humidity, bean age, and hopper bean weight all alter flow rate throughout the day, requiring micro-adjustments.",
+        "keyTerms": [
+          {
+            "term": "Grinder Retention",
+            "definition": "Coffee grounds left inside the burr chamber and chute between doses that must be purged after adjustments."
+          },
+          {
+            "term": "Dialing In",
+            "definition": "Systematic process of tuning grind size, dose, and yield by tasting until extraction is sweet and balanced."
+          },
+          {
+            "term": "Zero Point",
+            "definition": "Setting where burrs gently chirp/touch—useful as a mechanical calibration baseline."
+          },
+          {
+            "term": "Stepless Adjustment",
+            "definition": "Continuous worm-gear or micro-collar dial permitting infinitely small espresso grind tweaks."
+          }
+        ],
+        "steps": [
+          "Lock your Dose (e.g., 18.0 g) and Target Yield (e.g., 40 g / 40–45 ml) constant first—change ONLY grind size.",
+          "Pull a test shot and time from pump start to target weight.",
+          "If shot runs FAST (<22 s) and tastes SOUR/thin → grind FINER (while motor runs), purge 5 g, re-test.",
+          "If shot runs SLOW (>35 s) and tastes BITTER/dry → grind COARSER, purge 5 g, re-test.",
+          "Once inside 25–30 seconds, taste carefully and fine-tune yield or micro-grind for maximum sweetness."
+        ],
+        "practicalExample": "Morning calibration: 18 g in → 40 g out takes 19 seconds and tastes sharp like lemon juice. Barista turns collar half-notch finer while running, purges 6 g, pulls again: 18 g in → 40 g out in 27 seconds—syrupy caramel and dark chocolate!",
+        "proTips": [
+          "Change ONE variable at a time when dialing in; changing dose, grind, and temperature together makes troubleshooting impossible.",
+          "Morning humidity spikes often make coffee swell slightly and pull slower—always pull a morning check shot before opening doors."
+        ],
+        "commonMistakes": [
+          "Forgetting to purge 4–6 g after adjusting grind size, then over-correcting on the next shot.",
+          "Adjusting grinder finer with motor off while beans sit jammed in the burrs.",
+          "Changing dose weight instead of fixing grind size."
+        ],
+        "revisionPoints": [
+          "Extra-Fine = Turkish; Fine = Espresso; Medium-Fine = V60/Moka; Medium = Drip/AeroPress; Coarse = French Press/Cold Brew.",
+          "Finer = slower flow & higher extraction; Coarser = faster flow & lower extraction.",
+          "Always purge retention after adjusting grind size and adjust finer only with burrs spinning."
+        ],
+        "checkpoint": {
+          "question": "Your espresso shot (18 g in, 40 g out) finishes in just 17 seconds and tastes sharply sour. What is your first corrective step?",
+          "options": [
+            "Grind coarser and purge",
+            "Grind finer (with burrs spinning), purge retention, and pull again",
+            "Drop water temperature to 80 °C",
+            "Tamp half as hard"
+          ],
+          "correctIndex": 1,
+          "explanation": "A fast 17-second sour shot is under-extracted due to insufficient puck resistance. Grinding finer slows flow and increases extraction toward sweet balance."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_05",
+    "number": 5,
+    "title": "Espresso Fundamentals",
+    "subtitle": "Machine components, extraction physics, dose/yield/ratio, puck prep, WDT, pre-infusion, channeling, and crema.",
+    "level": "Intermediate",
+    "estimatedMinutes": 35,
+    "heroImage": "assets/images/espresso_extraction.jpg",
+    "svg": "assets/illustrations/equip_espresso_machine.svg",
+    "relatedQuizCategory": "espresso",
+    "interactiveType": "espresso_diagram",
+    "lessons": [
+      {
+        "id": "les_05_01",
+        "moduleId": "mod_05",
+        "title": "What Is Espresso & Espresso Machine Anatomy",
+        "readMinutes": 10,
+        "subtitle": "Complete tour of every internal and external component driving 9-bar extraction.",
+        "image": "assets/images/espresso_extraction.jpg",
+        "interactiveWidget": "espresso_diagram",
+        "introduction": "Espresso is both a concentrated beverage and a high-pressure brewing method that forces hot water (~88–92 °C) at ~9 bars of pressure through a finely ground, compacted puck of coffee in ~25–30 seconds.",
+        "beginnerExplanation": "Unlike gravity filter brewing, espresso relies on mechanical pressure to emulsify coffee oils into velvety suspended colloids topped with aromatic golden-brown crema.",
+        "technicalExplanation": "Master every component of a commercial espresso machine: Boiler (heats water for brewing and dry 1.1–1.5 bar steam—single, heat-exchanger, or dual-boiler architecture), Rotary/Vibration Pump (pressurizes water to 9 bar), OPV / Over-Pressure Valve (regulates maximum brew pressure cleanly at 9 bar), PID Controller (Proportional-Integral-Derivative digital thermostat maintaining ±0.2 °C brew accuracy), Group Head (heavy thermally stable brass/steel chamber locking the portafilter), Shower Screen (perforated stainless mesh dispersing water evenly across the puck), 3-Way Solenoid Valve (electromagnetic valve that vents residual puck pressure into the drip tray when brew stops, leaving a dry knockable puck), Portafilter & Precision Baskets (Single 9–11 g, Double 16–18 g, Triple 20–22 g), Pressure Gauges (dual display for pump brew bar & boiler steam bar), and Articulated Steam Wand.",
+        "keyTerms": [
+          {
+            "term": "Group Head",
+            "definition": "Heated metal hub where the portafilter locks and pressurized brew water exits."
+          },
+          {
+            "term": "3-Way Solenoid Valve",
+            "definition": "Relieves excess pressure off the coffee puck instantly at shot end so you can safely unlock the portafilter."
+          },
+          {
+            "term": "OPV (Over-Pressure Valve)",
+            "definition": "Spring-calibrated valve capping extraction pressure at target 9 bar."
+          },
+          {
+            "term": "PID Controller",
+            "definition": "Electronic feedback controller maintaining rock-steady brew boiler temperature."
+          },
+          {
+            "term": "Shower Screen",
+            "definition": "Precision mesh screen dispersing water gently and evenly onto the coffee puck."
+          }
+        ],
+        "steps": [
+          "Inspect dual gauges every morning: Steam Boiler should read 1.1–1.5 bar; Pump Brew Pressure should climb cleanly to 9 bar during extraction.",
+          "Confirm brew shower water temp sits at 88–92 °C (Himalayan Java standard) and hot water tap at 95–98 °C.",
+          "Select the right basket for your dose: Single (9–11 g), Double (16–18 g), or Triple (20–22 g)—never drastically under-fill or over-fill a basket."
+        ],
+        "practicalExample": "If a barista notices the pump gauge surging to 12 bar and shots channeling violently, calibrating the OPV back down to 9 bar immediately restores smooth honey-like extractions.",
+        "proTips": [
+          "Purge the group head for 2 seconds before every shot to remove overheated water and stray grounds stuck on the shower screen.",
+          "A healthy 3-way solenoid valve produces a crisp 'psshhht!' sound into the drip tray when you stop the shot."
+        ],
+        "commonMistakes": [
+          "Putting 14 g of coffee into a 20 g triple basket (leaves massive headspace and soupy channeling).",
+          "Ignoring a clogged shower screen that squirts water in a single jet instead of gentle raindrops."
+        ],
+        "revisionPoints": [
+          "Espresso standards: ~9 bar brew pressure, 1.1–1.5 bar steam, 88–92 °C shower head, 25–30 s extraction.",
+          "PID holds temperature steady; OPV caps pressure; 3-way solenoid relieves puck pressure at shot end.",
+          "Match basket capacity (single/double/triple) to your exact coffee dose."
+        ],
+        "checkpoint": {
+          "question": "What is the primary role of the 3-way solenoid valve on a commercial espresso machine?",
+          "options": [
+            "To froth milk faster",
+            "To relieve residual pressure from the portafilter into the drip tray when brewing stops",
+            "To grind coffee automatically",
+            "To raise steam pressure to 9 bar"
+          ],
+          "correctIndex": 1,
+          "explanation": "When the brew switch turns off, the 3-way solenoid closes water flow from the boiler and vents pressurized water above the puck down into the drip tray, preventing 'portafilter sneeze' and leaving a dry puck."
+        }
+      },
+      {
+        "id": "les_05_02",
+        "moduleId": "mod_05",
+        "title": "Extraction Variables: Dose, Yield, Ratio, Time, Temp & Pressure",
+        "readMinutes": 10,
+        "subtitle": "Mastering the core recipe math that controls espresso flavor and strength.",
+        "image": "assets/images/espresso_extraction.jpg",
+        "interactiveWidget": null,
+        "introduction": "Great espresso is never guesswork—it is the controlled harmony of six measurable variables: Dose, Yield, Brew Ratio, Time, Temperature, and Pressure.",
+        "beginnerExplanation": "Think of Brew Ratio (Dose : Yield) as the blueprint of your shot. A shorter ratio (1:1.5 Ristretto) tastes thick and punchy; a balanced ratio (1:2 Normale or 1:2.5 café standard) tastes sweet and syrupy; a longer ratio (1:3+ Lungo) tastes lighter and more floral or bitter.",
+        "technicalExplanation": "Always measure Dose (dry coffee weight in grams) and Yield (liquid espresso weight in grams—or ml in volume-based manuals). For example, the Himalayan Java training standard uses a 1:2.5 ratio: Single Spout 9–11 g in → 25–30 ml out; Double Spout 16–18 g in → 40–45 ml out. Modern specialty cafés also commonly start at 1:2 by weight (18 g in → 36 g out in 25–30 s). Remember these are STARTING GUIDELINES that shift by roast date, origin, and density! Extraction Time (25–30 s guideline) results from grind size + dose; Water Temperature (88–94 °C) speeds or slows extraction rate (higher temp extracts more acidity/solids from light roasts; lower temp tames dark-roast bitterness); Pressure (standard 9 bar, with modern 6-bar or declining profiles reducing channeling).",
+        "keyTerms": [
+          {
+            "term": "Dose",
+            "definition": "Weight of dry ground coffee placed into the portafilter basket (e.g., 18.0 g)."
+          },
+          {
+            "term": "Yield",
+            "definition": "Total output of liquid espresso measured by weight (g) or volume (ml)."
+          },
+          {
+            "term": "Brew Ratio",
+            "definition": "Relationship between Dose and Yield expressed as 1:X (e.g., 18 g : 36 g = 1:2; 18 g : 45 ml = 1:2.5)."
+          },
+          {
+            "term": "Crema",
+            "definition": "Golden-brown foam of emulsified oils and trapped CO₂ bubbles floating atop freshly extracted espresso."
+          }
+        ],
+        "steps": [
+          "Set your baseline recipe (starting guideline): 18 g dose → 36–45 g yield in 25–30 seconds at 90–92 °C and 9 bar.",
+          "Taste every calibration shot after stirring with a spoon (espresso stratifies from dense bottom to lighter crema top!).",
+          "Keep Dose fixed to basket size, tune Grind Size for target time, then fine-tune Yield to balance sweetness vs clarity."
+        ],
+        "practicalExample": "Dialing a fruity washed Ethiopian espresso: at 18 g in → 36 g out (1:2), it tastes slightly sharp and lemony. Extending yield to 45 g (1:2.5) at 93 °C unlocks sweet peach tea and caramel balance!",
+        "proTips": [
+          "ALWAYS stir your espresso before tasting during dial-in; the bottom third is intensely concentrated while the top third is lighter.",
+          "Crema alone does not guarantee great flavor—thick crema can come from stale Robusta or overly fresh gassy beans, so always trust your palate."
+        ],
+        "commonMistakes": [
+          "Relying strictly on shot time (e.g., '27 seconds!') without weighing yield.",
+          "Leaving espresso sitting in a cup for 2 minutes before tasting or adding milk (aromatics dissipate rapidly)."
+        ],
+        "revisionPoints": [
+          "Recipe notation: Dose (g) : Yield (g/ml) in Time (s) — e.g., 18 g : 40 g in 28 s.",
+          "Ristretto (~1:1.5), Normale (~1:2), Café Standard (~1:2.5), Lungo (~1:3–1:3.3).",
+          "All ratios and temperatures are starting guidelines—always calibrate by taste."
+        ],
+        "checkpoint": {
+          "question": "If you dose 18 grams of coffee and extract 45 grams of espresso, what is your brew ratio?",
+          "options": [
+            "1:1.5 (Ristretto)",
+            "1:2 (Normale)",
+            "1:2.5",
+            "1:3.3 (Lungo)"
+          ],
+          "correctIndex": 2,
+          "explanation": "45 ÷ 18 = 2.5, giving a 1:2.5 brew ratio (matching the Himalayan Java standardized double espresso ratio)."
+        }
+      },
+      {
+        "id": "les_05_03",
+        "moduleId": "mod_05",
+        "title": "Puck Prep, WDT, Tamping, Pre-Infusion & Channeling",
+        "readMinutes": 10,
+        "subtitle": "Building a flawless espresso puck and diagnosing under-extraction vs over-extraction.",
+        "image": "assets/images/espresso_extraction.jpg",
+        "interactiveWidget": null,
+        "introduction": "Water is lazy—under 9 bars of pressure it always hunts for the path of least resistance. Perfect puck preparation forces water to extract every single coffee particle evenly.",
+        "beginnerExplanation": "When water finds a crack, clump, or thin spot in your puck, it blasts through a narrow tunnel called a 'channel'—over-extracting coffee inside the tunnel while leaving the rest of the puck dry and sour.",
+        "technicalExplanation": "World-class puck preparation follows four repeatable steps: (1) Clean, completely dry basket; (2) WDT (Weiss Distribution Technique) using 0.3–0.4 mm needles from bottom to top to break clumps and equalize bed density; (3) Optional horizontal surface leveler followed by a perfectly LEVEL, firm tamp (stopping once the puck reaches full compression—excessive brute force cannot compress coffee further, only crooked tamping causes channeling!); (4) Gentle locking into the group head without banging the rim. Pre-infusion wets the dry puck at low pressure (2–4 bar) for 3–8 seconds so grounds swell and seal micro-fissures before full 9-bar pressure hits. Under-extraction tastes sour, salty, thin, and finishes quickly; Over-extraction tastes bitter, dry, astringent, hollow, and lingers unpleasantly.",
+        "keyTerms": [
+          {
+            "term": "WDT (Weiss Distribution Technique)",
+            "definition": "Stirring grounds thoroughly with fine 0.3–0.4 mm needles to eliminate clumps and uneven density."
+          },
+          {
+            "term": "Pre-Infusion",
+            "definition": "Low-pressure wetting phase (2–4 bar) saturating the puck gently prior to full 9-bar extraction."
+          },
+          {
+            "term": "Channeling",
+            "definition": "Pressurized water drilling uneven fast paths through weak spots in a coffee puck, creating simultaneous sour + bitter astringency."
+          },
+          {
+            "term": "Under-Extraction",
+            "definition": "Too few soluble flavor compounds dissolved—tastes sharp, sour, salty, and thin."
+          },
+          {
+            "term": "Over-Extraction",
+            "definition": "Too many bitter compounds dissolved—tastes harsh, dry, astringent, and burnt."
+          }
+        ],
+        "steps": [
+          "Wipe basket bone-dry and dose accurately to ±0.1 g.",
+          "Perform deep circular WDT stirring from basket floor upward until bed looks uniformly fluffy.",
+          "Give one gentle vertical tap on the tamping mat to settle grounds, then tamp perfectly level with straight wrist alignment.",
+          "Lock portafilter smoothly (never knock the side after tamping!) and immediately start pre-infusion & brew.",
+          "Inspect extraction (bottomless portafilter shows a single central syrupy cone with zero high-velocity spritzers)."
+        ],
+        "practicalExample": "Watching a bottomless portafilter: a crooked tamp creates sideways jets spraying out the cup and blonding on one side within 12 seconds. Applying 5 seconds of WDT and a level tamp turns the very next shot into a centered, tiger-striped honey cone.",
+        "proTips": [
+          "Levelness beats brute force: a level 10 kg tamp vastly outperforms a crooked 25 kg tamp.",
+          "Never tap the side of the portafilter with your tamper handle after tamping—it cracks the puck away from the basket wall and guarantees edge channeling."
+        ],
+        "commonMistakes": [
+          "Tapping portafilter walls after tamping.",
+          "Skipping WDT when grinding clumpy dark or high-humidity coffees.",
+          "Thinking 'sour' and 'bitter' are the same—learn to separate sharp lemony acidity (under) from dry dark-cocoa/ash bitterness (over)."
+        ],
+        "revisionPoints": [
+          "Dry basket → WDT declumping → Level tamp → Gentle lock-in → Immediate brew.",
+          "Pre-infusion saturates the puck gently to reduce channeling.",
+          "Under-extracted = sour/salty/fast; Over-extracted = bitter/dry/slow; Channeling = sour + astringent together."
+        ],
+        "checkpoint": {
+          "question": "Why should a barista NEVER tap the side of the portafilter after tamping?",
+          "options": [
+            "It scratches the coffee beans",
+            "It fractures the puck away from the basket wall, causing severe edge channeling",
+            "It lowers boiler pressure",
+            "It removes crema from the basket"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tapping the portafilter after tamping jolts the compacted coffee puck away from the metal basket perimeter, creating a gap where pressurized water bypasses the coffee."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_06",
+    "number": 6,
+    "title": "Espresso Machines & Barista Equipment",
+    "subtitle": "Machine categories (1/2/3-group, manual to super-automatic) and complete interactive barista equipment handbook.",
+    "level": "Beginner",
+    "estimatedMinutes": 26,
+    "heroImage": "assets/images/espresso_equipment.jpg",
+    "svg": "assets/illustrations/equip_espresso_machine.svg",
+    "relatedQuizCategory": "coffee_equipment",
+    "interactiveType": "equipment_hub",
+    "lessons": [
+      {
+        "id": "les_06_01",
+        "moduleId": "mod_06",
+        "title": "Types of Espresso Machines & Boiler Architectures",
+        "readMinutes": 10,
+        "subtitle": "1/2/3-group commercial vs home machines; manual, semi-auto, automatic, and super-automatic systems.",
+        "image": "assets/images/cafe_operations.jpg",
+        "interactiveWidget": null,
+        "introduction": "From artisanal spring-lever machines to high-volume 3-group multi-boiler café workhorses, choosing and understanding machine types is core to professional bar operations.",
+        "beginnerExplanation": "Machines are classified both by group count (1-group for small bars/carts, 2-group for most specialty cafés, 3-group for high-volume 2-barista rushes) and by automation level (Manual lever, Semi-Automatic, Volumetric Automatic, and Super-Automatic bean-to-cup).",
+        "technicalExplanation": "Automation levels: Manual (barista creates brew pressure physically via lever piston—ultimate pressure-profiling craft), Semi-Automatic (electric pump delivers steady 9 bar while barista manually starts and stops every shot), Automatic / Volumetric (internal flow meters stop extraction automatically at programmed water volumes—vital for speed and consistency in busy cafés), and Super-Automatic (grinds, tamps, brews, and steams at a button press—common in offices/hotels). Boiler architectures: Single Boiler (brews or steams one at a time), Heat Exchanger / HX (steam boiler heats fresh brew water via internal copper tube—requires cooling flushes), and Dual / Multi-Boiler (independent PID-controlled brew boilers per group plus dedicated high-capacity steam boiler—the specialty café gold standard).",
+        "keyTerms": [
+          {
+            "term": "Volumetric (Automatic) Machine",
+            "definition": "Espresso machine using internal flow meters to stop shots automatically at preset water volumes."
+          },
+          {
+            "term": "Semi-Automatic Machine",
+            "definition": "Machine with motorized 9-bar pump where barista manually starts and stops extraction."
+          },
+          {
+            "term": "Heat Exchanger (HX)",
+            "definition": "Single steam boiler containing a heat-exchange tube to simultaneously supply brew water."
+          },
+          {
+            "term": "Multi-Boiler Machine",
+            "definition": "Commercial machine with independent PID-regulated brew boilers for each group plus dedicated steam boiler."
+          }
+        ],
+        "steps": [
+          "Match group count to café demand: 1-group (<80 drinks/day), 2-group (100–350 drinks/day), 3-group (350+ drinks/day with two baristas).",
+          "Program volumetric buttons weekly using a scale so Dose-to-Yield consistency holds even during peak rush.",
+          "Know how to switch a volumetric machine to its continuous manual override button when dialing in new beans."
+        ],
+        "practicalExample": "A busy specialty café serving 300 lattes per morning runs a 2-group PID Dual-Boiler Volumetric machine so Barista 1 pulls consistent 40 ml shots while Barista 2 simultaneously steams silky milk with zero steam pressure drop.",
+        "proTips": [
+          "Even on a Volumetric Automatic machine, ALWAYS weigh shots periodically—flow meters measure total water entering the group, not actual liquid in the cup if puck absorption changes.",
+          "Check machine cup-warmer tray temperature: cups should be warm to the touch, not scorching hot."
+        ],
+        "commonMistakes": [
+          "Assuming Volumetric buttons never need recalibration after changing coffee beans or grind size.",
+          "Running a Heat Exchanger machine without a cooling flush, scorching espresso with 98 °C stagnant water."
+        ],
+        "revisionPoints": [
+          "Group sizing: 1-group (boutique/home), 2-group (standard café), 3-group (high-volume).",
+          "Automation: Manual Lever → Semi-Auto → Volumetric Automatic → Super-Automatic.",
+          "Multi-boiler PID machines deliver unmatched thermal stability and simultaneous steam power."
+        ],
+        "checkpoint": {
+          "question": "Which boiler architecture allows a café to set independent brew temperatures on each group head while maintaining constant steam power?",
+          "options": [
+            "Single Boiler",
+            "Stovetop Moka Boiler",
+            "Multi-Boiler (Independent PID Brew Boilers + Steam Boiler)",
+            "Thermoblock"
+          ],
+          "correctIndex": 2,
+          "explanation": "Multi-boiler machines pair a dedicated high-capacity steam boiler with individual PID-controlled brew boilers for each group head."
+        }
+      },
+      {
+        "id": "les_06_02",
+        "moduleId": "mod_06",
+        "title": "Essential Barista Tools & Interactive Equipment Guide",
+        "readMinutes": 10,
+        "subtitle": "Purpose, proper handling, cleaning, and common mistakes across all 12 core bar tools.",
+        "image": "assets/images/espresso_equipment.jpg",
+        "interactiveWidget": "equipment_hub",
+        "introduction": "A clean, well-organized espresso station turns hectic rushes into effortless choreography. Every tool on bar has a specific ergonomic and sanitation protocol.",
+        "beginnerExplanation": "Explore our interactive Equipment Handbook below covering Grinders, Knock Boxes, Tampers, WDT & Distribution Tools, Milk Pitchers, Precision Scales, Thermometers, Shot Glasses, Brushes, Group-Head Tools, and Water Filtration Systems.",
+        "technicalExplanation": "Professional bar stations follow strict sanitation zoning: keep 3 color-coded microfiber cloths at all times—(1) Damp sanitizer cloth exclusively for the steam wand, (2) Dry cloth exclusively for wiping portafilter baskets, and (3) Counter cloth exclusively for spills and tamping mats. Never cross-contaminate milk towels with portafilter towels. Maintain preventative maintenance schedules: backflush daily, inspect group gaskets every 6 months, verify water filter hardness monthly, and log burr mileage.",
+        "keyTerms": [
+          {
+            "term": "Three-Cloth Rule",
+            "definition": "Sanitation standard separating steam-wand cloth, portafilter basket cloth, and counter cloth."
+          },
+          {
+            "term": "Blind Basket",
+            "definition": "Solid unperforated metal basket inserted into portafilter for pressurized water and detergent backflushing."
+          },
+          {
+            "term": "Backflushing",
+            "definition": "Cleaning cycle forcing water and espresso detergent back through the shower screen and 3-way solenoid valve."
+          }
+        ],
+        "steps": [
+          "Tap any equipment card in the Interactive Equipment Guide below to inspect its illustration, purpose, usage steps, handling, cleaning, and pitfalls.",
+          "Set up your bar station left-to-right following workflow: Grinder → Scale/WDT/Tamper → Espresso Machine → Knock Box → Milk Fridge & Pitchers → Serving Pass.",
+          "Inspect blind basket, group brush, and thermometers before every opening shift."
+        ],
+        "practicalExample": "Arranging the knock box directly under the grinder-to-group path shaves 4 seconds off every drink—saving over 20 minutes during a 300-cup morning rush.",
+        "proTips": [
+          "Color-code milk pitchers (e.g., silver = dairy, black = oat, green = soy/almond) to guarantee guest allergy safety.",
+          "Never bang metal spoons against steam wands or leave wet towels draped over hot group heads."
+        ],
+        "commonMistakes": [
+          "Using the same damp cloth to wipe the steam wand, counter, and inside of portafilter baskets.",
+          "Skipping water filtration maintenance until scale ruins boiler heating elements."
+        ],
+        "revisionPoints": [
+          "Every tool has a dedicated role, handling standard, and daily cleaning protocol.",
+          "Follow the 3-cloth rule strictly for bar hygiene.",
+          "Tap the interactive Equipment Guide to master all 12 essential barista tools."
+        ],
+        "checkpoint": {
+          "question": "Why do professional cafés strictly enforce the 'Three-Cloth Rule' on the espresso bar?",
+          "options": [
+            "To match café décor",
+            "To prevent cross-contamination between milk/steam wand, dry portafilter baskets, and counter surfaces",
+            "To polish cups faster",
+            "To dry coffee beans"
+          ],
+          "correctIndex": 1,
+          "explanation": "Separating cloths prevents dairy bacteria from contaminating coffee baskets and stops gritty coffee grounds from scratching steam wands."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_07",
+    "number": 7,
+    "title": "Milk Science & Milk Frothing",
+    "subtitle": "Proteins, fats, lactose sweetness, steaming temperatures, 4-step microfoam technique, and plant-based milks.",
+    "level": "Intermediate",
+    "estimatedMinutes": 28,
+    "heroImage": "assets/images/milk_steaming.jpg",
+    "svg": "assets/illustrations/equip_milk_pitcher.svg",
+    "relatedQuizCategory": "milk_steaming",
+    "interactiveType": "milk_steaming_diagram",
+    "lessons": [
+      {
+        "id": "les_07_01",
+        "moduleId": "mod_07",
+        "title": "Milk Chemistry: Proteins, Fats, Lactose & Temperature Zones",
+        "readMinutes": 9,
+        "subtitle": "Why milk tastes sweetest at 55–65 °C and scalds above 70 °C.",
+        "image": "assets/images/milk_steaming.jpg",
+        "interactiveWidget": null,
+        "introduction": "Great milk texturing is edible chemistry—understanding how proteins, fats, and lactose respond to steam unlocks glossy, naturally sweet microfoam every single time.",
+        "beginnerExplanation": "Cold milk (~4 °C) starts out mildly sweet. As you steam it toward 55–65 °C, lactose becomes more soluble on the tongue and tastes remarkably sweeter without adding a drop of sugar! Above 70 °C, proteins denature and sulfur compounds create a flat, boiled-egg taste.",
+        "technicalExplanation": "Whole cow's milk contains ~87% water, ~4.8% lactose (milk sugar), ~3.5–4.0% butterfat, and ~3.3% proteins (80% casein, 20% whey). During steaming, hydrophobic/hydrophilic whey proteins unfold around injected air bubbles to form an elastic stabilizing film (microfoam). Milk fat acts as a flavor carrier adding creamy mouthfeel, though very high fat slightly dampens foam volume (which is why skim milk foams huge and stiff while whole milk creates lusher, glossier microfoam). Standardized steaming temperatures (Himalayan Java Handbook): Kids / Baby Temp = 45–50 °C (or 55–60 °C for Steamers—never overheat!); Regular / Hot Temp = 55–65 °C (130–150 °F — peak lactose sweetness!); Extra Hot / Mocha & Hot Chocolate = 70–75 °C (160–170 °F).",
+        "keyTerms": [
+          {
+            "term": "Microfoam",
+            "definition": "Microscopic, tightly integrated air bubbles giving steamed milk the glossy, fluid look of wet white paint."
+          },
+          {
+            "term": "Lactose",
+            "definition": "Natural milk sugar whose perceived sweetness peaks between 55–65 °C."
+          },
+          {
+            "term": "Protein Denaturation",
+            "definition": "Structural breakdown of milk proteins above ~70 °C that collapses foam and produces scorched sulfurous flavor."
+          },
+          {
+            "term": "Thermal Carryover",
+            "definition": "Continued 3–5 °C temperature rise in milk after shutting off the steam valve."
+          }
+        ],
+        "steps": [
+          "Always begin with fresh, fridge-chilled milk (2–4 °C) inside a clean, cool pitcher—colder starting milk buys you more time to build fine microfoam before reaching 65 °C.",
+          "Know the 3 temperature bands: Kids 45–50 °C (Steamer max 55–60 °C), Regular 55–65 °C, Extra Hot 70–75 °C.",
+          "Shut steam off ~3–4 °C below target to account for carryover heat."
+        ],
+        "practicalExample": "Steaming a Café Latte to 62 °C unlocks natural sweet creaminess that pairs seamlessly with medium-roast espresso; accidentally pushing the same milk to 80 °C yields thin, soapy foam and burnt cabbage aroma.",
+        "proTips": [
+          "Never re-steam already steamed milk—proteins are already partially denatured and bacterial growth accelerates in lukewarm milk.",
+          "Pour only the exact cold milk needed per drink (e.g., 150 ml for Cappuccino, 180–200 ml for Latte, 60 ml for Cortado) to eliminate dairy waste."
+        ],
+        "commonMistakes": [
+          "Starting with warm milk left sitting on the counter.",
+          "Using the back of your hand instead of a thermometer when preparing Kids Steamers."
+        ],
+        "revisionPoints": [
+          "Proteins trap air bubbles; Fats create creamy mouthfeel; Lactose delivers natural sweetness.",
+          "Peak sweetness: 55–65 °C (130–150 °F); Extra Hot: 70–75 °C; Kids: 45–50 °C (Steamer max 55–60 °C).",
+          "Always start with fresh chilled milk in a cool pitcher."
+        ],
+        "checkpoint": {
+          "question": "What is the optimal Regular steaming temperature range for peak natural sweetness and glossy microfoam?",
+          "options": [
+            "35–45 °C",
+            "55–65 °C (130–150 °F)",
+            "80–90 °C",
+            "95–100 °C"
+          ],
+          "correctIndex": 1,
+          "explanation": "At 55–65 °C (130–150 °F), lactose sweetness peaks while whey proteins maintain a stable, glossy microfoam without scalding."
+        }
+      },
+      {
+        "id": "les_07_02",
+        "moduleId": "mod_07",
+        "title": "4-Step Milk Steaming Technique & Plant-Based Alternatives",
+        "readMinutes": 10,
+        "subtitle": "Purge, stretch, vortex roll, polish—plus mastering Oat, Soy, Almond, and Lactose-Free milks.",
+        "image": "assets/images/milk_steaming.jpg",
+        "interactiveWidget": "milk_steaming_diagram",
+        "introduction": "Silky microfoam isn't magic—it is two clear physical phases: Stretching (injecting gentle paper-tearing sips of air while milk is cold) and Texturing/Rolling (submerging the tip to spin a tight vortex that shreds bubbles into satin).",
+        "beginnerExplanation": "Listen closely! A gentle 'tss-tss-tss' paper-tearing sound means you are stretching cleanly. A loud screeching howl means the wand is buried too deep without air; violent splashing bubbles mean the tip is too high out of the milk.",
+        "technicalExplanation": "Follow the 4-Step Steaming Protocol: (1) Measure cold milk accurately leaving room for expansion; (2) Purge steam wand for 1–2 s to eject condensed water so only dry steam enters the milk; (3) Submerge tip ~1 cm just below surface slightly off-center (at 3 or 9 o'clock) tilted to spin a strong whirlpool—stretch for 1–2 s (Flat White 15% foam), 2–3 s (Latte 25% foam), or 4–5 s (Cappuccino 40–50% foam) ONLY while milk is below ~37 °C (body temp); (4) Raise pitcher 1 cm to submerge wand deeper, halt air intake, and spin a fast vortex until 55–65 °C. Shut off valve BEFORE lifting wand out, wipe immediately with dedicated damp cloth, purge wand, tap pitcher gently to pop stray bubbles, and swirl until glossy! For Plant-Based Milks: use 'Barista Edition' blends fortified with neutral oils and acidity buffers (dipotassium phosphate) to prevent curdling in acidic espresso. Oat milk steams closest to dairy (cap ~60 °C); Soy curdles easily if overheated or poured into boiling-hot light-roast espresso (cap 55–60 °C); Almond has low protein so stretch slightly longer and rest 10 s before swirling; Lactose-free dairy tastes sweeter (lactose pre-split into glucose + galactose) and steams identically to whole milk.",
+        "keyTerms": [
+          {
+            "term": "Stretching (Aeration)",
+            "definition": "Introducing fine sips of air at the milk surface while cold (<37 °C) to expand volume."
+          },
+          {
+            "term": "Vortex / Texturing",
+            "definition": "Spinning milk smoothly around the pitcher to break larger bubbles into uniform microfoam."
+          },
+          {
+            "term": "Barista-Edition Plant Milk",
+            "definition": "Oat/soy/almond formulations with added proteins, emulsifiers, and buffers to prevent splitting in espresso."
+          }
+        ],
+        "steps": [
+          "Purge steam wand over drip tray to expel water condensation.",
+          "Position wand tip slightly off-center just beneath milk surface; open steam valve to full power immediately.",
+          "Stretch gently ('paper tearing' hiss) for 2–5 seconds depending on drink style while pitcher feels cool.",
+          "Raise pitcher ~1 cm to stop hissing and lock in a silent, swirling whirlpool up to target temperature (55–65 °C).",
+          "Turn steam completely OFF, remove pitcher, immediately wipe & purge wand, then tap and swirl pitcher to mirror-gloss finish."
+        ],
+        "practicalExample": "Barista Quick-Reference Matrix: Flat White = 170–180 ml milk, 15% foam (65 °C); Café Latte = 180–200 ml, 25% foam (65 °C); Regular Cappuccino = 150–160 ml, 50% foam (55–65 °C); Cortado = 60 ml, thin microfoam (70 °C).",
+        "proTips": [
+          "Always stop stretching BEFORE the pitcher feels warmer than your own hand (~37 °C); air added to hot milk creates big stubborn soap bubbles.",
+          "With Soy milk, wait 15 seconds after pulling espresso (or add a tiny dash of cold soy first) to prevent acid-shock curdling."
+        ],
+        "commonMistakes": [
+          "Pulling the steam wand out of the milk before shutting the valve off (sprays scalding foam everywhere).",
+          "Forgetting to purge and wipe the steam wand immediately (milk bakes inside the tip clogging steam holes).",
+          "Opening the steam valve halfway instead of full dry-steam pressure."
+        ],
+        "revisionPoints": [
+          "Stretch while cold (<37 °C), then submerge and whirlpool-roll to target temp (55–65 °C).",
+          "Purge before AND wipe + purge immediately after every pitcher.",
+          "Steam Barista-edition Oat, Soy, and Almond slightly cooler (55–60 °C) to prevent splitting."
+        ],
+        "checkpoint": {
+          "question": "When should you finish the 'stretching' (air-incorporation) phase while steaming milk?",
+          "options": [
+            "Right at 75 °C",
+            "While the milk is still cool (below ~37 °C / body temperature), before moving into pure vortex heating",
+            "After turning off the steam wand",
+            "Only when making Iced Lattes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Introducing air early while milk is cold (<37 °C) gives plenty of vortex rolling time afterward to fold and shred bubbles into glossy microfoam."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_08",
+    "number": 8,
+    "title": "Latte Art Craftsmanship",
+    "subtitle": "Free pouring, etching, cup angles, flow control, and step-by-step mastery of Heart, Tulip, Rosetta, Leaf, and Swan.",
+    "level": "Intermediate",
+    "estimatedMinutes": 26,
+    "heroImage": "assets/images/latte_art_gallery.jpg",
+    "svg": "assets/illustrations/latte_rosetta.svg",
+    "relatedQuizCategory": "latte_art",
+    "interactiveType": "latte_art_hub",
+    "lessons": [
+      {
+        "id": "les_08_01",
+        "moduleId": "mod_08",
+        "title": "Foundations of Free Pouring: Angle, Height, Speed & Canvas",
+        "readMinutes": 9,
+        "subtitle": "The four mechanical laws that govern every symmetrical latte art pattern.",
+        "image": "assets/images/latte_art_gallery.jpg",
+        "interactiveWidget": null,
+        "introduction": "Latte art is pure fluid dynamics controlled by just four variables: Milk Texture, Spout Height, Cup Tilt Angle, and Flow Speed.",
+        "beginnerExplanation": "When you pour from HIGH above the cup, milk dives cleanly underneath the crema to mix a golden canvas. When you drop the spout LOW right onto the surface, glossy white microfoam floats on top and paints your design!",
+        "technicalExplanation": "Every free-pour pattern follows three structured stages: (1) Integration (canvas building)—tilt cup 40–45° toward the pitcher and pour a thin stream from 5–7 cm height in gentle circular motions until 50–60% full, preserving unbroken hazelnut contrast; (2) Pattern Injection—lower spout almost touching the liquid just past the cup center and increase flow rate so buoyant microfoam rides atop the crema while un-tilting the cup smoothly to prevent overflow; (3) Pull-Through (Cut)—lift pitcher 4–5 cm and draw a razor-thin stream through the pattern to shape pointed hearts, rosetta stems, or swan necks. Etching complements free pouring by drawing crisp geometric lines through caramel or chocolate sauce using a stainless etching pen.",
+        "keyTerms": [
+          {
+            "term": "Integration Phase",
+            "definition": "High, thin pour diving under crema to homogenize espresso and milk into a rich uniform canvas."
+          },
+          {
+            "term": "Proximity (Drop)",
+            "definition": "Lowering pitcher spout virtually onto the crema surface so white microfoam floats clearly."
+          },
+          {
+            "term": "Pull-Through (Slice)",
+            "definition": "Lifting pitcher high at finish to slice cleanly through the design without dragging white foam."
+          },
+          {
+            "term": "Free Pour vs Etching",
+            "definition": "Free pouring relies solely on pitcher flow physics; etching uses a pen/needle with sauce or foam."
+          }
+        ],
+        "steps": [
+          "Swirl espresso in the cup gently to break thick crema lumps before pouring.",
+          "Tap pitcher once on counter to pop big surface bubbles, then swirl until milk looks like shiny wet paint.",
+          "Align cup handle at 3 o'clock (for right-handed guests) so the finished art faces the guest upright when lifted!",
+          "Pour high to 55% full, drop low to draw white art, lift high to cut cleanly."
+        ],
+        "practicalExample": "For a right-handed guest, position the cup handle pointing toward your right hip (3 o'clock) while pouring straight away from you—when the guest picks up the cup, the Heart or Rosetta faces them perfectly upright!",
+        "proTips": [
+          "Choose a rounded bowl-shaped ceramic cup (like Acme or Loveramics 6–8 oz); curved inner walls dramatically improve milk flow wrap.",
+          "Pour immediately after swirling milk—waiting even 15 seconds lets dense foam separate from liquid milk underneath."
+        ],
+        "commonMistakes": [
+          "Pouring the white design too high above the cup (creates pale washed-out blobs instead of crisp contrast).",
+          "Forgetting to lift the spout during the final cut (smears a thick white line across the whole art).",
+          "Holding the cup completely flat instead of tilting 40–45° to shorten the drop distance."
+        ],
+        "revisionPoints": [
+          "High pour = sinks beneath crema; Low pour = floats crisp white microfoam.",
+          "Master 4 levers: Milk Texture, Spout Height, Cup Tilt, and Flow Speed.",
+          "Always orient cup handle so art faces the customer upright."
+        ],
+        "checkpoint": {
+          "question": "Why do baristas tilt the espresso cup 40–45° at the beginning of a latte art pour?",
+          "options": [
+            "To spill excess espresso out",
+            "To bring the crema surface closer to the pitcher spout for crisp contrast and clean flow",
+            "To cool the espresso down faster",
+            "Only for visual showmanship"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tilting the cup brings the liquid surface right up toward the rim so the pitcher spout can sit millimeters from the crema, maximizing crisp white-on-mahogany contrast."
+        }
+      },
+      {
+        "id": "les_08_02",
+        "moduleId": "mod_08",
+        "title": "Latte Art Pattern Studio: Heart, Tulip, Rosetta, Leaf & Swan",
+        "readMinutes": 10,
+        "subtitle": "Step-by-step choreography, common fixes, and practice drills for 8 signature patterns.",
+        "image": "assets/images/latte_art_gallery.jpg",
+        "interactiveWidget": "latte_art_hub",
+        "introduction": "Progress methodically from foundational stability (Heart) to rhythmic flow control (Tulip & Rosetta) to asymmetrical mastery (Winged Tulip & Swan).",
+        "beginnerExplanation": "Tap any pattern in the Interactive Latte Art Studio below to explore finished visual diagrams, difficulty ratings, required milk texture, pouring angle, speed, mistakes, and structured practice drills.",
+        "technicalExplanation": "Mastery follows a clear technical ladder: (1) Classic Heart teaches height control, centering, and clean pull-through; (2) 3-Stack & 5-Stack Tulips teach start-stop flow gating and pushing foam forward into crescents; (3) Classic Rosetta & Botanical Leaf (Slowsetta) teach relaxed wrist-pivot oscillation while retreating cleanly; (4) Winged Tulip combines aggressive wrapping flow momentum with crisp stacked hearts; (5) Swan blends asymmetrical half-rosetta wing control with a delicate lifted S-curve neck sweep; (6) Etched Caramel Crosshatch elevates signature caramel macchiatos with consistent visual polish.",
+        "keyTerms": [
+          {
+            "term": "Monk's Head",
+            "definition": "Foundational centered white circle poured without cutting—the core building block of hearts and tulips."
+          },
+          {
+            "term": "Wrist Pivot Oscillation",
+            "definition": "Relaxed side-to-side rocking of the pitcher from the wrist to generate uniform rosetta leaves."
+          },
+          {
+            "term": "Wrap / Wing Momentum",
+            "definition": "Higher initial flow speed causing poured microfoam to curl symmetrically along curved cup walls."
+          }
+        ],
+        "steps": [
+          "Master 20 symmetrical Classic Hearts in a row before moving to Tulips.",
+          "Practice clean push-pause-push rhythm for 3-Stack and 5-Stack Tulips.",
+          "Build relaxed wrist wiggle speed for Rosettas and wider slow sweeps for Slowsetta Leaves.",
+          "Advance to Winged Tulips and Swans once your milk steaming consistency hits 95%+ reliability."
+        ],
+        "practicalExample": "Budget-friendly home/academy drill: add 1 tiny drop of dish soap to cold water and steam it exactly like milk, pouring into dark cocoa-water or food-colored water—identical physics at zero dairy cost!",
+        "proTips": [
+          "Film your pours in slow motion on a phone—seeing spout height and cup un-tilt timing instantly reveals hidden flaws.",
+          "Always prioritize TASTE and TEMPERATURE over art; a gorgeous lukewarm burnt latte is a failed beverage."
+        ],
+        "commonMistakes": [
+          "Trying to pour a Swan before mastering consistent silky microfoam and symmetrical Hearts.",
+          "Gripping the pitcher handle with white-knuckle tension (stiff wrists ruin smooth rosetta waves)."
+        ],
+        "revisionPoints": [
+          "Progression: Heart → 3-Stack Tulip → Rosetta → Leaf → 5-Stack Tulip → Winged Tulip → Swan.",
+          "Consistent silky microfoam is 70% of great latte art.",
+          "Use the Interactive Latte Art Studio below to study all 8 patterns in detail."
+        ],
+        "checkpoint": {
+          "question": "Which technique creates the layered crescent petals of a Tulip?",
+          "options": [
+            "Continuous fast shaking from bottom to top",
+            "Rhythmic push-pause-push pours driving each new white lobe into the previous one before slicing through",
+            "Drawing lines with a spoon",
+            "Pouring from 15 cm height"
+          ],
+          "correctIndex": 1,
+          "explanation": "A tulip is constructed by pouring a white dot, stopping flow cleanly, and pushing subsequent dots forward into previous lobes so they wrap into concentric crescents."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_09",
+    "number": 9,
+    "title": "Coffee Menu & Standardized Recipes",
+    "subtitle": "Complete 64-drink standardized café recipe manual with ratios, serving standards, and interactive recipe scaler.",
+    "level": "Beginner",
+    "estimatedMinutes": 30,
+    "heroImage": "assets/images/espresso_classics.jpg",
+    "svg": "assets/illustrations/equip_shot_glass.svg",
+    "relatedQuizCategory": "coffee_recipes",
+    "interactiveType": "recipes_hub",
+    "lessons": [
+      {
+        "id": "les_09_01",
+        "moduleId": "mod_09",
+        "title": "Espresso-to-Milk Ratios, Cup Sizing & Service Standards",
+        "readMinutes": 9,
+        "subtitle": "Takeaway cup standards, cold lid rules, beverage matrix, and guest presentation.",
+        "image": "assets/images/espresso_classics.jpg",
+        "interactiveWidget": "recipes_hub",
+        "introduction": "Knowing how every classic coffee drink differs in espresso strength, milk volume, and foam thickness prevents menu confusion and guarantees consistent guest satisfaction.",
+        "beginnerExplanation": "Most espresso-milk drinks share the exact same two ingredients—espresso and milk—yet taste wildly different purely because of cup volume, milk-to-coffee ratio, and foam thickness!",
+        "technicalExplanation": "Standardized café cup architecture (Himalayan Java Handbook): Short/Small (S) = 6–11 oz; Tall (T) = 12–15 oz; Grande (G) = 16–19 oz; Venti (V) = 20–22 oz. Cold Takeaway Lid Standard: Flat Lids for iced drinks WITHOUT whipped cream; Dome Lids for cold/blended drinks TOPPED with whipped cream. Classic espresso-milk progression from strongest to milkiest: Espresso (30–45 ml) → Espresso Macchiato (espresso + 15 ml foam) → Piccolo (single + 90 ml) / Cortado (double + 60 ml) → Flat White (double + 170–180 ml, 15% thin microfoam) → Cappuccino (150–160 ml, 40–50% rich foam; Australian style 25–30% + 4 g cocoa) → Café Latte (180–200 ml, 25% / 1 cm foam) → Double Grande Latte (doppio + 250 ml, 16 oz). Always remember: regional standards vary (e.g., third-wave Flat Whites are often 5–6 oz, while commercial menus serve 8 oz)—treat recipes as disciplined house starting guidelines.",
+        "keyTerms": [
+          {
+            "term": "Serving Rule",
+            "definition": "Always place ceramic cup handle and teaspoon on the customer's right-hand side."
+          },
+          {
+            "term": "Flat Lid vs Dome Lid",
+            "definition": "Flat lid = iced beverages without whipped cream; Dome lid = iced/blended beverages with whipped cream."
+          },
+          {
+            "term": "Long Spoon Rule",
+            "definition": "Mandatory alongside straw for thick blended frappes, mochas, and shakes topped with cream or ice cream."
+          },
+          {
+            "term": "Signature Mocha Powder",
+            "definition": "Standardized café mocha dry mix combining cocoa powder, icing sugar, creamer, and milk powder."
+          }
+        ],
+        "steps": [
+          "Pre-heat every ceramic cup and demitasse before pulling espresso.",
+          "Confirm cup size & dine-in vs takeaway vessel before starting the drink.",
+          "Match lid style (Flat vs Dome) and spoon type (demitasse, teaspoon, or long spoon) to the recipe standard.",
+          "Place cup handle and spoon cleanly on the guest's right-hand side on saucer or wooden tray."
+        ],
+        "practicalExample": "Comparing Flat White vs Café Latte in the manual: Flat White pairs a DOUBLE shot with 170–180 ml milk and thin 15% microfoam (8 oz TA), whereas Café Latte pairs a single shot with 180–200 ml milk and 25% (1 cm) foam (12 oz TA).",
+        "proTips": [
+          "Double-check whether a specialty drink calls for real grated dark chocolate compound (e.g., Java's Café Mocha: 30 g steamed into milk at 75 °C) vs mocha powder.",
+          "Always announce allergy/temp details when handing off (e.g., 'Oat Milk Flat White' or 'Kids-temp Vanilla Steamer')."
+        ],
+        "commonMistakes": [
+          "Serving a Flat White with thick 3 cm cappuccino foam.",
+          "Putting a flat lid on a whipped-cream Iced Mocha and crushing the garnish.",
+          "Forgetting the long spoon on Blended Mocha, Java Chips Frappe, Browniccino, or Oreo Shake."
+        ],
+        "revisionPoints": [
+          "Cup scale: S (6–11 oz), T (12–15 oz), G (16–19 oz), V (20–22 oz).",
+          "Flat lid = no whip; Dome lid = whipped cream; Handle & spoon on customer's right.",
+          "Explore all 64 complete recipes with live scaling in the Recipe Library below."
+        ],
+        "checkpoint": {
+          "question": "According to standardized café service rules, when should a barista use a Dome Lid on a cold takeaway beverage?",
+          "options": [
+            "For every iced Americano",
+            "For cold or blended beverages topped with whipped cream",
+            "Only for hot teas",
+            "Never—only flat lids are used"
+          ],
+          "correctIndex": 1,
+          "explanation": "Flat lids are used for cold beverages without whipped cream, while Dome lids protect whipped cream and garnishes on topped cold/blended drinks."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_10",
+    "number": 10,
+    "title": "Manual & Filter Brewing Methods",
+    "subtitle": "V60, Chemex, French Press, AeroPress, Moka Pot, Siphon, Cold Brew, Turkish Coffee, and Commercial Batch Brew.",
+    "level": "Intermediate",
+    "estimatedMinutes": 28,
+    "heroImage": "assets/images/brewing_methods.jpg",
+    "svg": "assets/illustrations/brew_v60.svg",
+    "relatedQuizCategory": "brewing_methods",
+    "interactiveType": "brewing_hub",
+    "lessons": [
+      {
+        "id": "les_10_01",
+        "moduleId": "mod_10",
+        "title": "Percolation vs Immersion vs Pressure Brewing Physics",
+        "readMinutes": 9,
+        "subtitle": "How gravity, full steeping, filter media, and vapor pressure shape flavor and body.",
+        "image": "assets/images/brewing_methods.jpg",
+        "interactiveWidget": "brewing_hub",
+        "introduction": "Every non-espresso coffee brewer falls into three physical families: Percolation (water passes continuously through grounds), Immersion (grounds steep completely in water), or Hybrid/Pressure.",
+        "beginnerExplanation": "Percolation brewers like V60 and Chemex produce sparkling clarity and clean fruit acidity; Immersion brewers like French Press and Cold Brew deliver heavy, forgiving chocolatey body; AeroPress and Siphon bridge both worlds.",
+        "technicalExplanation": "Filter media plays an equally huge role: Paper filters (V60, Chemex, AeroPress paper, Batch Brew) trap microscopic suspended fines and diterpene oils (cafestol/kahweol), creating crisp, tea-like clarity—with thick bonded Chemex paper filtering the cleanest of all. Metal mesh filters (French Press, Moka Pot, metal AeroPress discs) let natural coffee oils and micro-silt pass through, generating lush syrupy mouthfeel. Cloth filters (Nell drip, Siphon) trap sediment while letting aromatic oils glide through for silky sweetness. In percolation, fresh solvent (clean water) continuously replaces saturated water, yielding higher extraction efficiency per gram (typically 1:15–1:17), whereas full immersion saturates equilibrium water and prefers slightly tighter ratios (1:12–1:15).",
+        "keyTerms": [
+          {
+            "term": "Percolation",
+            "definition": "Gravity-driven continuous flow of water through a coffee bed (V60, Chemex, Batch Brew)."
+          },
+          {
+            "term": "Immersion",
+            "definition": "Full submerging of coffee grounds in brewing water for a set steep time (French Press, Cold Brew)."
+          },
+          {
+            "term": "Blooming",
+            "definition": "Initial 30–45 s pre-wetting pour (2–3× coffee dose) releasing trapped CO₂ so subsequent water extracts evenly."
+          },
+          {
+            "term": "Bypass",
+            "definition": "Water flowing directly around the coffee bed through filter walls without extracting coffee—or intentionally added water post-brew."
+          }
+        ],
+        "steps": [
+          "Choose filter brewer by desired cup profile: Clarity/Floral → V60 or Chemex; Heavy Body/Chocolate → French Press; Versatile/Travel → AeroPress; Smooth Low-Acid Iced → Cold Brew.",
+          "Always rinse paper filters thoroughly with hot water before dosing.",
+          "Use our Interactive Brewing Methods Guide below to study exact grind, temperature, ratio, time, and troubleshooting for all 10 methods."
+        ],
+        "practicalExample": "Brewing the exact same washed Colombian coffee: V60 (1:16, 3:15) highlights bright tangerine and caramel clarity, while French Press (1:14, 4:00) emphasizes milk chocolate and velvety mouthfeel.",
+        "proTips": [
+          "Remember all brew ratios and times are starting guidelines: adjust grind size first (finer if sour/fast; coarser if bitter/stalled).",
+          "Pre-heat glass servers and ceramic drippers—cold equipment can drop slurry temperature by 6–8 °C immediately."
+        ],
+        "commonMistakes": [
+          "Skipping the 45-second bloom on freshly roasted filter coffee (CO₂ bubbles repel water and create uneven sour pockets).",
+          "Using tap water with heavy chlorine taste—coffee is 98.5% water!"
+        ],
+        "revisionPoints": [
+          "Percolation (V60, Chemex, Batch) = clean, bright clarity; Immersion (French Press, Cold Brew) = rich, forgiving body.",
+          "Paper filters trap oils for clarity; metal mesh preserves oils for heavy body.",
+          "Launch the interactive Brewing Methods Hub below for all 10 brew guides & timers."
+        ],
+        "checkpoint": {
+          "question": "Why does Chemex coffee typically taste cleaner and more tea-like than French Press coffee?",
+          "options": [
+            "Chemex uses cold water",
+            "Chemex uses thick bonded paper filters that trap suspended fines and coffee oils, whereas French Press uses metal mesh",
+            "Chemex uses espresso pressure",
+            "French Press removes all acidity"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chemex's thick bonded paper filters remove almost all sediment and oils, producing crystal clarity, while a French Press's metal mesh allows oils and fine silt into the cup."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_11",
+    "number": 11,
+    "title": "Coffee Tasting & Sensory Skills",
+    "subtitle": "Aroma, acidity, sweetness, bitterness, body, professional cupping protocol, defect tasting, and Interactive Flavour Wheel.",
+    "level": "Advanced",
+    "estimatedMinutes": 28,
+    "heroImage": "assets/images/coffee_tasting_cupping.jpg",
+    "svg": "assets/illustrations/coffee_origin.svg",
+    "relatedQuizCategory": "coffee_knowledge",
+    "interactiveType": "flavour_wheel",
+    "lessons": [
+      {
+        "id": "les_11_01",
+        "moduleId": "mod_11",
+        "title": "The Pillars of Sensory Evaluation & Cupping Protocol",
+        "readMinutes": 10,
+        "subtitle": "Evaluating aroma, acidity, sweetness, bitterness, body, mouthfeel, aftertaste, and defects.",
+        "image": "assets/images/coffee_tasting_cupping.jpg",
+        "interactiveWidget": null,
+        "introduction": "Your palate is your most valuable calibration instrument. Great baristas don't just read numbers on a scale—they taste systematically and translate sensations into dialing-in decisions.",
+        "beginnerExplanation": "Human tongues detect five primary tastes (Sweet, Sour, Bitter, Salty, Umami), while over 80% of what we experience as 'flavor' (berries, jasmine, caramel, hazelnut) actually happens retronasally through our sense of smell!",
+        "technicalExplanation": "Core sensory attributes evaluated in SCA Cupping: (1) Fragrance (dry ground aroma) & Aroma (wet crust aroma); (2) Acidity (pleasant vibrant brightness—citric lemon, malic green apple, phosphoric sparkling berry—distinct from unpleasant harsh sourness); (3) Sweetness (perceived sugary fullness from ripe cherries & Maillard caramelization); (4) Bitterness (balanced dark-cocoa structure vs harsh astringent over-extraction); (5) Body / Mouthfeel (tactile weight & viscosity on the tongue: watery, tea-like, silky, creamy, syrupy); (6) Aftertaste / Finish (length and pleasantness of lingering flavor after swallowing). Standard SCA Cupping Protocol: 8.25 g medium-coarse coffee per 150 ml water (~55 g/L, 1:18.18) at 93 °C; smell dry fragrance → pour water → steep 4 minutes → 'Break the crust' by pushing grounds back 3 times with cupping spoon while inhaling deeply → skim surface foam with two spoons → wait until ~70 °C → aspirate loudly ('slurp' to atomize coffee across tongue and retronasal passages!) and re-taste as coffee cools to 40 °C (sweetness and defects reveal themselves most clearly as coffee cools!).",
+        "keyTerms": [
+          {
+            "term": "Retronasal Olfaction",
+            "definition": "Aromatic compounds rising up the back of the throat to olfactory receptors during tasting/slurping."
+          },
+          {
+            "term": "Cupping",
+            "definition": "Standardized global tasting protocol comparing coffees side by side without brewing-technique bias."
+          },
+          {
+            "term": "Breaking the Crust",
+            "definition": "Stirring the floating coffee crust at 4:00 min during cupping to release trapped aromatics."
+          },
+          {
+            "term": "Astringency",
+            "definition": "Dry, puckering, chalky tactile sensation on the tongue caused by harsh tannins or channeling/over-extraction."
+          }
+        ],
+        "steps": [
+          "Weigh 11 g medium-coarse coffee into 200 ml cupping bowls (standard 1:18 ratio).",
+          "Smell dry fragrance, pour 93 °C water evenly, and start a 4-minute timer.",
+          "At 4:00 min, break the crust 3 times while inhaling wet aroma, then skim floating foam cleanly.",
+          "At ~10–12 min (~65–70 °C), slurp firmly off a round cupping spoon and record Acidity, Sweetness, Body, Flavor Notes, and Finish.",
+          "Re-taste again at warm (~50 °C) and cool (~38 °C) temperatures—great specialty coffee actually tastes SWEETER as it cools!"
+        ],
+        "practicalExample": "Sensory defect spotting: if a cupping bowl tastes of wet cardboard/straw, beans are stale/past-crop; if it tastes of medicinal band-aid/iodine, it has a phenolic defect (Rio defect); if it tastes of fermented rotten onion/vinegar, over-fermentation occurred at the washing station.",
+        "proTips": [
+          "Pinch your nose closed while sipping coffee, then let go—you will immediately feel how huge a role smell plays in coffee flavor!",
+          "Taste coffees side-by-side (triangulation or A/B) rather than alone; comparison sharpens palate calibration tenfold."
+        ],
+        "commonMistakes": [
+          "Tasting coffee only when scorching hot (>75 °C), which numbs taste buds and hides subtle sweetness and defects.",
+          "Confusing bright pleasant fruit acidity with sour under-extraction."
+        ],
+        "revisionPoints": [
+          "Key dimensions: Fragrance/Aroma, Acidity, Sweetness, Bitterness, Body/Mouthfeel, Aftertaste.",
+          "SCA Cupping ratio: ~55 g/L (1:18), 93 °C, break crust at 4:00 min, slurp as it cools.",
+          "Truly great coffee improves in sweetness as it cools."
+        ],
+        "checkpoint": {
+          "question": "Why do professional coffee cuppers loudly 'slurp' coffee from a cupping spoon?",
+          "options": [
+            "To cool the room down",
+            "To aerate and spray coffee across the entire tongue and push volatile aromas retronasally to the olfactory bulb",
+            "To test crema thickness",
+            "To remove caffeine"
+          ],
+          "correctIndex": 1,
+          "explanation": "Aspirating (slurping) vaporizes volatile aromatics into the retronasal cavity while coating all taste receptors evenly."
+        }
+      },
+      {
+        "id": "les_11_02",
+        "moduleId": "mod_11",
+        "title": "Interactive Coffee Flavour Wheel & Palate Training",
+        "readMinutes": 8,
+        "subtitle": "Navigate primary, secondary, and tertiary flavor families from center outward.",
+        "image": "assets/images/coffee_tasting_cupping.jpg",
+        "interactiveWidget": "flavour_wheel",
+        "introduction": "The SCA & World Coffee Research Flavour Wheel gives baristas a shared global vocabulary to identify and describe coffee tasting notes accurately.",
+        "beginnerExplanation": "Always read the Flavour Wheel from the CENTER outward: start broad ('Fruity'), narrow down ('Citrus Fruit'), then pinpoint specific notes ('Bergamot' or 'Sweet Orange').",
+        "technicalExplanation": "Organizing flavor into 9 core families—Fruity, Floral, Sweet, Nutty/Cocoa, Spices, Roasted, Green/Vegetative, Sour/Fermented, and Other/Defects—helps baristas connect origin, processing, and roasting directly to the cup. Washed East African coffees frequently land in Floral & Citrus/Berry; Natural Ethiopian & Brazilian lots highlight Berry Jam & Chocolate/Nutty; Central American coffees shine in Sweet Caramel, Stone Fruit, and Milk Chocolate; over-roasted or defective lots drift into Roasted Ash, Papery/Musty, or Medicinal.",
+        "keyTerms": [
+          {
+            "term": "Flavour Wheel",
+            "definition": "Hierarchical sensory map moving from broad categories at center to specific tasting references at the outer rim."
+          },
+          {
+            "term": "Tasting Reference",
+            "definition": "Real-world culinary anchor (e.g., fresh tangerine, roasted almond, dark 70% chocolate) used to calibrate sensory memory."
+          }
+        ],
+        "steps": [
+          "Explore the Interactive Coffee Flavour Wheel below—tap any slice to inspect its sub-notes, typical origins, and brewing cues!",
+          "Start broad when tasting any coffee: ask 'Is this more Fruity/Floral or more Chocolatey/Nutty?' before hunting exact notes.",
+          "Build sensory memory daily by consciously smelling fresh herbs, citrus zest, toasted nuts, and dark chocolate."
+        ],
+        "practicalExample": "When a guest asks for 'something smooth and not sour,' steer them toward the Nutty/Cocoa & Sweet Caramel quadrant (e.g., washed Colombian or Brazilian medium roast).",
+        "proTips": [
+          "There are no 'wrong' personal associations—if you taste dried apricot and your colleague tastes honey peach, you're both accurately in the Stone Fruit family!",
+          "Use customer-friendly language from the middle ring (e.g., 'caramel, cocoa, berry') rather than obscure chemical terms."
+        ],
+        "commonMistakes": [
+          "Reading bag tasting notes first and convincing yourself you taste them instead of tasting blind first.",
+          "Using negative flavor wheel terms (like 'papery' or 'rubbery') as positive selling points."
+        ],
+        "revisionPoints": [
+          "Read the Flavour Wheel from center (general) to outer edge (specific).",
+          "Tap any wedge in the Interactive Flavour Wheel below to study descriptors & origins.",
+          "Train daily by connecting real-world food aromas to coffee tasting notes."
+        ],
+        "checkpoint": {
+          "question": "In what direction should a barista read the Coffee Flavour Wheel during a tasting?",
+          "options": [
+            "Outer rim inward",
+            "From the center (broad category) outward toward specific flavor notes",
+            "Clockwise only starting at Roasted",
+            "Randomly without tasting"
+          ],
+          "correctIndex": 1,
+          "explanation": "Starting at the center lets you narrow logically from a general impression (e.g., Fruity) to a subcategory (Berry) to a specific note (Blueberry)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_12",
+    "number": 12,
+    "title": "Café Operations & Professional Skills",
+    "subtitle": "Opening/closing SOPs, cleaning routines, workflow, customer service, hygiene, food safety, inventory, and teamwork.",
+    "level": "Professional",
+    "estimatedMinutes": 26,
+    "heroImage": "assets/images/cafe_operations.jpg",
+    "svg": "assets/illustrations/equip_cleaning_brush.svg",
+    "relatedQuizCategory": "cafe_operations",
+    "lessons": [
+      {
+        "id": "les_12_01",
+        "moduleId": "mod_12",
+        "title": "Opening, Closing, Cleaning & Preventive Maintenance SOPs",
+        "readMinutes": 9,
+        "subtitle": "Running an immaculate, reliable specialty espresso bar from first light to final lockup.",
+        "image": "assets/images/cafe_operations.jpg",
+        "interactiveWidget": null,
+        "introduction": "Consistency and longevity in a specialty café come down to disciplined daily opening, mid-shift, and closing checklists.",
+        "beginnerExplanation": "A pristine machine tastes better! Rancid coffee oils build up on shower screens and inside portafilters in just 8 hours—turning even the finest specialty beans bitter and muddy if daily chemical backflushing is skipped.",
+        "technicalExplanation": "Opening Checklist (30–45 min pre-open): (1) Power on machine (if off) and verify stable 1.1–1.5 bar steam & 88–92 °C brew temp; (2) Flush group heads & steam wands, check water filter pressure; (3) Stock fresh beans in hopper, check FIFO dates on milk & syrups, verify chiller temps (1–4 °C); (4) Dial in espresso grinder (Dose, Yield, Time, Taste) and log morning calibration; (5) Prepare 3 sanitized color-coded bar towels, fresh ice, stocked cups/lids/napkins. Closing Checklist: (1) Chemical backflush every group head with blind basket & espresso detergent (5 cycles on/off, scrub gasket with group brush, then 5 pure-water rinse cycles); (2) Soak metal portafilter heads, baskets, and shower screens in hot detergent bath (15–20 min), rinse clean; (3) Soak steam wand tips in warm milk-cleaner solution (never scrape with knives!), purge dry; (4) Empty and wash bean hoppers, vacuum grinder chutes, empty & scrub knock box, drain and sanitize drip trays & fridges.",
+        "keyTerms": [
+          {
+            "term": "FIFO (First In, First Out)",
+            "definition": "Stock rotation rule placing older expiration-date milk, beans, and syrups at the front so nothing spoils."
+          },
+          {
+            "term": "Chemical Backflushing",
+            "definition": "Daily closing routine using blind basket and espresso detergent to dissolve rancid coffee oils from group valves."
+          },
+          {
+            "term": "PAR Level",
+            "definition": "Minimum target inventory quantity required on hand to survive peak café demand without running out."
+          }
+        ],
+        "steps": [
+          "Open: Warmup & gauge check → Flush → Stock FIFO dairy & beans → Dial-in & Taste → Sanitize towels & bar.",
+          "Mid-shift: Water-backflush groups every 2 hours, wipe counters continuously ('Clean as you go'), swap sanitizer cloths every 2 hours.",
+          "Close: Chemical backflush → Soak baskets/portafilters → Clean steam wands → Wash hoppers & knock box → Log waste & restock for morning."
+        ],
+        "practicalExample": "Daily 5-minute chemical backflushing prevents sticky 3-way solenoid valves, keeps espresso tasting crisp and sweet, and avoids costly emergency technician repairs.",
+        "proTips": [
+          "Never pour hot water into a coffee grinder hopper—wash ONLY the detached empty hopper and dry it 100% completely before reattaching.",
+          "Keep a simple bar calibration & maintenance logbook recording morning grind setting, dose/yield/time, fridge temperatures, and filter change dates."
+        ],
+        "commonMistakes": [
+          "Leaving wet spent pucks in the knock box overnight (breeds mold and fruit flies).",
+          "Skipping water-only rinse cycles after chemical backflushing (leaves soapy detergent in the morning's first espresso!)."
+        ],
+        "revisionPoints": [
+          "Opening = warm-up, gauges, FIFO stock, morning dial-in, 3 fresh cloths.",
+          "Closing = chemical backflush + pure water rinse, basket soak, steam wand soak, dry hopper wash.",
+          "FIFO inventory rotation prevents expired dairy and stale beans."
+        ],
+        "checkpoint": {
+          "question": "After completing chemical detergent backflush cycles on an espresso group head at closing, what MUST you do next?",
+          "options": [
+            "Turn off the machine immediately",
+            "Run multiple pure-water rinse backflush cycles and flush the group thoroughly so zero detergent residue remains",
+            "Pour milk into the portafilter",
+            "Coat the shower screen with oil"
+          ],
+          "correctIndex": 1,
+          "explanation": "Thorough pure-water backflush and flush cycles are mandatory to purge every trace of alkaline espresso detergent from the group head and 3-way valve."
+        }
+      },
+      {
+        "id": "les_12_02",
+        "moduleId": "mod_12",
+        "title": "Bar Workflow, Hospitality, Food Safety & Handling Complaints",
+        "readMinutes": 9,
+        "subtitle": "High-speed choreography, allergen hygiene, team calls, and turning unhappy guests into loyal regulars.",
+        "image": "assets/images/cafe_operations.jpg",
+        "interactiveWidget": null,
+        "introduction": "Technical skill makes great coffee; warmth, clear teamwork, and spotless food safety make a great café.",
+        "beginnerExplanation": "Efficient bar workflow means overlapping steps smoothly—steaming milk WHILE espresso extracts—so neither the espresso nor the microfoam ever sits waiting.",
+        "technicalExplanation": "Bar Workflow Choreography: (1) Queue 2–3 drinks mentally by grouping same milk types; (2) Dose, WDT, tamp, purge group, lock portafilter, start shot; (3) Immediately during the 25–30 s extraction, purge wand and steam milk; (4) As shot finishes, wipe/purge wand, polish milk, pour latte art, call drink clearly by name/milk/temp, and reset bar! Hygiene & Food Safety: Wash hands 20 seconds after handling cash, garbage, phone, or cleaning chemicals; hold dairy strictly at 1–4 °C (danger zone 5–60 °C); prevent allergen cross-contact (separate nut/soy/dairy pitchers, clean blenders thoroughly between allergen orders); handle cups by lower half or handle—NEVER touch the drinking rim! Complaint Handling (L.A.S.T. Method): Listen empathetically without interrupting, Apologize sincerely without making excuses, Solve immediately (remake happily on the spot!), and Thank the guest for letting you make it right.",
+        "keyTerms": [
+          {
+            "term": "L.A.S.T. Method",
+            "definition": "Hospitality recovery framework: Listen, Apologize, Solve immediately, Thank the guest."
+          },
+          {
+            "term": "Temperature Danger Zone",
+            "definition": "5–60 °C band where foodborne bacteria multiply rapidly in dairy and perishable ingredients."
+          },
+          {
+            "term": "Cross-Contact",
+            "definition": "Transfer of food allergens (dairy, soy, tree nuts/almond) via shared pitchers, steam wands, or blenders."
+          }
+        ],
+        "steps": [
+          "Greet every guest with eye contact and a warm smile within 5 seconds of entering—even during a rush.",
+          "Overlap espresso extraction and milk steaming so shots are poured within 10 seconds of finishing.",
+          "Communicate clearly across bar ('Behind!', 'Hot water!', 'Oat Latte on the pass!').",
+          "Handle any drink issue graciously with L.A.S.T.: remake immediately with zero defensiveness."
+        ],
+        "practicalExample": "A guest returns a lukewarm latte saying it tastes too cool. Instead of arguing 'our thermometer says 62 °C!', a pro barista smiles: 'I'm so sorry about that—let me remake a fresh extra-hot one for you right away!' turning frustration into lifelong loyalty.",
+        "proTips": [
+          "Hold takeaway cups and ceramic mugs by the bottom half or handle—guests immediately notice fingers near the drinking lip.",
+          "Keep a clean bar even at peak rush: 2 seconds spent wiping a milk splash prevents chaos 10 minutes later."
+        ],
+        "commonMistakes": [
+          "Steaming milk first and letting foam separate while grinding and pulling espresso.",
+          "Touching cash or personal smartphone then grabbing cup lids or lemon slices without washing hands.",
+          "Arguing defensively with a customer over coffee terminology or temperature."
+        ],
+        "revisionPoints": [
+          "Overlap shot extraction + milk steaming for peak freshness and speed.",
+          "Maintain strict hand hygiene, 1–4 °C cold chain, allergen pitcher separation, and no-rim handling.",
+          "Use L.A.S.T. (Listen, Apologize, Solve, Thank) to resolve every complaint gracefully."
+        ],
+        "checkpoint": {
+          "question": "During peak espresso service, what is the most efficient and highest-quality sequence for making a hot Café Latte?",
+          "options": [
+            "Steam milk, let it sit 2 minutes, then grind and pull espresso",
+            "Start espresso extraction, immediately steam milk during the 25–30 s shot, polish milk, and pour right away",
+            "Pull 5 shots ahead of time so they wait on the counter",
+            "Serve unheated milk with hot espresso"
+          ],
+          "correctIndex": 1,
+          "explanation": "Overlapping the 25–30 second espresso extraction with milk steaming ensures both fresh crema and glossy un-separated microfoam meet at peak quality."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mod_13",
+    "number": 13,
+    "title": "Water & Extraction Science",
+    "subtitle": "Water hardness (GH), alkalinity (KH), mineral balance, TDS, Extraction Yield %, and the Brewing Control Chart.",
+    "level": "Professional",
+    "estimatedMinutes": 26,
+    "heroImage": "assets/images/coffee_tasting_cupping.jpg",
+    "svg": "assets/illustrations/water_science.svg",
+    "relatedQuizCategory": "coffee_troubleshooting",
+    "interactiveType": "water_science_chart",
+    "lessons": [
+      {
+        "id": "les_13_01",
+        "moduleId": "mod_13",
+        "title": "Water Chemistry: Hardness, Alkalinity, TDS & Minerals",
+        "readMinutes": 9,
+        "subtitle": "Why water makes up 98.5% of filter coffee and ~90% of espresso—and how minerals unlock flavor.",
+        "image": "assets/illustrations/water_science.svg",
+        "interactiveWidget": null,
+        "introduction": "Filter coffee is over 98% water, and espresso is ~90% water. Even a 92-point Gesha brewed with poor water will taste flat, chalky, or harshly sour.",
+        "beginnerExplanation": "Minerals in water act like tiny molecular magnets that grab flavor compounds out of coffee grounds—Magnesium (Mg²⁺) highlights bright fruit sweetness, Calcium (Ca²⁺) enhances creamy body, and Bicarbonate (Alkalinity) gently buffers sour acidity.",
+        "technicalExplanation": "Key water metrics for professional cafés (SCA Target Ranges): Total Dissolved Solids (TDS) = 75–150 ppm (ideal ~100–120 ppm); General Hardness / GH (Ca²⁺ + Mg²⁺) = 50–85 ppm as CaCO₃ (Magnesium binds tightly to fruity/sweet flavor molecules, while excess Calcium precipitates limescale inside 120 °C steam boilers!); Carbonate Hardness / Alkalinity / KH (HCO₃⁻ bicarbonate buffer) = ~40 ppm as CaCO₃ (too low <15 ppm leaves coffee sharply vinegary; too high >80 ppm neutralizes all pleasant fruit acidity, making coffee taste flat, dull, and chalky!); pH = 6.5–7.5; Free Chlorine = 0.0 mg/L (chlorine reacts with coffee phenols to create harsh medicinal taste). Never feed pure RO/distilled water (0 ppm) into commercial espresso machines—it tastes flat AND aggressively leaches copper/brass from boilers!",
+        "keyTerms": [
+          {
+            "term": "TDS (Total Dissolved Solids)",
+            "definition": "Concentration of dissolved minerals in water (ppm) or dissolved coffee solids in a brewed cup (%)."
+          },
+          {
+            "term": "General Hardness (GH)",
+            "definition": "Combined Magnesium (Mg²⁺) and Calcium (Ca²⁺) ions that bind flavor compounds during extraction."
+          },
+          {
+            "term": "Alkalinity / Buffer (KH)",
+            "definition": "Bicarbonate concentration neutralizing coffee organic acids—must stay balanced (~40 ppm) for lively sweetness."
+          },
+          {
+            "term": "Limescale",
+            "definition": "Rock-hard calcium carbonate buildup inside hot boilers caused by excessive calcium hardness and alkalinity."
+          }
+        ],
+        "steps": [
+          "Measure café incoming and filtered water monthly using a TDS pen plus liquid GH/KH titration drop kits.",
+          "Target SCA sweet spot: TDS 75–150 ppm, GH 50–85 ppm, KH ~40 ppm, Chlorine 0 ppm, pH ~7.0.",
+          "Use activated carbon filtration for chlorine removal plus ion-exchange resin or remineralized RO to protect boilers from scale while optimizing taste."
+        ],
+        "practicalExample": "Two cafés brew the exact same Ethiopian beans on identical V60 recipes. Café A has 140 ppm alkalinity water—their cup tastes dull and papery. Café B remineralizes RO water to 60 ppm GH (mostly Mg²⁺) & 35 ppm KH—the exact same beans explode with sweet peach and jasmine!",
+        "proTips": [
+          "If your coffee tastes flat and lifeless no matter how well you dial in grind size, test your water Alkalinity (KH) immediately!",
+          "High alkalinity is the #1 hidden killer of specialty coffee acidity."
+        ],
+        "commonMistakes": [
+          "Using 0 ppm distilled water in an espresso machine (corrodes metal boilers and breaks water-level probes!).",
+          "Ignoring local water hardness until espresso machine boilers scale shut."
+        ],
+        "revisionPoints": [
+          "Mg²⁺ boosts bright fruit & sweetness; Ca²⁺ boosts creamy body (but forms scale in excess).",
+          "Alkalinity (KH ~40 ppm) buffers acidity—too high flattens coffee, too low makes it harshly sharp.",
+          "SCA water targets: 75–150 ppm TDS, 50–85 ppm GH, ~40 ppm KH, zero chlorine."
+        ],
+        "checkpoint": {
+          "question": "What happens to specialty coffee flavor when brewing water has excessively HIGH alkalinity (bicarbonate >100 ppm)?",
+          "options": [
+            "Coffee becomes intensely floral and sparkling",
+            "Bicarbonate neutralizes coffee's pleasant organic acids, leaving the cup tasting flat, dull, and chalky",
+            "Caffeine doubles",
+            "Brewing takes 10 times longer"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bicarbonate buffers (neutralizes) coffee acids; excess alkalinity wipes out lively acidity and turns bright specialty coffee dull and chalky."
+        }
+      },
+      {
+        "id": "les_13_02",
+        "moduleId": "mod_13",
+        "title": "Extraction Yield %, Brew TDS & The Brewing Control Chart",
+        "readMinutes": 9,
+        "subtitle": "Separating 'Strength' (concentration) from 'Extraction' (flavor balance) like a coffee scientist.",
+        "image": "assets/illustrations/water_science.svg",
+        "interactiveWidget": "water_science_chart",
+        "introduction": "Most beginners confuse 'strong' coffee with 'bitter/over-extracted' coffee. Extraction science cleanly separates Strength (TDS %) from Flavor Balance (Extraction Yield %).",
+        "beginnerExplanation": "Strength (TDS %) is how concentrated your cup is (controlled mainly by your coffee-to-water Brew Ratio). Extraction Yield (EY %) is what percentage of the dry coffee bean actually dissolved into your cup (ideally 18–22%).",
+        "technicalExplanation": "Using a digital coffee refractometer, baristas measure Brew TDS %: Filter coffee typically sits around 1.15–1.45% TDS (meaning 98.6% water + 1.4% dissolved coffee solids!), while Espresso sits around 8–12% TDS. Extraction Yield % is calculated by: EY % = (Beverage Weight × TDS %) ÷ Dry Coffee Dose. Only ~30% of a roasted coffee bean is water-soluble; flavors dissolve in order: Acids & Salts first (fast) → Sugars & Aromatics middle (sweet spot) → Heavy Bitter Tannins last (slow). Therefore: <18% EY tastes Under-Extracted (sour, salty, thin); 18–22% EY is the classic SCA 'Ideal Sweet Spot' (balanced sweetness, crisp acidity, clean finish—note modern ultra-uniform grinders can push sweet extractions to 23–24% without astringency!); >22–24% EY trends Over-Extracted (bitter, dry, hollow). Remember: you can have a STRONG yet UNDER-EXTRACTED shot (e.g., high-TDS sour ristretto) or a WEAK yet OVER-EXTRACTED filter cup (e.g., watery bitter 1:20 brew)!",
+        "keyTerms": [
+          {
+            "term": "Extraction Yield (EY %)",
+            "definition": "Percentage of dry coffee mass dissolved into brewed coffee: (Yield × TDS %) ÷ Dose. Classic target: 18–22%."
+          },
+          {
+            "term": "Strength (Brew TDS %)",
+            "definition": "Percentage of dissolved coffee solids by weight in the finished beverage (~1.3% filter; ~9–11% espresso)."
+          },
+          {
+            "term": "Refractometer",
+            "definition": "Optical instrument measuring light refraction through coffee to calculate exact TDS %."
+          },
+          {
+            "term": "Brewing Control Chart",
+            "definition": "2D map plotting Strength (TDS %, vertical) against Extraction Yield (EY %, horizontal) to guide recipe fixes."
+          }
+        ],
+        "steps": [
+          "Diagnose Strength vs Extraction separately: Is it too intense/watery (Strength → adjust Brew Ratio) OR too sour/bitter (Extraction → adjust Grind Size, Temp, or Contact Time)?",
+          "Calculate EY % example: 18 g dose → 36 g espresso measuring 10.0% TDS → (36 × 10.0) ÷ 18 = 20.0% Extraction Yield (right in the sweet spot!).",
+          "Explore the Interactive Brewing Control Chart below to visualize all 9 extraction zones!"
+        ],
+        "practicalExample": "A filter brew tastes watery AND bitter simultaneously. Strength is too LOW (too much water) while Extraction is too HIGH (ground too fine). Fix: tighten ratio from 1:18 to 1:15 AND grind coarser!",
+        "proTips": [
+          "If a drink tastes awesome on your palate at 17.5% or 23.0% EY, serve it! Numbers guide repeatability, while taste always remains the final judge.",
+          "Order of extraction solubility: Fruit Acids → Caramel Sugars → Dry Bitterness."
+        ],
+        "commonMistakes": [
+          "Trying to fix bitter over-extraction solely by adding hot water (reduces strength but bitter flavor balance remains unless dilution masks it).",
+          "Confusing high-strength espresso concentration with bitterness."
+        ],
+        "revisionPoints": [
+          "Strength (TDS %) = concentration (~1.3% filter, ~9–11% espresso); controlled mainly by Brew Ratio.",
+          "Extraction Yield % = (Yield × TDS %) ÷ Dose; classic sweet spot = 18–22%.",
+          "Compounds extract in order: Acids/Salts → Sugars/Sweetness → Bitter Astringency."
+        ],
+        "checkpoint": {
+          "question": "If an 18 g espresso dose yields 40 g of liquid coffee measuring 9.0% TDS, what is the Extraction Yield (EY %)?",
+          "options": [
+            "15.0%",
+            "18.0%",
+            "20.0%",
+            "25.0%"
+          ],
+          "correctIndex": 2,
+          "explanation": "EY % = (Yield × TDS %) ÷ Dose = (40 × 9.0) ÷ 18 = 360 ÷ 18 = 20.0%, sitting squarely inside the 18–22% ideal extraction zone!"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,760 @@
+[
+  {
+    "id": "ai_flatwhite_vs_latte",
+    "topic": "Menu Comparison",
+    "questions": [
+      "flat white vs latte",
+      "difference between flat white and cafe latte",
+      "flat white or latte"
+    ],
+    "keywords": [
+      "flat white",
+      "latte",
+      "difference",
+      "vs",
+      "compare",
+      "foam",
+      "milk"
+    ],
+    "answer": "**Flat White vs. Café Latte**\n\n• **Espresso Strength:** Flat White uses a **Double Espresso (Doppio)** for a bolder coffee-forward balance, while a standard Café Latte uses a **Single Espresso** (or doppio in large 12–16 oz sizes).\n• **Milk & Foam:** Flat White uses **170–180 ml milk** with **thin 15% glossy microfoam**; Café Latte uses **180–200 ml milk** with **25% (1 cm) velvety foam**.\n• **Cup Size:** Flat White is typically served in a smaller **6–8 oz cup** (8 oz TA), whereas Café Latte is served in **8–10 oz dine-in / 12 oz TA**.\n\n*Starting guideline: third-wave cafés often serve Flat Whites even tighter (5–6 oz) with double ristretto.*",
+    "followUps": [
+      "Cappuccino vs Latte",
+      "Cortado vs Piccolo",
+      "How to steam silky microfoam"
+    ],
+    "actionLabel": "Open Flat White Recipe",
+    "actionRoute": "/learn/recipe/rec_flat_white"
+  },
+  {
+    "id": "ai_cap_vs_latte",
+    "topic": "Menu Comparison",
+    "questions": [
+      "cappuccino vs latte",
+      "difference between cappuccino and latte",
+      "australian cappuccino vs regular"
+    ],
+    "keywords": [
+      "cappuccino",
+      "latte",
+      "difference",
+      "vs",
+      "foam",
+      "cocoa",
+      "australian"
+    ],
+    "answer": "**Cappuccino vs. Café Latte**\n\n• **Regular Cappuccino:** Single espresso + **150–160 ml milk** steamed to **50% rich microfoam** in an **8 oz cup** (55–65 °C).\n• **Australian Style Cappuccino:** Single espresso + **150–160 ml milk** with **25–30% microfoam** dusted with **4 g cocoa powder**.\n• **Café Latte:** Single espresso + **180–200 ml milk** with a thinner **25% (1 cm)** silky foam cap (65 °C, 12 oz TA).\n\nIn short: Cappuccino is smaller, foamier, and punchier; Latte is larger, milkier, and silkier.",
+    "followUps": [
+      "Flat White vs Latte",
+      "How to steam cappuccino foam",
+      "Regular Cappuccino recipe"
+    ],
+    "actionLabel": "Open Cappuccino Recipe",
+    "actionRoute": "/learn/recipe/rec_cappuccino"
+  },
+  {
+    "id": "ai_cortado_vs_piccolo",
+    "topic": "Menu Comparison",
+    "questions": [
+      "cortado vs piccolo",
+      "cortado vs macchiato",
+      "difference between cortado piccolo macchiato"
+    ],
+    "keywords": [
+      "cortado",
+      "piccolo",
+      "macchiato",
+      "gibraltar",
+      "small",
+      "milk",
+      "difference",
+      "vs"
+    ],
+    "answer": "**Macchiato vs. Piccolo vs. Cortado**\n\n• **Espresso Macchiato (3 oz):** Single espresso marked with just **15 ml (3 tsp) glossy microfoam** — strongest coffee punch.\n• **Cortado (5 oz):** **Double espresso (~42 ml)** cut evenly with **60 ml warm silky milk** (thin microfoam, ~65–70 °C).\n• **Piccolo Latte (4 oz demitasse):** **Single espresso (~28 ml)** topped with **90 ml velvety microfoam** — slightly creamier than a Cortado.\n\nAll three spotlight espresso sweetness without heavy milk dilution!",
+    "followUps": [
+      "Cortado recipe",
+      "Piccolo recipe",
+      "Espresso Macchiato recipe"
+    ],
+    "actionLabel": "Open Cortado Recipe",
+    "actionRoute": "/learn/recipe/rec_cortado"
+  },
+  {
+    "id": "ai_americano_vs_longblack",
+    "topic": "Menu Comparison",
+    "questions": [
+      "americano vs long black",
+      "difference between americano and long black",
+      "hot water first or espresso first"
+    ],
+    "keywords": [
+      "americano",
+      "long black",
+      "crema",
+      "water",
+      "difference",
+      "vs"
+    ],
+    "answer": "**Café Americano vs. Long Black**\n\n• **Order of Pour:** For a **Long Black** (and our standardized Café Americano), **hot water goes into the cup FIRST** and the doppio is extracted directly ON TOP so the golden hazelnut crema floats intact!\n• **Water Volume:** Long Black is shorter and more intense (**110–120 ml water** + doppio in a 6 oz cup), while a Café Americano uses **180 ml hot water** + doppio in an 8 oz cup.\n• **Pro Tip:** Never use 100 °C boiling water — 90–95 °C keeps aromatics sweet instead of scorching them.",
+    "followUps": [
+      "Café Americano recipe",
+      "Long Black recipe",
+      "Ristretto vs Lungo"
+    ],
+    "actionLabel": "Open Americano Recipe",
+    "actionRoute": "/learn/recipe/rec_americano"
+  },
+  {
+    "id": "ai_ristretto_vs_lungo",
+    "topic": "Espresso Ratios",
+    "questions": [
+      "ristretto vs lungo",
+      "ristretto vs espresso vs lungo",
+      "what are espresso ratios"
+    ],
+    "keywords": [
+      "ristretto",
+      "normale",
+      "lungo",
+      "ratio",
+      "yield",
+      "difference",
+      "vs"
+    ],
+    "answer": "**Espresso Ratio Spectrum (Starting Guidelines)**\n\n• **Ristretto (~1:1.5):** e.g., 18 g in → **25–27 g out** (25–30 s on a slightly finer grind). Syrupy, intense sweetness, low bitterness.\n• **Normale (~1:2.0):** e.g., 18 g in → **36 g out**. Balanced specialty baseline.\n• **Standard Café Espresso (1:2.5):** Manual standard: Single **9–11 g → 25–30 ml**; Double **16–18 g → 40–45 ml**.\n• **Lungo (~1:3.0–1:3.3):** e.g., 17 g → 56 ml or 18 g → **60 ml**. Longer, lighter body, great black or in Java Chips Frappe.\n\n*Tip: Don't make a Ristretto by simply cutting a normal shot early at 15 s—that causes sour under-extraction. Dial finer to keep contact time around 25–30 s!*",
+    "followUps": [
+      "Open Espresso Calculator",
+      "Why is my espresso sour?",
+      "How to dial in espresso"
+    ],
+    "actionLabel": "Open Espresso Calculator",
+    "actionRoute": "/tools/espresso-calc"
+  },
+  {
+    "id": "ai_arabica_vs_robusta",
+    "topic": "Coffee Beans",
+    "questions": [
+      "arabica vs robusta",
+      "difference between arabica robusta liberica excelsa",
+      "which bean has more caffeine"
+    ],
+    "keywords": [
+      "arabica",
+      "robusta",
+      "liberica",
+      "excelsa",
+      "caffeine",
+      "species",
+      "beans",
+      "compare",
+      "vs"
+    ],
+    "answer": "**The 4 Coffee Species Compared**\n\n• **Arabica (~60% global):** Oval bean with **S-shaped crease**, ~**1.2–1.5% caffeine**, high altitude (1,200–2,200 m), 60% more lipids & nearly 2× sucrose → sweet, floral, fruity, chocolatey complexity.\n• **Robusta / Canephora (~38%):** Smaller rounder bean with **straight crease**, ~**2.2–2.7% caffeine** (nearly double!), hardy at lower elevations → heavy body, thick crema, dark cocoa/earthy bitterness.\n• **Liberica (~1–2%):** Large asymmetrical teardrop bean → smoky, woody, floral jackfruit aromatics.\n• **Excelsa:** Sub-variety of Liberica adding tart, dark-berry depth in blends.",
+    "followUps": [
+      "What is a Peaberry?",
+      "What is a Quaker defect?",
+      "How to store coffee beans"
+    ],
+    "actionLabel": "Open Coffee Beans Module",
+    "actionRoute": "/learn/module/mod_02"
+  },
+  {
+    "id": "ai_flat_vs_conical",
+    "topic": "Grinding",
+    "questions": [
+      "flat vs conical burrs",
+      "burr vs blade grinder",
+      "which grinder is best for espresso"
+    ],
+    "keywords": [
+      "flat",
+      "conical",
+      "burr",
+      "blade",
+      "grinder",
+      "difference",
+      "vs",
+      "best"
+    ],
+    "answer": "**Burr vs. Blade & Flat vs. Conical Burrs**\n\n• **Never use a Blade Grinder for specialty coffee:** Spinning blades shatter beans unevenly into sour boulders and bitter dust simultaneously.\n• **Flat Burrs (two parallel discs):** Produce a tighter, more uniform particle distribution → **bright clarity, vibrant sweetness, crisp fruit separation** (loved for modern espresso & pour-over).\n• **Conical Burrs (cone inside ring):** Spin at lower RPM with less heat & low retention → **velvety syrupy espresso body, chocolate notes, forgiving dial-in**.\n\nAlways adjust finer ONLY while burrs are spinning and purge 4–6 g retention after every change!",
+    "followUps": [
+      "What is grinder retention?",
+      "Grind size guide",
+      "How to dial in espresso"
+    ],
+    "actionLabel": "Open Grind Size Guide",
+    "actionRoute": "/tools/grind-guide"
+  },
+  {
+    "id": "ai_v60_vs_chemex",
+    "topic": "Brewing Methods",
+    "questions": [
+      "v60 vs chemex",
+      "pour over vs french press",
+      "percolation vs immersion"
+    ],
+    "keywords": [
+      "v60",
+      "chemex",
+      "french press",
+      "aeropress",
+      "percolation",
+      "immersion",
+      "vs",
+      "difference"
+    ],
+    "answer": "**Manual Brewers Compared**\n\n• **Hario V60 (Percolation, thin paper):** 1:16 ratio (20 g : 320 ml), 3:00–3:30 min → vibrant acidity, bright aromatics, silky clean cup.\n• **Chemex (Percolation, thick bonded paper):** 1:15–1:16 ratio, 4:00–4:30 min → 30% thicker paper removes nearly all oils & fines for tea-like crystal clarity.\n• **French Press (Full Immersion, metal mesh):** 1:14 ratio, 3:30–4:00 min → lets natural oils through for heavy, rich chocolatey body.\n• **AeroPress (Immersion + Air Pressure):** 1:14 ratio, 2:30–3:30 min → clean like V60 with sweet round immersion body.",
+    "followUps": [
+      "V60 recipe",
+      "Chemex guide",
+      "Coffee-to-Water Calculator"
+    ],
+    "actionLabel": "Open Brewing Methods Hub",
+    "actionRoute": "/learn/brewing"
+  },
+  {
+    "id": "ai_caffeine_roast",
+    "topic": "Coffee Science",
+    "questions": [
+      "does dark roast have more caffeine",
+      "how much caffeine in espresso vs drip coffee",
+      "caffeine content"
+    ],
+    "keywords": [
+      "caffeine",
+      "dark roast",
+      "light roast",
+      "espresso",
+      "drip",
+      "cold brew",
+      "strong",
+      "mg"
+    ],
+    "answer": "**Coffee Caffeine Facts (Myth vs. Science)**\n\n• **Light vs. Dark Roast:** Almost **identical caffeine by weight**! Caffeine is thermally stable through roasting. By scoop volume, dense light-roast beans actually hold slightly MORE caffeine than puffy dark beans.\n• **Typical Caffeine per Serving (approximate):**\n  - Single Espresso (9–10 g Arabica): **~60–75 mg**\n  - Double Espresso / Doppio (18 g): **~120–150 mg**\n  - 8 oz Filter / V60 Pour-Over (15–20 g): **~130–180 mg**\n  - 12 oz Cold Brew: **~150–240 mg** (high dose ratio!)\n  - Robusta blends contain roughly **1.8–2×** the caffeine of 100% Arabica.",
+    "followUps": [
+      "How is decaf coffee made?",
+      "Arabica vs Robusta",
+      "Light vs dark roast flavor"
+    ],
+    "actionLabel": "Open Roasting Module",
+    "actionRoute": "/learn/module/mod_03"
+  },
+  {
+    "id": "ai_decaf_methods",
+    "topic": "Coffee Processing",
+    "questions": [
+      "how is decaf coffee made",
+      "swiss water decaf",
+      "sugarcane decaf",
+      "does decaf have caffeine"
+    ],
+    "keywords": [
+      "decaf",
+      "decaffeinated",
+      "swiss water",
+      "sugarcane",
+      "ethyl acetate",
+      "co2",
+      "caffeine free"
+    ],
+    "answer": "**How Specialty Decaf Coffee Is Made**\n\nAll decaffeination happens to **green (unroasted) beans** before roasting, removing 97–99.9% of caffeine (a typical decaf shot still has ~2–5 mg caffeine):\n\n1. **Swiss Water Process (100% chemical-free):** Uses pure water, temperature, and carbon filters with Green Coffee Extract (GCE) to gently draw out caffeine while keeping flavor molecules intact.\n2. **Sugarcane / EA Process (Colombia):** Uses naturally fermented Ethyl Acetate derived from sugarcane to selectively strip caffeine—famous for delicious sweet, fruity decaf!\n3. **Supercritical CO₂:** Uses pressurized liquid CO₂ to extract caffeine cleanly for large specialty batches.\n\n*Barista Tip: Decaf beans are more porous and fragile—dial them slightly FINER than regular espresso and store airtight as they stale faster!*",
+    "followUps": [
+      "Why do decaf shots run fast?",
+      "Coffee storage guide",
+      "Washed vs Natural process"
+    ],
+    "actionLabel": "Open Module 1",
+    "actionRoute": "/learn/module/mod_01"
+  },
+  {
+    "id": "ai_dial_in_guide",
+    "topic": "Dialing In",
+    "questions": [
+      "how to dial in espresso",
+      "morning calibration",
+      "espresso dial in steps",
+      "my shot is off"
+    ],
+    "keywords": [
+      "dial in",
+      "dialing",
+      "calibrate",
+      "morning",
+      "espresso",
+      "grind",
+      "taste",
+      "recipe"
+    ],
+    "answer": "**Step-by-Step Espresso Dial-In Protocol**\n\n1. **Warm-Up & Machine Check:** Confirm **9 Bar** brew pressure, **88–92 °C** shower temp, and **1.1–1.5 Bar** steam.\n2. **Lock Dose & Target Yield First:** e.g., **18.0 g dry dose → 40–45 g/ml yield** (1:2.5 manual standard) or **36 g** (1:2 specialty start). Never change two variables at once!\n3. **Pull & Time:** Start timer on pump engagement.\n4. **Adjust Grind Size ONLY:**\n   - **Too Fast (<22 s) & Sour/Thin** → Grind **FINER** (while burrs run), purge 5 g, re-test.\n   - **Too Slow (>35 s) & Bitter/Dry** → Grind **COARSER**, purge 5 g, re-test.\n5. **Stir & Taste:** ALWAYS stir espresso with a spoon before tasting! Once inside 25–30 s, fine-tune yield slightly for peak sweetness.",
+    "followUps": [
+      "Why is my espresso sour?",
+      "Why is my espresso bitter?",
+      "How to fix channeling"
+    ],
+    "actionLabel": "Launch Espresso Calculator",
+    "actionRoute": "/tools/espresso-calc"
+  },
+  {
+    "id": "ai_crema_guide",
+    "topic": "Espresso Science",
+    "questions": [
+      "what is crema",
+      "why no crema on espresso",
+      "how to get thick crema",
+      "pale crema"
+    ],
+    "keywords": [
+      "crema",
+      "foam",
+      "espresso",
+      "golden",
+      "tiger striping",
+      "no crema",
+      "thin"
+    ],
+    "answer": "**Understanding Espresso Crema**\n\nCrema is an emulsified golden-hazelnut foam formed when 9-bar hot water pressurizes **CO₂ gas** and **coffee lipids (oils)** out of fresh grounds.\n\n• **Why Crema Is Missing or Thin:**\n  1. **Stale beans** (>4–6 weeks old — all CO₂ has escaped).\n  2. **Grind too coarse** (shot runs fast <18 s without building 9-bar pressure).\n  3. **Very light filter-roast beans** (naturally produce thinner, paler crema than medium/dark espresso roasts).\n• **Pro Reality Check:** Crema itself tastes slightly bitter—it is a freshness & pressure clue, NOT the sole judge of quality. Always stir and taste!",
+    "followUps": [
+      "How long should beans rest?",
+      "How to dial in espresso",
+      "Espresso Fundamentals module"
+    ],
+    "actionLabel": "Open Espresso Fundamentals",
+    "actionRoute": "/learn/module/mod_05"
+  },
+  {
+    "id": "ai_tamping_wdt",
+    "topic": "Puck Preparation",
+    "questions": [
+      "how hard to tamp",
+      "how to tamp espresso",
+      "what is wdt",
+      "should i tap portafilter"
+    ],
+    "keywords": [
+      "tamp",
+      "tamping",
+      "pressure",
+      "wdt",
+      "distribution",
+      "puck",
+      "level",
+      "tap"
+    ],
+    "answer": "**Mastering Puck Prep, WDT & Tamping**\n\n1. **Dry Basket Always:** Wipe basket 100% bone dry before dosing.\n2. **WDT (Weiss Distribution Technique):** Use **0.3–0.4 mm needles** to stir from the bottom of the basket upward in overlapping circles to break every clump.\n3. **How Hard to Tamp:** Once coffee grounds reach full compression (~12–15 kg / 25–30 lb), pushing harder does nothing! **LEVELNESS matters 10× more than brute force.** Keep wrist straight and elbow at 90°.\n4. **NEVER Tap After Tamping:** Knocking the portafilter rim with your tamper cracks the puck away from the basket wall and causes instant edge channeling!",
+    "followUps": [
+      "How to fix channeling?",
+      "What is pre-infusion?",
+      "Equipment Guide"
+    ],
+    "actionLabel": "Open Puck Prep Lesson",
+    "actionRoute": "/learn/lesson/les_05_03"
+  },
+  {
+    "id": "ai_milk_temps",
+    "topic": "Milk Science",
+    "questions": [
+      "what temperature to steam milk",
+      "kids milk temperature",
+      "extra hot milk temperature",
+      "why does milk taste burnt"
+    ],
+    "keywords": [
+      "milk",
+      "temperature",
+      "temp",
+      "degrees",
+      "scald",
+      "burnt",
+      "kids",
+      "extra hot",
+      "sweet"
+    ],
+    "answer": "**Standardized Milk Steaming Temperatures**\n\n• **Kids / Baby Temp:** **45–50 °C (110–120 °F)** — Kids Steamers strictly capped at **55–60 °C** using a thermometer (never risk scalding!).\n• **Regular / Hot Sweet Spot:** **55–65 °C (130–150 °F)** — Peak natural lactose sweetness and glossy wet-paint microfoam.\n• **Extra Hot / Mocha & Hot Chocolate:** **70–75 °C (160–170 °F)**.\n• **Above 75 °C:** Whey proteins denature, foam collapses, and sulfur volatiles create a flat burnt-egg taste.\n\n*Pro Rule: Shut off the steam valve **3–4 °C EARLY** to account for thermal carryover!*",
+    "followUps": [
+      "How to steam oat and soy milk",
+      "Why is my milk too bubbly?",
+      "Open Milk Calculator"
+    ],
+    "actionLabel": "Open Milk Calculator",
+    "actionRoute": "/tools/milk-calc"
+  },
+  {
+    "id": "ai_alt_milks",
+    "topic": "Plant-Based Milks",
+    "questions": [
+      "how to steam oat milk",
+      "why does soy milk curdle",
+      "almond milk latte art",
+      "plant based milk steaming"
+    ],
+    "keywords": [
+      "oat",
+      "soy",
+      "almond",
+      "coconut",
+      "lactose free",
+      "plant",
+      "curdle",
+      "split",
+      "non dairy",
+      "vegan"
+    ],
+    "answer": "**Steaming Plant-Based & Alternative Milks Like a Pro**\n\nAlways choose **Barista Edition** plant milks (formulated with added emulsifiers & acidity buffers):\n\n• **Oat Milk:** Closest to dairy! Stretch lightly for 2–3 s, spin a crisp vortex, and stop around **58–62 °C**.\n• **Soy Milk:** Curdles easily from thermal + acid shock! Steam cooler (**55–60 °C**), let bright espresso cool 15 s (or add a tiny splash of cold soy to the shot first), and pour gently.\n• **Almond Milk:** Lower protein — stretch slightly longer while cold, stop at **55–60 °C**, rest 10 seconds, then swirl hard before pouring.\n• **Lactose-Free Dairy:** Tastes noticeably sweeter (lactose pre-split into glucose + galactose) and steams identically to regular whole milk.\n\n*Allergen Safety: Always use dedicated color-coded pitchers and purge/wipe the steam wand thoroughly!*",
+    "followUps": [
+      "Milk steaming temperatures",
+      "How to pour a Heart",
+      "Barista allergen hygiene"
+    ],
+    "actionLabel": "Open Milk Science Module",
+    "actionRoute": "/learn/module/mod_07"
+  },
+  {
+    "id": "ai_machine_cleaning",
+    "topic": "Equipment Maintenance",
+    "questions": [
+      "how to clean espresso machine",
+      "how to backflush",
+      "how often to clean grinder",
+      "closing cleaning checklist"
+    ],
+    "keywords": [
+      "clean",
+      "cleaning",
+      "backflush",
+      "blind basket",
+      "detergent",
+      "descale",
+      "maintenance",
+      "closing",
+      "opening"
+    ],
+    "answer": "**Espresso Machine & Grinder Cleaning Schedule**\n\n• **Every Shot:** 2 s group purge, knock puck, dry-wipe basket; wipe & purge steam wand immediately after every milk pitcher.\n• **Every 2 Hours:** Pure-water backflush with blind basket.\n• **Daily Closing:**\n  1. **Chemical Backflush:** Insert blind basket + ½ tsp espresso detergent → run 5 cycles (10 s on / 10 s off), scrub group gasket with group brush, then run **5 pure-water rinse cycles** so zero soap remains!\n  2. **Soak:** Soak metal portafilter heads, baskets & shower screens in hot detergent water 15 min (keep wood handles dry!).\n  3. **Steam Wand:** Soak tip in warm milk-cleaner solution (never scrape with knives!), purge dry.\n  4. **Grinder:** Empty & wash detached bean hopper daily (dry 100% before reinstalling — NEVER pour water into burrs!).\n• **Weekly:** Deep-brush burrs & soak dispersion blocks. **Monthly:** Test water GH/KH/TDS.",
+    "followUps": [
+      "Three-Cloth Rule explained",
+      "Café opening checklist",
+      "Water filtration specs"
+    ],
+    "actionLabel": "Open Café Operations Module",
+    "actionRoute": "/learn/module/mod_12"
+  },
+  {
+    "id": "ai_beginner_setup",
+    "topic": "Equipment Advice",
+    "questions": [
+      "what equipment do i need to start",
+      "home barista starter kit",
+      "grinder or machine first",
+      "best setup for beginners"
+    ],
+    "keywords": [
+      "buy",
+      "starter",
+      "home",
+      "beginner",
+      "setup",
+      "kit",
+      "invest",
+      "budget",
+      "recommend"
+    ],
+    "answer": "**Smart Barista Gear Priority (Beginner to Pro)**\n\n1. **#1 Priority — A Quality Burr Grinder:** Invest here FIRST! Even a modest brewer shines with uniform burrs, while a \\$3,000 espresso machine fails with an uneven blade grinder.\n2. **#2 — A 0.1 g Precision Scale with Timer:** Essential for repeatable Dose, Yield, and Brew Ratio.\n3. **#3 — Freshly Roasted Whole Beans & Good Water:** Check roast date (7–28 days old) and use filtered balanced water (75–150 ppm TDS).\n4. **#4 — Core Brewer:** Start with a **Hario V60 / AeroPress + Gooseneck Kettle** for filter mastery, or a **PID Semi-Automatic Espresso Machine + 58.5 mm Calibrated Tamper + WDT Tool + 12 oz/20 oz Pitchers** for espresso & latte art!",
+    "followUps": [
+      "Flat vs Conical burrs",
+      "Essential Barista Tools",
+      "Water specs for coffee"
+    ],
+    "actionLabel": "Open Equipment Guide",
+    "actionRoute": "/learn/equipment"
+  },
+  {
+    "id": "ai_barista_interview",
+    "topic": "Career & Skills",
+    "questions": [
+      "barista interview tips",
+      "how to become a professional barista",
+      "barista trial shift",
+      "what do cafes look for"
+    ],
+    "keywords": [
+      "interview",
+      "job",
+      "career",
+      "hire",
+      "trial shift",
+      "resume",
+      "professional",
+      "cafe work"
+    ],
+    "answer": "**Acing a Barista Interview & Trial Shift**\n\nSpecialty cafés hire for **hospitality + clean habits** first, and technical precision second:\n\n1. **Warm Hospitality:** Make eye contact, smile, greet guests within 5 seconds, and handle complaints with **L.A.S.T.** (Listen, Apologize, Solve immediately, Thank).\n2. **Clean As You Go:** Always keep the 3 cloths separate (steam wand, dry basket, counter), purge steam wands before & after, and keep counters spotless during rush.\n3. **Know Core Numbers Cold:** 9 Bar brew, 88–92 °C water, 1:2–1:2.5 espresso ratio in 25–30 s, 55–65 °C milk sweetness zone, Flat White vs Latte vs Cappuccino differences.\n4. **Practice Workflow Overlap:** Steam milk WHILE espresso extracts so neither crema nor microfoam ever sits waiting!\n\n*Try our Professional Barista Exam in the Practice tab to test your readiness!*",
+    "followUps": [
+      "Take Professional Barista Exam",
+      "What is L.A.S.T. method?",
+      "Café opening checklist"
+    ],
+    "actionLabel": "Launch Pro Barista Exam",
+    "actionRoute": "/practice/config/professional_exam"
+  },
+  {
+    "id": "ai_origins_guide",
+    "topic": "Coffee Origins",
+    "questions": [
+      "coffee origins flavor",
+      "ethiopia vs colombia vs brazil",
+      "himalayan nepal coffee",
+      "best coffee country"
+    ],
+    "keywords": [
+      "origin",
+      "country",
+      "ethiopia",
+      "kenya",
+      "colombia",
+      "brazil",
+      "sumatra",
+      "guatemala",
+      "nepal",
+      "himalayan",
+      "flavor"
+    ],
+    "answer": "**Global Coffee Origins Flavor Map**\n\n• **Ethiopia (Birthplace of Coffee):** Floral jasmine, bergamot, lemon tea (Washed) or lush blueberry/strawberry jam (Natural).\n• **Kenya (SL28/SL34):** Vibrant sparkling blackcurrant, grapefruit, juicy winey acidity.\n• **Colombia:** Balanced caramel, red apple, milk chocolate, silky medium body — crowd favorite.\n• **Brazil:** Low-acid toasted hazelnut, milk chocolate, creamy heavy body — backbone of classic espresso blends.\n• **Guatemala & Costa Rica:** Spiced cocoa, honey sweetness, stone fruit (peach/plum).\n• **Sumatra & Indonesia:** Earthy cedar, dark spice, sweet tobacco, syrupy heavy body.\n• **Nepal / Himalayan Arabica:** High-altitude Himalayan terraces (1,000–1,800 m) produce crisp, sweet, nutty-chocolate and mild citrus mountain coffees!",
+    "followUps": [
+      "Washed vs Natural process",
+      "Coffee Flavour Wheel",
+      "How to cup coffee"
+    ],
+    "actionLabel": "Open Module 1: Origins",
+    "actionRoute": "/learn/module/mod_01"
+  },
+  {
+    "id": "ai_storage_freezing",
+    "topic": "Freshness & Storage",
+    "questions": [
+      "how to store coffee beans",
+      "can i freeze coffee beans",
+      "how long does coffee stay fresh",
+      "should i put coffee in fridge"
+    ],
+    "keywords": [
+      "store",
+      "storage",
+      "fresh",
+      "freeze",
+      "freezer",
+      "fridge",
+      "refrigerator",
+      "expire",
+      "stale",
+      "degas"
+    ],
+    "answer": "**Coffee Freshness, Degassing & Storage Rules**\n\n• **Protect From 4 Enemies:** Oxygen, Light (UV), Heat, and Moisture.\n• **Ideal Resting (Degassing):** Filter beans peak **5–14 days** post-roast; Espresso beans peak **7–21 days** post-roast (fresh 1–2 day beans have excess CO₂ causing uneven shots).\n• **Daily Storage:** Keep in original opaque one-way-valve bag (squeeze air out) or airtight canister in a cool dark cupboard (18–22 °C). **NEVER store daily coffee in the fridge** (condensation + food odors ruin beans).\n• **Freezing Rare Microlots:** YES — ONLY if vacuum-sealed in single-use portions at ≤ -18 °C, and never thaw and refreeze!",
+    "followUps": [
+      "Why do 1-day beans pull badly?",
+      "Arabica vs Robusta",
+      "Open Coffee Beans Module"
+    ],
+    "actionLabel": "Open Storage Lesson",
+    "actionRoute": "/learn/lesson/les_02_03"
+  },
+  {
+    "id": "ai_water_recipe",
+    "topic": "Water Science",
+    "questions": [
+      "best water for coffee",
+      "tap water vs filtered water",
+      "distilled water espresso",
+      "why does water matter"
+    ],
+    "keywords": [
+      "water",
+      "tds",
+      "hardness",
+      "alkalinity",
+      "mineral",
+      "filter",
+      "distilled",
+      "ro",
+      "scale",
+      "ph"
+    ],
+    "answer": "**Optimal Water Chemistry for Coffee (SCA Targets)**\n\nFilter coffee is **98.5% water** and espresso is **~90% water** — minerals directly control extraction!\n\n• **TDS:** **75–150 ppm** (sweet spot ~100–120 ppm)\n• **General Hardness (GH):** **50–85 ppm** — **Magnesium (Mg²⁺)** boosts bright fruit sweetness; **Calcium (Ca²⁺)** adds creamy body (too much causes boiler limescale).\n• **Alkalinity / Buffer (KH):** **~40 ppm** — Too high (>80 ppm) neutralizes acidity leaving flat, chalky coffee; too low (<15 ppm) tastes harshly sour.\n• **pH:** 6.5–7.5 | **Chlorine:** strictly **0 ppm**.\n• **WARNING:** Never use pure 0 ppm distilled/RO water in espresso machines—it tastes flat AND corrodes copper/brass boilers!",
+    "followUps": [
+      "What is Extraction Yield %?",
+      "Brewing Control Chart",
+      "Open Water Science Module"
+    ],
+    "actionLabel": "Open Water Science Module",
+    "actionRoute": "/learn/module/mod_13"
+  },
+  {
+    "id": "ai_cupping_scores",
+    "topic": "Sensory & Cupping",
+    "questions": [
+      "how to do coffee cupping",
+      "what is a q grader",
+      "what does 85 point coffee mean",
+      "how to taste flavor notes"
+    ],
+    "keywords": [
+      "cupping",
+      "taste",
+      "tasting",
+      "sensory",
+      "flavour wheel",
+      "flavor notes",
+      "score",
+      "q grader",
+      "slurp"
+    ],
+    "answer": "**How to Run a Professional Coffee Cupping**\n\n1. **Ratio:** **55 g/L (~1:18)** — e.g., 11 g medium-coarse coffee in a 200 ml bowl.\n2. **Fragrance:** Smell dry grounds deeply before adding water.\n3. **Pour & Steep:** Pour **93 °C** water evenly and steep undisturbed for **4:00 minutes**.\n4. **Break the Crust:** Push floating grounds back 3 times with a cupping spoon while inhaling wet aroma; skim surface foam.\n5. **Slurp & Score:** Once cooled to ~65–70 °C, aspirate loudly to spray aromatics retronasally! Re-taste as it cools to 40 °C (specialty coffee gets SWEETER as it cools).\n\n• **SCA Scores:** **80–84.75** = Very Good Specialty | **85–89.75** = Excellent | **90+** = Outstanding Competition Microlot.",
+    "followUps": [
+      "Open Coffee Flavour Wheel",
+      "What is astringency?",
+      "What is a phenolic defect?"
+    ],
+    "actionLabel": "Open Tasting & Flavour Wheel",
+    "actionRoute": "/learn/module/mod_11"
+  },
+  {
+    "id": "ai_iced_coffee_tips",
+    "topic": "Iced & Cold Coffee",
+    "questions": [
+      "how to make good iced coffee",
+      "iced coffee watery",
+      "japanese iced pour over",
+      "cold brew vs iced americano"
+    ],
+    "keywords": [
+      "iced",
+      "cold brew",
+      "japanese",
+      "watery",
+      "dilution",
+      "ice",
+      "flash brew",
+      "summer"
+    ],
+    "answer": "**Mastering Iced Coffee Without Watery Dilution**\n\n• **Iced Latte Rule:** Always put **ice + chilled milk FIRST**, then pour fresh doppio slowly over the ice so milk cools the espresso immediately instead of melting all the ice!\n• **Iced Americano:** Cold water (180 ml) + 10–12 solid ice cubes FIRST, then pour doppio on top (never pull hot espresso directly onto bare ice without water).\n• **Japanese Flash-Brew Iced V60:** Brew hot directly onto ice! Use **40% ice in the server + 60% hot pour water** (e.g., 20 g fine-medium coffee, 130 g ice + 190 ml hot water = 320 ml crisp, aromatic iced filter!).\n• **Cold Brew:** Extra-coarse **1:8 concentrate** steeped 14–18 hr cold → velvety chocolatey sweetness with minimal acidity.\n• **Takeaway Lids:** Flat Lid = no whip; Dome Lid = topped with whipped cream.",
+    "followUps": [
+      "Iced Latte recipe",
+      "Cold Brew recipe",
+      "Spanish Iced Latte recipe"
+    ],
+    "actionLabel": "Browse Iced Recipes",
+    "actionRoute": "/learn/recipes"
+  },
+  {
+    "id": "ai_latte_art_tips",
+    "topic": "Latte Art Coaching",
+    "questions": [
+      "how to improve latte art",
+      "why does my latte art sink",
+      "latte art practice without wasting milk",
+      "best cup for latte art"
+    ],
+    "keywords": [
+      "latte art",
+      "heart",
+      "rosetta",
+      "tulip",
+      "swan",
+      "sink",
+      "practice",
+      "soap",
+      "cup",
+      "pour"
+    ],
+    "answer": "**5 Fastest Ways to Level Up Your Latte Art**\n\n1. **Perfect Glossy Microfoam First:** Aim for wet-paint sheen (~15–20% stretch). If milk looks like dry meringue or has visible bubbles, art cannot flow.\n2. **Master High vs. Low Height:** Pour **HIGH (6 cm)** to sink milk beneath crema up to 55% full → drop spout **LOW (touching crema)** to draw crisp white art → **LIFT HIGH (4 cm)** to slice cleanly through!\n3. **Tilt the Cup 40–45°:** Shortens the drop distance to the surface for crisp contrast.\n4. **Zero-Waste Practice Drill:** Add **1 tiny drop of dish soap** to cold water, steam it exactly like milk, and pour into dark food-colored or soy-sauce water — identical pouring physics at zero cost!\n5. **Cup Choice:** Wide, rounded bowl-bottom 6–8 oz ceramic cups dramatically improve pattern wrap.",
+    "followUps": [
+      "Classic Heart steps",
+      "Classic Rosetta steps",
+      "Graceful Swan steps"
+    ],
+    "actionLabel": "Open Latte Art Studio",
+    "actionRoute": "/learn/latte-art"
+  },
+  {
+    "id": "ai_serving_etiquette",
+    "topic": "Hospitality Standards",
+    "questions": [
+      "which side cup handle",
+      "serving standards",
+      "flat lid vs dome lid",
+      "long spoon drinks"
+    ],
+    "keywords": [
+      "handle",
+      "spoon",
+      "right",
+      "lid",
+      "dome",
+      "flat",
+      "serving",
+      "tray",
+      "etiquette",
+      "cup size"
+    ],
+    "answer": "**Standardized Café Service & Presentation Rules**\n\n• **Handle & Spoon Side:** Always place ceramic cup handle and teaspoon on the **customer's right-hand side**, with latte art facing upright when lifted!\n• **No-Rim Rule:** Always hold cups/mugs by the lower half or handle — NEVER touch the drinking rim.\n• **Takeaway Cup Sizes:** S (6–11 oz) • T (12–15 oz) • G (16–19 oz) • V (20–22 oz).\n• **Cold Lids:** **Flat Lids** for iced drinks without whipped cream; **Dome Lids** for drinks topped with whipped cream.\n• **Mandatory Long Spoon:** Always serve with a long spoon + straw for Blended Mocha, Double Fun Vanilla Mocha, Browniccino, Java Chips Frappe, Blended Matcha Tea, and Oreo Cookies Shake.",
+    "followUps": [
+      "Java's Mocha Powder ingredients",
+      "What is FIFO?",
+      "L.A.S.T. complaint handling"
+    ],
+    "actionLabel": "Open Café Recipes",
+    "actionRoute": "/learn/recipes"
+  },
+  {
+    "id": "ai_mocha_powder",
+    "topic": "House Standards",
+    "questions": [
+      "what is in mocha powder",
+      "java signature mocha powder",
+      "how to make mocha"
+    ],
+    "keywords": [
+      "mocha powder",
+      "java",
+      "cocoa",
+      "icing sugar",
+      "coffee mate",
+      "milk powder",
+      "chocolate"
+    ],
+    "answer": "**Java's Signature Mocha Powder Formula**\n\nStandardized 4-ingredient café mocha dry mix from the Training Handbook:\n1. **Cocoa Powder**\n2. **Icing Sugar**\n3. **Coffee-Mate (Non-dairy creamer)**\n4. **Milk Powder**\n\nFor hot **Java's Café Mocha**, we steam **30 g grated dark chocolate compound** directly with **150 ml milk** to **75 °C** over a fresh doppio, finished with 30 g whipped cream, chocolate drizzle, 2 g grated chocolate & 3 marshmallows!",
+    "followUps": [
+      "Java's Café Mocha recipe",
+      "Blended Mocha recipe",
+      "Java Chips Frappe recipe"
+    ],
+    "actionLabel": "Open Java's Café Mocha",
+    "actionRoute": "/learn/recipe/rec_java_mocha"
+  },
+  {
+    "id": "ai_greeting",
+    "topic": "Welcome",
+    "questions": [
+      "hello",
+      "hi",
+      "hey",
+      "who are you",
+      "what can you do",
+      "help"
+    ],
+    "keywords": [
+      "hello",
+      "hi",
+      "hey",
+      "help",
+      "who",
+      "barista ai",
+      "coach"
+    ],
+    "answer": "Hello, Barista! I am your **100% Offline Barista AI Coach**.\n\nI run completely on your device with zero internet required and have instant access to all **13 academy modules**, **64 standardized café recipes**, **12 equipment guides**, **8 latte art patterns**, **10 brewing methods**, **105+ exam questions**, **troubleshooting diagnostics**, and **live coffee math calculators**!\n\nTry asking me anything like:\n• *\"How do I fix sour espresso?\"*\n• *\"Flat White vs Café Latte\"*\n• *\"How much water for 24g V60?\"*\n• *\"Recipe for Java Chips Frappe\"*\n• *\"Convert 65C to F\"*\n• *\"How do I pour a Rosetta?\"*",
+    "followUps": [
+      "How to dial in espresso",
+      "Flat White vs Latte",
+      "How much water for 20g V60?",
+      "Why is my milk too bubbly?"
+    ],
+    "actionLabel": "Explore 13 Modules",
+    "actionRoute": "/learn"
+  }
+]

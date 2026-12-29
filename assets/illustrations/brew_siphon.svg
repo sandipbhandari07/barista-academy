@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bgWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E8"/>
+      <stop offset="100%" stop-color="#E7D3BC"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C3828"/>
+      <stop offset="100%" stop-color="#2A1710"/>
+    </linearGradient>
+    <radialGradient id="cremaGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D99B52"/>
+      <stop offset="65%" stop-color="#A66A38"/>
+      <stop offset="100%" stop-color="#6F4324"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6D3CE"/>
+      <stop offset="40%" stop-color="#F5F3F0"/>
+      <stop offset="75%" stop-color="#AFA9A2"/>
+      <stop offset="100%" stop-color="#8A847D"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D8E2E6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B4B2A"/>
+      <stop offset="50%" stop-color="#5A3319"/>
+      <stop offset="100%" stop-color="#3B2010"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="18" fill="url(#bgWarm)"/>
+  
+  <rect x="138" y="26" width="44" height="56" rx="6" fill="url(#glassGrad)" stroke="#6F4E37" stroke-width="2"/>
+  <rect x="140" y="54" width="40" height="26" fill="url(#espressoGrad)"/>
+  <circle cx="160" cy="126" r="32" fill="url(#glassGrad)" stroke="#6F4E37" stroke-width="2"/>
+  <line x1="160" y1="82" x2="160" y2="146" stroke="#8A847D" stroke-width="3"/>
+  <path d="M128 172 L192 172 M146 158 L140 172 M174 158 L180 172" stroke="#3B241B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M160 158 C154 166, 166 166, 160 172" fill="#D97A32"/>
+
+</svg>

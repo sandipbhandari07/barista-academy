@@ -1,0 +1,2040 @@
+[
+  {
+    "id": "q001",
+    "categories": [
+      "beginner_barista",
+      "coffee_knowledge",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Where did Coffea arabica originate botanically?",
+    "image": null,
+    "options": [
+      "Southwestern Ethiopia & South Sudan",
+      "Coastal Brazil",
+      "Northern Italy",
+      "Southern Vietnam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Coffea arabica originated in the misty highlands of southwestern Ethiopia and South Sudan before spreading through Yemen and across the world."
+  },
+  {
+    "id": "q002",
+    "categories": [
+      "beginner_barista",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What is the global geographic zone between 23.5°N and 23.5°S where coffee grows commercially called?",
+    "image": null,
+    "options": [
+      "The Crema Ring",
+      "The Coffee Bean Belt",
+      "The Mediterranean Zone",
+      "The Roasting Arc"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Coffee Bean Belt lies between the Tropics of Cancer and Capricorn, providing frost-free tropical climates and highland volcanic soils."
+  },
+  {
+    "id": "q003",
+    "categories": [
+      "beginner_barista",
+      "coffee_knowledge",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Which coffee processing method dries the entire intact cherry in the sun before hulling, yielding jammy berry sweetness and heavy body?",
+    "image": null,
+    "options": [
+      "Washed (Wet) Process",
+      "Natural (Dry) Process",
+      "Swiss Water Process",
+      "Steam Decaffeination"
+    ],
+    "correctIndex": 1,
+    "explanation": "Natural processing leaves skin and sweet fruit pulp around the bean while drying, infusing intense berry/tropical sweetness and full body."
+  },
+  {
+    "id": "q004",
+    "categories": [
+      "intermediate_barista",
+      "coffee_knowledge",
+      "professional_exam"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What minimum cupping score on the SCA 100-point scale defines 'Specialty Coffee'?",
+    "image": null,
+    "options": [
+      "70 points",
+      "75 points",
+      "80 points",
+      "92 points"
+    ],
+    "correctIndex": 2,
+    "explanation": "Specialty Coffee requires an SCA cupping score of 80 points or higher and zero Category 1 primary green defects."
+  },
+  {
+    "id": "q005",
+    "categories": [
+      "beginner_barista",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Beginner",
+    "type": "trueFalse",
+    "prompt": "What we call a coffee bean is botanically the seed found inside a stone fruit called a coffee cherry.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Coffee cherries normally contain two flat-sided seeds surrounded by mucilage, parchment, and outer skin."
+  },
+  {
+    "id": "q006",
+    "categories": [
+      "intermediate_barista",
+      "coffee_knowledge",
+      "advanced_barista"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Which chemical reaction between amino acids and sugars above ~150 °C generates brown pigments and hundreds of toasted coffee aromatics?",
+    "image": null,
+    "options": [
+      "Caramelization only",
+      "Maillard Reaction",
+      "Fermentation",
+      "Hydrolysis"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Maillard reaction drives complex browning and savory-sweet aromatic development during coffee roasting."
+  },
+  {
+    "id": "q007",
+    "categories": [
+      "intermediate_barista",
+      "coffee_knowledge",
+      "advanced_barista"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Approximately at what bean temperature does 'First Crack' occur during coffee roasting?",
+    "image": null,
+    "options": [
+      "120–130 °C",
+      "160–170 °C",
+      "196–205 °C",
+      "260–280 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "First Crack happens around 196–205 °C when internal steam and CO₂ pressure rupture the expanding bean cell structure."
+  },
+  {
+    "id": "q008",
+    "categories": [
+      "advanced_barista",
+      "coffee_knowledge",
+      "professional_exam"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "What does 'Development Time Ratio' (DTR) measure in coffee roasting?",
+    "image": null,
+    "options": [
+      "Percentage of total roast time spent after First Crack",
+      "Ratio of Arabica to Robusta",
+      "Time taken to grind beans",
+      "Hours spent drying cherries"
+    ],
+    "correctIndex": 0,
+    "explanation": "DTR is the share of total roast duration occurring after First Crack (typically 14–22%), governing acidity-to-sweetness balance."
+  },
+  {
+    "id": "q009",
+    "categories": [
+      "beginner_barista",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Beginner",
+    "type": "trueFalse",
+    "prompt": "Dark-roasted coffee beans contain dramatically more caffeine by weight than light-roasted coffee beans.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "Caffeine is thermally stable through normal roasting temperatures; light and dark roasts have almost identical caffeine by weight."
+  },
+  {
+    "id": "q010",
+    "categories": [
+      "advanced_barista",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "Why do professional coffee cuppers loudly slurp coffee from a spoon during sensory evaluation?",
+    "image": null,
+    "options": [
+      "To cool the café down",
+      "To aerate coffee evenly across taste receptors and carry volatile aromatics retronasally to the olfactory bulb",
+      "To remove crema oils",
+      "To dilute TDS"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aspirating coffee atomizes aromatics into the retronasal passage where over 80% of flavor perception occurs."
+  },
+  {
+    "id": "q011",
+    "categories": [
+      "intermediate_barista",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "In SCA Cupping protocol, how long does the coffee steep before you 'break the crust'?",
+    "image": null,
+    "options": [
+      "30 seconds",
+      "1 minute",
+      "4 minutes",
+      "12 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard SCA Cupping steeps grounds at 93 °C for 4 minutes before breaking the crust three times with a spoon while evaluating wet aroma."
+  },
+  {
+    "id": "q012",
+    "categories": [
+      "intermediate_barista",
+      "coffee_knowledge",
+      "coffee_beans"
+    ],
+    "difficulty": "Intermediate",
+    "type": "multiSelect",
+    "prompt": "Select ALL FOUR major enemies that degrade roasted coffee freshness:",
+    "options": [
+      "Oxygen",
+      "Direct Light (UV)",
+      "Heat",
+      "Moisture",
+      "One-way degassing valve"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Oxygen, Light, Heat, and Moisture oxidize coffee lipids and strip volatile aromatics; one-way valves actually protect freshness."
+  },
+  {
+    "id": "q013",
+    "categories": [
+      "beginner_barista",
+      "coffee_beans",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Which coffee species naturally contains nearly twice the caffeine (~2.2–2.7%) and produces thick crema with earthy bitterness?",
+    "image": null,
+    "options": [
+      "Coffea arabica",
+      "Coffea canephora (Robusta)",
+      "Coffea eugenioides",
+      "Gesha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Robusta (Coffea canephora) thrives at lower altitudes with roughly double the caffeine of Arabica (~1.2–1.5%)."
+  },
+  {
+    "id": "q014",
+    "categories": [
+      "beginner_barista",
+      "coffee_beans"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "How does a typical Arabica bean differ visually from a Robusta bean?",
+    "image": null,
+    "options": [
+      "Arabica is oval with an S-shaped center crease; Robusta is rounder with a straight crease",
+      "Arabica is perfectly spherical with no crease",
+      "Robusta is bright red when roasted",
+      "Arabica is always larger than Liberica"
+    ],
+    "correctIndex": 0,
+    "explanation": "Arabica beans are elongated ovals with a sinuous S-crease, while Robusta beans are smaller, rounder, and have a straighter crease."
+  },
+  {
+    "id": "q015",
+    "categories": [
+      "intermediate_barista",
+      "coffee_beans",
+      "professional_exam"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is a 'quaker' observed in a batch of roasted coffee beans?",
+    "image": null,
+    "options": [
+      "A scorched oily dark bean",
+      "An immature unripe bean lacking sugars that remains visibly pale after roasting",
+      "A single-seeded round peaberry",
+      "A stone from the farm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quakers lack sucrose for Maillard browning, stay pale tan after roasting, and impart papery, raw-peanut off-flavors."
+  },
+  {
+    "id": "q016",
+    "categories": [
+      "intermediate_barista",
+      "coffee_beans"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Why is pulling espresso from 1-day-old freshly roasted beans often problematic?",
+    "image": null,
+    "options": [
+      "They have already gone completely stale",
+      "Excessive trapped CO₂ gas repels brew water, causing uneven channeling and metallic sourness",
+      "They cannot fit in a burr grinder",
+      "They contain zero oils"
+    ],
+    "correctIndex": 1,
+    "explanation": "Freshly roasted beans degas heavily for the first several days; resting espresso beans ~7–14 days stabilizes CO₂ for sweeter, more uniform extraction."
+  },
+  {
+    "id": "q017",
+    "categories": [
+      "beginner_barista",
+      "coffee_beans"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What rare natural mutation occurs when only one round seed develops inside a coffee cherry instead of two flat-sided seeds?",
+    "image": null,
+    "options": [
+      "Typica",
+      "Peaberry",
+      "Bourbon",
+      "Quaker"
+    ],
+    "correctIndex": 1,
+    "explanation": "Peaberries occur naturally in ~5% of coffee cherries when a single ovule fertilizes into one dense oval seed."
+  },
+  {
+    "id": "q018",
+    "categories": [
+      "beginner_barista",
+      "coffee_beans"
+    ],
+    "difficulty": "Beginner",
+    "type": "trueFalse",
+    "prompt": "Storing daily-use opened coffee beans in a standard kitchen refrigerator is the best way to preserve flavor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "Temperature swings cause condensation moisture inside the bag and porous beans rapidly absorb surrounding food odors."
+  },
+  {
+    "id": "q019",
+    "categories": [
+      "advanced_barista",
+      "coffee_beans"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "Which coffee species is noted for unusually large asymmetrical teardrop beans and smoky, floral, jackfruit aromatics?",
+    "image": null,
+    "options": [
+      "Coffea arabica",
+      "Coffea canephora",
+      "Coffea liberica",
+      "Coffea racemosa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Coffea liberica represents ~1–2% of global supply (notably in Malaysia and the Philippines) and is recognizable by its large asymmetrical shape and bold aromatics."
+  },
+  {
+    "id": "q020",
+    "categories": [
+      "intermediate_barista",
+      "coffee_beans",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Intermediate",
+    "type": "matchPairs",
+    "prompt": "Match each coffee producing region with its classic signature flavor profile:",
+    "pairs": [
+      {
+        "left": "East Africa (Ethiopia / Kenya)",
+        "right": "Floral, citrus & bright berry"
+      },
+      {
+        "left": "Latin America (Brazil / Colombia)",
+        "right": "Chocolate, caramel & toasted nut"
+      },
+      {
+        "left": "Asia-Pacific (Sumatra / Java)",
+        "right": "Earthy, spicy & heavy syrupy body"
+      }
+    ],
+    "explanation": "Regional terroir and traditional processing methods create distinctive signature profiles across the three major coffee belts."
+  },
+  {
+    "id": "q021",
+    "categories": [
+      "beginner_barista",
+      "espresso",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What is the standardized espresso machine brew bar pressure for classic espresso extraction?",
+    "image": null,
+    "options": [
+      "2 Bar",
+      "5 Bar",
+      "9 Bar",
+      "18 Bar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Commercial espresso machines are calibrated to 9 Bar brew pressure (with steam boiler pressure at 1.1–1.5 Bar)."
+  },
+  {
+    "id": "q022",
+    "categories": [
+      "beginner_barista",
+      "espresso",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Under the Himalayan Java standardized 1:2.5 double espresso guideline, what dose and yield are targeted for a Double Spout Portafilter?",
+    "image": null,
+    "options": [
+      "9–11 g in → 25–30 ml out",
+      "16–18 g in → 40–45 ml out",
+      "25 g in → 90 ml out",
+      "12 g in → 60 ml out"
+    ],
+    "correctIndex": 1,
+    "explanation": "The manual standardizes Double Spout extraction at 16–18 g dry coffee yielding 40–45 ml (ratio ~1:2.5), and Single Spout at 9–11 g yielding 25–30 ml."
+  },
+  {
+    "id": "q023",
+    "categories": [
+      "beginner_barista",
+      "espresso",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What is the standardized commercial shower head water temperature range for espresso extraction in the training handbook?",
+    "image": null,
+    "options": [
+      "70–75 °C",
+      "80–84 °C",
+      "88–92 °C",
+      "99–100 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Espresso shower heads are typically calibrated between 88–92 °C (up to 93–94 °C for dense light roasts), while hot water taps sit at 95–98 °C."
+  },
+  {
+    "id": "q024",
+    "categories": [
+      "intermediate_barista",
+      "espresso",
+      "professional_exam"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the exact purpose of the 3-way solenoid valve on a commercial espresso machine?",
+    "image": null,
+    "options": [
+      "To grind beans evenly",
+      "To vent residual water pressure off the coffee puck into the drip tray when brewing stops",
+      "To froth milk automatically",
+      "To heat the cup warmer tray"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 3-way solenoid relieves high pressure above the puck when extraction ends, preventing 'portafilter sneeze' and producing a dry, easily knocked puck."
+  },
+  {
+    "id": "q025",
+    "categories": [
+      "intermediate_barista",
+      "espresso"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What does WDT stand for in modern specialty espresso puck preparation?",
+    "image": null,
+    "options": [
+      "Water Density Testing",
+      "Weiss Distribution Technique",
+      "Wet Drip Timing",
+      "Weight Dose Calibration"
+    ],
+    "correctIndex": 1,
+    "explanation": "Weiss Distribution Technique uses fine 0.3–0.4 mm needles to break clumps and equalize density throughout the portafilter basket before tamping."
+  },
+  {
+    "id": "q026",
+    "categories": [
+      "intermediate_barista",
+      "espresso",
+      "coffee_troubleshooting"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What defect occurs when pressurized 9-bar water forces a rapid narrow path through cracks or clumps in a poorly prepped coffee puck?",
+    "image": null,
+    "options": [
+      "Pre-infusion",
+      "Channeling",
+      "Degassing",
+      "Microfoaming"
+    ],
+    "correctIndex": 1,
+    "explanation": "Channeling over-extracts coffee along the high-speed tunnel while leaving surrounding grounds under-extracted, creating sour + dry astringency."
+  },
+  {
+    "id": "q027",
+    "categories": [
+      "intermediate_barista",
+      "espresso",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "calculation",
+    "prompt": "A barista doses 18 g of coffee and pulls 36 g of espresso in 28 seconds. What brew ratio is this?",
+    "image": null,
+    "options": [
+      "1:1.5 (Ristretto)",
+      "1:2.0 (Normale)",
+      "1:2.5 (Standard Café)",
+      "1:3.3 (Lungo)"
+    ],
+    "correctIndex": 1,
+    "explanation": "36 g yield ÷ 18 g dose = 2.0, giving a classic 1:2.0 Normale espresso ratio."
+  },
+  {
+    "id": "q028",
+    "categories": [
+      "intermediate_barista",
+      "espresso",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "calculation",
+    "prompt": "Using the manual's Lungo 1:3.3 ratio with a 17 g coffee dose, approximately what beverage yield should you extract?",
+    "image": null,
+    "options": [
+      "34 ml",
+      "42 ml",
+      "56 ml",
+      "85 ml"
+    ],
+    "correctIndex": 2,
+    "explanation": "17 g × 3.3 = 56.1 ml (matching the handbook's Lungo reference: 17 g → 56 ml | 18 g → 60 ml)."
+  },
+  {
+    "id": "q029",
+    "categories": [
+      "beginner_barista",
+      "espresso",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "orderSteps",
+    "prompt": "Arrange the espresso puck preparation & extraction steps in the correct professional order:",
+    "correctOrder": [
+      "Purge group head and wipe portafilter basket completely dry",
+      "Dose accurate coffee weight and distribute evenly (WDT)",
+      "Tamp level and firm without tapping the portafilter wall",
+      "Lock portafilter smoothly and start extraction immediately"
+    ],
+    "explanation": "Dry basket → exact dose & distribution → level tamp → immediate smooth lock & brew prevents scorching and channeling."
+  },
+  {
+    "id": "q030",
+    "categories": [
+      "advanced_barista",
+      "espresso"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "What component regulates and caps maximum pump brew pressure at 9 Bar inside an espresso machine?",
+    "image": null,
+    "options": [
+      "PID Controller",
+      "OPV (Over-Pressure Valve)",
+      "Shower Screen",
+      "Steam Wand Tip"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Over-Pressure Valve (OPV) diverts excess pump pressure so extraction stays capped cleanly at 9 Bar."
+  },
+  {
+    "id": "q031",
+    "categories": [
+      "beginner_barista",
+      "espresso"
+    ],
+    "difficulty": "Beginner",
+    "type": "trueFalse",
+    "prompt": "Tapping the side of the portafilter with your tamper handle after tamping helps seal the puck against the basket wall.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tapping the portafilter after tamping actually breaks the compacted puck seal away from the basket wall, causing severe edge channeling!"
+  },
+  {
+    "id": "q032",
+    "categories": [
+      "intermediate_barista",
+      "espresso"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the benefit of a 3–8 second low-pressure Pre-Infusion phase before full 9-bar extraction?",
+    "image": null,
+    "options": [
+      "It cools the coffee to 50 °C",
+      "It gently saturates dry grounds so they swell evenly, sealing micro-cracks and reducing channeling",
+      "It eliminates the need for grinding",
+      "It removes all crema"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gentle wetting at 2–4 bar saturates the entire puck before high pressure hits, dramatically improving extraction uniformity."
+  },
+  {
+    "id": "q033",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "equipmentIdentify",
+    "prompt": "Identify this essential puck-prep tool shown in the illustration:",
+    "image": "assets/illustrations/equip_wdt.svg",
+    "options": [
+      "Milk Thermometer",
+      "WDT Needle Distribution Tool",
+      "Group-Head Brush",
+      "AeroPress Plunger"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Weiss Distribution Technique (WDT) tool uses ultra-thin needles to break clumps and homogenize grounds inside the basket."
+  },
+  {
+    "id": "q034",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "imageIdentify",
+    "prompt": "Identify the coffee brewing vessel shown in this illustration:",
+    "image": "assets/illustrations/brew_chemex.svg",
+    "options": [
+      "Moka Pot",
+      "Chemex Carafe",
+      "Turkish Cezve",
+      "French Press"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Chemex features an iconic hourglass borosilicate glass carafe with a wooden collar and tie, paired with thick bonded paper filters."
+  },
+  {
+    "id": "q035",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "equipmentIdentify",
+    "prompt": "Identify this bar station accessory used to safely dispose of spent espresso pucks:",
+    "image": "assets/illustrations/equip_knock_box.svg",
+    "options": [
+      "Precision Scale",
+      "Water Filter Cartridge",
+      "Barista Knock Box",
+      "Milk Steaming Pitcher"
+    ],
+    "correctIndex": 2,
+    "explanation": "A knock box features a cushioned rubber-sleeved knock bar that absorbs impact when knocking spent espresso pucks out of portafilters."
+  },
+  {
+    "id": "q036",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "imageIdentify",
+    "prompt": "Identify this manual brewing apparatus shown in the illustration:",
+    "image": "assets/illustrations/brew_siphon.svg",
+    "options": [
+      "Hario V60",
+      "Vacuum Siphon",
+      "French Press",
+      "Commercial Batch Brewer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Vacuum Siphon uses vapor pressure from a heat source beneath a lower glass bulb to push water up into the brewing chamber, then vacuum-draws coffee back through a filter."
+  },
+  {
+    "id": "q037",
+    "categories": [
+      "intermediate_barista",
+      "coffee_equipment",
+      "professional_exam"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Why must you adjust a burr coffee grinder FINER only while the burrs are spinning (or completely empty)?",
+    "image": null,
+    "options": [
+      "So the beans stay warm",
+      "Closing the burr gap while stationary traps whole beans between burrs and can jam or burn out the motor",
+      "It creates coarser particles",
+      "To reset the digital timer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Running the motor while dialing finer clears trapped coffee fragments smoothly so the burrs don't seize."
+  },
+  {
+    "id": "q038",
+    "categories": [
+      "intermediate_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the key advantage of a Volumetric (Automatic) espresso machine over a Semi-Automatic machine during a busy café rush?",
+    "image": null,
+    "options": [
+      "It requires no coffee grinder",
+      "Internal flow meters automatically stop extraction at programmed water volumes for consistency and speed",
+      "It steams milk automatically",
+      "It never needs backflushing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Volumetric machines use flow meters to cut shots consistently at preset volumes while the barista steams milk or preps the next drink."
+  },
+  {
+    "id": "q039",
+    "categories": [
+      "intermediate_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is 'grinder retention' and how should a barista handle it right after changing grind size?",
+    "image": null,
+    "options": [
+      "Water left in the steam boiler",
+      "Old grounds trapped inside the burr chamber/chute; purge 4–6 g so your next test shot reflects the new setting",
+      "Beans remaining in the bag",
+      "Oil coating the hopper lid"
+    ],
+    "correctIndex": 1,
+    "explanation": "Always purge retained grounds after adjusting a grinder so you don't evaluate the previous grind setting by mistake."
+  },
+  {
+    "id": "q040",
+    "categories": [
+      "intermediate_barista",
+      "coffee_equipment",
+      "advanced_barista"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "How do flat burrs generally differ in cup profile compared to conical burrs?",
+    "image": null,
+    "options": [
+      "Flat burrs produce narrower unimodal particle distribution emphasizing bright clarity & sweetness; conical burrs often yield heavier velvety body",
+      "Flat burrs only work for cold brew",
+      "Conical burrs cannot grind for espresso",
+      "Blade grinders are more uniform than both"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aligned flat burrs minimize fines for crisp clarity, while conical burrs run cooler at low RPM and create classic syrupy espresso body."
+  },
+  {
+    "id": "q041",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What is the ideal commercial steam boiler pressure range on a standard espresso machine?",
+    "image": null,
+    "options": [
+      "0.2–0.4 Bar",
+      "1.1–1.5 Bar",
+      "4.0–5.0 Bar",
+      "9.0 Bar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Espresso steam boilers operate around 1.1–1.5 Bar to deliver vigorous, dry steam for milk texturing (while brew pump pressure is 9 Bar)."
+  },
+  {
+    "id": "q042",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment",
+      "espresso"
+    ],
+    "difficulty": "Beginner",
+    "type": "matchPairs",
+    "prompt": "Match each espresso machine component to its primary function:",
+    "pairs": [
+      {
+        "left": "PID Controller",
+        "right": "Maintains precise brew boiler temperature"
+      },
+      {
+        "left": "Shower Screen",
+        "right": "Disperses hot water evenly across coffee puck"
+      },
+      {
+        "left": "Blind Basket",
+        "right": "Unperforated basket used for backflushing"
+      }
+    ],
+    "explanation": "Understanding each machine component enables faster diagnostics and spotless daily maintenance."
+  },
+  {
+    "id": "q043",
+    "categories": [
+      "beginner_barista",
+      "milk_steaming",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What is the ideal 'Regular / Hot' milk steaming temperature range for peak natural lactose sweetness?",
+    "image": null,
+    "options": [
+      "35–45 °C (95–113 °F)",
+      "55–65 °C (130–150 °F)",
+      "78–85 °C (172–185 °F)",
+      "95–100 °C (203–212 °F)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Between 55–65 °C (130–150 °F), lactose sweetness peaks on the palate while whey proteins keep microfoam silky and stable."
+  },
+  {
+    "id": "q044",
+    "categories": [
+      "beginner_barista",
+      "milk_steaming",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "According to the training manual, what temperature range is strictly required for Kids / Baby Temperature drinks (such as a Kids Steamer)?",
+    "image": null,
+    "options": [
+      "45–50 °C (Kids) / 55–60 °C max (Steamer)",
+      "65–70 °C",
+      "75–80 °C",
+      "85–90 °C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kids temperature is 45–50 °C (110–120 °F) and Kids Steamers must strictly stay within 55–60 °C using a thermometer—never overheat!"
+  },
+  {
+    "id": "q045",
+    "categories": [
+      "intermediate_barista",
+      "milk_steaming"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Which milk component unfolds around injected air bubbles to form an elastic microfoam film?",
+    "image": null,
+    "options": [
+      "Lactose sugars",
+      "Milk proteins (whey & casein)",
+      "Calcium minerals",
+      "Water molecules"
+    ],
+    "correctIndex": 1,
+    "explanation": "Milk proteins stabilize microfoam bubbles by forming an elastic surface membrane around introduced air; scalding above 70 °C denatures them."
+  },
+  {
+    "id": "q046",
+    "categories": [
+      "beginner_barista",
+      "milk_steaming"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Why must a barista ALWAYS purge the steam wand briefly BEFORE submerging it into cold milk?",
+    "image": null,
+    "options": [
+      "To cool the wand down",
+      "To expel condensed water trapped inside the wand so only dry steam enters the milk",
+      "To add extra water to milk",
+      "To drop boiler pressure to 0 Bar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Purging clears liquid condensation so dry steam heats and stretches milk cleanly without watering it down."
+  },
+  {
+    "id": "q047",
+    "categories": [
+      "beginner_barista",
+      "milk_steaming",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "orderSteps",
+    "prompt": "Arrange the professional Milk Steaming workflow in the exact correct order:",
+    "correctOrder": [
+      "Pour fresh chilled milk into a cool pitcher and purge steam wand",
+      "Submerge wand tip slightly off-center just beneath surface and stretch for 2–5 s",
+      "Raise pitcher slightly to submerge wand deeper and spin a smooth vortex to 55–65 °C",
+      "Turn steam completely off, remove pitcher, immediately wipe & purge wand, then tap & swirl"
+    ],
+    "explanation": "Purge → Cold Stretch → Submerged Vortex Roll → Valve Off → Wipe & Purge → Polish guarantees mirror-gloss microfoam and hygiene."
+  },
+  {
+    "id": "q048",
+    "categories": [
+      "intermediate_barista",
+      "milk_steaming"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Why should you stop 'stretching' (incorporating air) BEFORE the milk warms above ~37 °C (body temperature)?",
+    "image": null,
+    "options": [
+      "Steam stops working at 40 °C",
+      "Air added early gets shredded by the vortex into tiny satin microfoam; air added hot creates big stubborn soapy bubbles",
+      "Milk freezes below 37 °C",
+      "Lactose evaporates at 40 °C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Early stretching maximizes rolling/texturing time so the whirlpool folds air into uniform wet-paint microfoam."
+  },
+  {
+    "id": "q049",
+    "categories": [
+      "intermediate_barista",
+      "milk_steaming",
+      "professional_exam"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "When steaming Soy or Oat Barista-Edition plant milk, why is it smart to cap temperature slightly cooler (~55–60 °C)?",
+    "image": null,
+    "options": [
+      "Plant milks boil at 62 °C",
+      "Plant proteins curdle/split more readily when overheated and combined with acidic hot espresso",
+      "They taste sweeter when boiling",
+      "Steam wands cannot heat oat milk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gentler heating (55–60 °C) preserves Barista-edition oat/soy emulsion stability and prevents curdling in bright espresso."
+  },
+  {
+    "id": "q050",
+    "categories": [
+      "beginner_barista",
+      "milk_steaming"
+    ],
+    "difficulty": "Beginner",
+    "type": "trueFalse",
+    "prompt": "It is acceptable to re-steam leftover milk from a previous order to save dairy costs during a busy shift.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "Re-steaming milk degrades already denatured proteins (ruining texture and taste) and creates serious bacterial food safety hazards."
+  },
+  {
+    "id": "q051",
+    "categories": [
+      "beginner_barista",
+      "latte_art"
+    ],
+    "difficulty": "Beginner",
+    "type": "imageIdentify",
+    "prompt": "Identify the latte art design illustrated below:",
+    "image": "assets/illustrations/latte_rosetta.svg",
+    "options": [
+      "Classic Heart",
+      "Classic Rosetta",
+      "Graceful Swan",
+      "Etched Caramel Crosshatch"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Classic Rosetta features symmetrical feathered leaves formed by rhythmic wrist oscillation while retreating backward, finished with a thin stem cut."
+  },
+  {
+    "id": "q052",
+    "categories": [
+      "intermediate_barista",
+      "latte_art"
+    ],
+    "difficulty": "Intermediate",
+    "type": "imageIdentify",
+    "prompt": "Identify the advanced latte art design illustrated below:",
+    "image": "assets/illustrations/latte_swan.svg",
+    "options": [
+      "3-Stack Tulip",
+      "Classic Heart",
+      "Graceful Swan",
+      "Botanical Leaf"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Graceful Swan combines a half-rosetta feathered wing with an elegant lifted S-curve neck sweep and delicate heart head."
+  },
+  {
+    "id": "q053",
+    "categories": [
+      "beginner_barista",
+      "latte_art",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "During the first 'Integration' phase of a latte art pour, should you hold the pitcher spout HIGH (5–7 cm) or LOW touching the crema?",
+    "image": null,
+    "options": [
+      "HIGH (5–7 cm) with a thin steady stream so milk dives cleanly beneath the crema",
+      "LOW resting on the crema immediately at 10% fill",
+      "Sideways outside the cup",
+      "Rapidly shaking up and down"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pouring from high up gives milk momentum to pierce under the crema, creating a rich uniform mahogany canvas before you drop low to draw white art."
+  },
+  {
+    "id": "q054",
+    "categories": [
+      "intermediate_barista",
+      "latte_art"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What happens if you forget to LIFT the pitcher spout before pulling through at the end of a Classic Heart pour?",
+    "image": null,
+    "options": [
+      "The heart becomes sharper",
+      "Heavy white foam drags across the cup, smearing the clean symmetry of the heart",
+      "The espresso turns sour",
+      "Nothing changes visually"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lifting the pitcher 4–5 cm thins the stream so it cuts cleanly through the heart without leaving a thick white smudge."
+  },
+  {
+    "id": "q055",
+    "categories": [
+      "intermediate_barista",
+      "latte_art"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Where should the ceramic cup handle be positioned while pouring latte art so the pattern faces a right-handed guest upright?",
+    "image": null,
+    "options": [
+      "Facing away at 12 o'clock",
+      "Pointing to the right (3 o'clock) when pouring straight ahead",
+      "Underneath the saucer",
+      "Handle orientation does not matter"
+    ],
+    "correctIndex": 1,
+    "explanation": "With the handle at 3 o'clock as you pour away from yourself, when the guest lifts the cup with their right hand the design faces them right-side up!"
+  },
+  {
+    "id": "q056",
+    "categories": [
+      "advanced_barista",
+      "latte_art"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "Compared to a Cappuccino (40–50% foam), what milk texture works best for intricate 5-Stack Tulips and Winged Tulips?",
+    "image": null,
+    "options": [
+      "Stiff dry meringue foam",
+      "Thin, ultra-glossy fluid microfoam (~15–18% expansion)",
+      "Unsteamed cold milk",
+      "Scalded 80 °C milk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thin, silky wet-paint microfoam glides smoothly across crema so stacked petals and wings wrap cleanly around curved cup walls."
+  },
+  {
+    "id": "q057",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "In the standardized beverage matrix, how does a Flat White differ from a Café Latte?",
+    "image": null,
+    "options": [
+      "Flat White uses a Double Espresso with thinner 15% microfoam (170–180 ml milk); Café Latte uses a Single Espresso with 25% (1 cm) foam (180–200 ml milk)",
+      "Flat White has 50% thick foam and chocolate",
+      "Flat White contains no espresso",
+      "Café Latte is served in a demitasse"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Flat White delivers a stronger coffee-forward profile with a double shot and thinner velvety microfoam (15%) than a Café Latte (25% / 1 cm foam)."
+  },
+  {
+    "id": "q058",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What distinguishes an Australian Style Cappuccino from a Regular Cappuccino in the training handbook?",
+    "image": null,
+    "options": [
+      "It is served iced over 12 ice cubes",
+      "It uses 25–30% microfoam dusted evenly with 4 g of cocoa powder (vs 50% foam on Regular)",
+      "It uses matcha instead of espresso",
+      "It uses 300 ml condensed milk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Australian Style Cappuccino pairs single espresso + 150–160 ml milk at 25–30% microfoam finished with 4 g cocoa powder dusting."
+  },
+  {
+    "id": "q059",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What is the standardized espresso & milk recipe for a Cortado in the Barista Quick-Reference Matrix?",
+    "image": null,
+    "options": [
+      "Single espresso + 200 ml milk",
+      "Double espresso + 60 ml silky microfoam in a 5 oz cup",
+      "Triple espresso + 250 ml hot water",
+      "Single espresso + 15 ml foam"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Cortado cuts a rich double espresso with 60 ml of silky steamed milk in a 5 oz cup/glass."
+  },
+  {
+    "id": "q060",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Which serving utensil is MANDATORY alongside a straw when serving Blended Mocha, Java Chips Frappe, Browniccino, or Oreo Cookies Shake?",
+    "image": null,
+    "options": [
+      "Demitasse spoon",
+      "Long spoon",
+      "Fork",
+      "Cupping spoon"
+    ],
+    "correctIndex": 1,
+    "explanation": "The manual explicitly mandates a long spoon for thick whipped-cream/ice-cream blended beverages."
+  },
+  {
+    "id": "q061",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What are the four classic dry ingredients in Java's Signature Mocha Powder?",
+    "image": null,
+    "options": [
+      "Cocoa powder, icing sugar, Coffee-Mate, and milk powder",
+      "Espresso grounds, brown sugar, cinnamon, and flour",
+      "Dark chocolate bars, salt, vanilla, and starch",
+      "Matcha, honey, cocoa, and oats"
+    ],
+    "correctIndex": 0,
+    "explanation": "Page 3 of the training manual specifies: Cocoa Powder, Icing Sugar, Coffee-Mate, and Milk Powder."
+  },
+  {
+    "id": "q062",
+    "categories": [
+      "intermediate_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "When making a Java Chips Frappe (Updated Recipe), why are 35 g of chocolate chips added AFTER initial blending and pulsed for only 5 seconds?",
+    "image": null,
+    "options": [
+      "To melt them completely into liquid",
+      "To preserve a signature chunky chocolate chip texture instead of pulverizing them",
+      "To cool down the Lungo",
+      "Because blenders cannot hold ice and chips together"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pulsing the 35 g chocolate chips for just 5 seconds at the end creates signature crunchy bites while 5 g garnishes the whipped cream."
+  },
+  {
+    "id": "q063",
+    "categories": [
+      "intermediate_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "In the Café Americano & Long Black standard, why is espresso extracted ON TOP OF hot water rather than pouring hot water over espresso?",
+    "image": null,
+    "options": [
+      "To cool the drink instantly",
+      "Extracting directly onto hot water preserves the aromatic golden crema intact on the surface",
+      "It doubles the caffeine",
+      "It makes the glass cleaner"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pulling espresso atop hot water leaves velvety crema floating undisturbed rather than blasting it apart with a hot water tap."
+  },
+  {
+    "id": "q064",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What sweet dairy ingredient gives a Spanish Iced Latte its signature creamy richness?",
+    "image": null,
+    "options": [
+      "Whipped cream only",
+      "25 ml sweetened condensed milk dissolved into chilled milk before adding ice and doppio",
+      "Yogurt",
+      "Butter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spanish Iced Latte dissolves 25 ml condensed milk thoroughly with 25 ml chilled milk first, then layers ice, remaining 125 ml milk, and doppio."
+  },
+  {
+    "id": "q065",
+    "categories": [
+      "intermediate_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "calculation",
+    "prompt": "A recipe scales a V60 from 20 g coffee (1:16 ratio = 320 ml water) up to 30 g coffee at the same 1:16 ratio. How much hot water do you need?",
+    "image": null,
+    "options": [
+      "400 ml",
+      "450 ml",
+      "480 ml",
+      "520 ml"
+    ],
+    "correctIndex": 2,
+    "explanation": "30 g × 16 = 480 ml hot water maintains the exact 1:16 V60 brew ratio."
+  },
+  {
+    "id": "q066",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "What are the two core ingredients in an Italian Espresso Affogato?",
+    "image": null,
+    "options": [
+      "Double espresso and steamed milk",
+      "1 scoop (80–90 g) vanilla ice cream drowned with a fresh hot shot of espresso",
+      "Cold brew and tonic water",
+      "Espresso and 10 g whipped cream"
+    ],
+    "correctIndex": 1,
+    "explanation": "Affogato ('drowned') pairs 80–90 g firm vanilla ice cream/gelato with a hot single shot of espresso poured over top."
+  },
+  {
+    "id": "q067",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Which espresso drink consists of a single shot of espresso topped with 10 g of whipped cream in a demitasse cup?",
+    "image": null,
+    "options": [
+      "Espresso Macchiato",
+      "Espresso Con Panna",
+      "Piccolo Latte",
+      "Cortado"
+    ],
+    "correctIndex": 1,
+    "explanation": "Espresso Con Panna ('with cream') crowns a hot single shot of espresso with 10 g of chilled whipped cream."
+  },
+  {
+    "id": "q068",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes",
+      "cafe_operations"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "According to standardized café presentation etiquette, on which side of the customer should the ceramic cup handle and spoon always be placed?",
+    "image": null,
+    "options": [
+      "Left-hand side",
+      "Right-hand side",
+      "Facing directly away at 12 o'clock",
+      "Inside the cup"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard hospitality etiquette places both the cup handle and teaspoon neatly on the customer's right-hand side."
+  },
+  {
+    "id": "q069",
+    "categories": [
+      "intermediate_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the proper first step before adding milk to a hot or iced Matcha Latte?",
+    "image": null,
+    "options": [
+      "Dump dry matcha directly into cold iced milk",
+      "Whisk matcha powder thoroughly with 30–50 ml hot (75–80 °C) water until smooth and lump-free",
+      "Extract matcha through the espresso portafilter",
+      "Boil matcha at 100 °C for 5 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Whisking matcha with 75–80 °C water creates a glossy, lump-free suspension without scorching delicate green tea aromatics."
+  },
+  {
+    "id": "q070",
+    "categories": [
+      "beginner_barista",
+      "brewing_methods",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "calculation",
+    "prompt": "In the standardized V60 recipe (20 g coffee, 320 ml water at 1:16), how much water is poured during the 45-second First Pour (Blooming)?",
+    "image": null,
+    "options": [
+      "20 ml (1× dose)",
+      "60 ml (3× dose)",
+      "160 ml (8× dose)",
+      "320 ml all at once"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blooming pours 3× the coffee weight (20 g × 3 = 60 ml) for 45 seconds to saturate grounds and release CO₂ gas."
+  },
+  {
+    "id": "q071",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the recommended grind size and steep time for Cold Brew immersion concentrate (1:8 ratio)?",
+    "image": null,
+    "options": [
+      "Extra-fine powder for 2 minutes",
+      "Fine espresso grind for 30 minutes",
+      "Extra-coarse grind steeped for 14–18 hours in cold water",
+      "Medium grind boiled for 10 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cold water extracts slowly, so Cold Brew relies on extra-coarse grounds steeping 14–18 hours for sweet, low-acid clarity."
+  },
+  {
+    "id": "q072",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "When brewing with a stovetop Moka Pot, why do baristas pre-fill the bottom chamber with hot (~90 °C) water instead of cold tap water?",
+    "image": null,
+    "options": [
+      "Cold water cannot boil in aluminum",
+      "Pre-heated water shortens stove time so dry grounds aren't baked inside a scorching metal basket before brewing begins",
+      "It increases pressure to 9 Bar",
+      "It eliminates the need for a gasket"
+    ],
+    "correctIndex": 1,
+    "explanation": "Starting with hot water prevents the dry coffee grounds from roasting against hot metal for 5+ minutes, dramatically reducing burnt metallic bitterness."
+  },
+  {
+    "id": "q073",
+    "categories": [
+      "beginner_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Which brewing method requires an ultra-fine, flour-like powder grind (<150 µm) brewed unfiltered in a small copper pot?",
+    "image": null,
+    "options": [
+      "French Press",
+      "Chemex",
+      "Turkish Coffee (Cezve / Ibrik)",
+      "Cold Brew"
+    ],
+    "correctIndex": 2,
+    "explanation": "Turkish coffee uses extra-fine powdered coffee heated gently with water (never hard-boiled) until thick foam rises."
+  },
+  {
+    "id": "q074",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the standard coffee-to-water ratio for AeroPress and French Press in the Barista Training Handbook?",
+    "image": null,
+    "options": [
+      "1:2.5",
+      "1:8",
+      "1:14 (20 g coffee : ~280 ml water)",
+      "1:25"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both AeroPress and French Press in the handbook standardize on a rich 1:14 ratio (~20 g coffee : 280 ml water) with a 45-second bloom."
+  },
+  {
+    "id": "q075",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Why should you decant French Press coffee immediately into a server or cups after plunging?",
+    "image": null,
+    "options": [
+      "Because the glass carafe will shatter",
+      "Coffee grounds remain submerged at the bottom and continue extracting into bitter, muddy sludge if left sitting",
+      "To increase sediment",
+      "To chill the coffee rapidly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Even below the mesh plunger, water remains in contact with coffee grounds; immediate decanting locks in clean sweetness."
+  },
+  {
+    "id": "q076",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "When placing a folded paper filter inside a Chemex carafe, where must the triple-layer side sit?",
+    "image": null,
+    "options": [
+      "Opposite the spout",
+      "Bridging across the pouring spout air channel so steam/air escapes freely without stalling",
+      "Torn off before brewing",
+      "Folded flat at the bottom"
+    ],
+    "correctIndex": 1,
+    "explanation": "The stiff 3-ply side resists collapsing into the Chemex spout groove, keeping the air vent open for smooth drawdown."
+  },
+  {
+    "id": "q077",
+    "categories": [
+      "beginner_barista",
+      "brewing_methods",
+      "professional_exam"
+    ],
+    "difficulty": "Beginner",
+    "type": "matchPairs",
+    "prompt": "Match each brewing method with its ideal grind size range:",
+    "pairs": [
+      {
+        "left": "Turkish Cezve",
+        "right": "Extra-fine powder (flour-like)"
+      },
+      {
+        "left": "Hario V60 Pour-Over",
+        "right": "Medium-fine to Medium"
+      },
+      {
+        "left": "French Press / Cold Brew",
+        "right": "Coarse to Extra-coarse (sea salt)"
+      }
+    ],
+    "explanation": "Matching particle size to contact time and filter type is the foundation of balanced extraction."
+  },
+  {
+    "id": "q078",
+    "categories": [
+      "intermediate_barista",
+      "coffee_troubleshooting",
+      "espresso"
+    ],
+    "difficulty": "Intermediate",
+    "type": "scenario",
+    "prompt": "SCENARIO: Your morning double espresso (18 g in → 40 g out) pulls in 16 seconds, looks pale and watery, and tastes sharply sour. What is the diagnosis & first fix?",
+    "image": null,
+    "options": [
+      "Over-extracted — grind coarser",
+      "Under-extracted — grind finer (while burrs run), purge retention, and re-pull",
+      "Milk is too hot — use chilled pitcher",
+      "Boiler is too cold — drop temp to 82 °C"
+    ],
+    "correctIndex": 1,
+    "explanation": "A fast 16-second sour shot is classic under-extraction. Grinding finer increases puck resistance, slowing flow toward 25–30 seconds and unlocking sweetness."
+  },
+  {
+    "id": "q079",
+    "categories": [
+      "intermediate_barista",
+      "coffee_troubleshooting",
+      "espresso"
+    ],
+    "difficulty": "Intermediate",
+    "type": "scenario",
+    "prompt": "SCENARIO: Your espresso drips very slowly (45 seconds for 36 g), looks dark and sluggish, and leaves a harsh, bitter, dry ash aftertaste. What should you adjust first?",
+    "image": null,
+    "options": [
+      "Grind coarser and purge retention",
+      "Grind much finer",
+      "Increase brew temp to 96 °C",
+      "Use a smaller cup"
+    ],
+    "correctIndex": 0,
+    "explanation": "A slow 45-second bitter shot is over-extracted due to excessive puck resistance. Grinding coarser speeds flow back into the sweet 25–30 s window."
+  },
+  {
+    "id": "q080",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting",
+      "professional_exam"
+    ],
+    "difficulty": "Advanced",
+    "type": "scenario",
+    "prompt": "SCENARIO: A guest complains their latte has big, stiff, soapy bubbles on top that don't pour cleanly into latte art. What caused this during steaming?",
+    "image": null,
+    "options": [
+      "Purging the steam wand before steaming",
+      "Tip held too high splashing big bubbles or stretching milk after it was already hot (>40 °C) without enough vortex rolling",
+      "Using cold 4 °C whole milk",
+      "Stopping at 60 °C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Macro-bubbles occur when the wand tip breaches the surface aggressively or introduces air too late without sufficient submerged vortex texturing."
+  },
+  {
+    "id": "q081",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting"
+    ],
+    "difficulty": "Advanced",
+    "type": "scenario",
+    "prompt": "SCENARIO: Watching a bottomless portafilter, coffee sprays sideways in tiny jets and blonds rapidly on one half of the basket while tasting both sour AND dry/astringent. What is happening?",
+    "image": null,
+    "options": [
+      "Perfect extraction",
+      "Channeling caused by uneven clumps, crooked tamping, or post-tamp portafilter tapping",
+      "Too little caffeine",
+      "Low steam boiler pressure"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sideways spritzers and split blonding are classic visual signatures of channeling. Fix with thorough WDT distribution and a strictly level tamp."
+  },
+  {
+    "id": "q082",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting",
+      "professional_exam"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "What is the SCA target Extraction Yield (EY %) sweet spot for balanced coffee?",
+    "image": null,
+    "options": [
+      "8–12%",
+      "18–22%",
+      "30–35%",
+      "50–60%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because only ~30% of roasted coffee is soluble, extracting 18–22% by dry mass captures sweet sugars and pleasant acidity while leaving harsh bitter tannins behind."
+  },
+  {
+    "id": "q083",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting"
+    ],
+    "difficulty": "Advanced",
+    "type": "calculation",
+    "prompt": "Calculate the Extraction Yield (EY %) for a V60 brew: 20 g coffee dose → 300 g brewed beverage weight measuring 1.35% TDS.",
+    "image": null,
+    "options": [
+      "16.5%",
+      "18.0%",
+      "20.25%",
+      "24.5%"
+    ],
+    "correctIndex": 2,
+    "explanation": "EY % = (300 g × 1.35%) ÷ 20 g = 405 ÷ 20 = 20.25% — right in the sweet spot!"
+  },
+  {
+    "id": "q084",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting",
+      "professional_exam"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "Which water mineral ion is most famous for binding fruity, sweet aromatic compounds during coffee extraction without forming severe boiler limescale?",
+    "image": null,
+    "options": [
+      "Chlorine (Cl₂)",
+      "Magnesium (Mg²⁺)",
+      "Sodium (Na⁺)",
+      "Lead (Pb²⁺)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Magnesium ions bind strongly to sweet/fruity flavor molecules, whereas excess Calcium combined with high alkalinity builds hard boiler scale."
+  },
+  {
+    "id": "q085",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "What happens if a café feeds pure 0 ppm distilled / un-remineralized RO water into a commercial espresso machine?",
+    "image": null,
+    "options": [
+      "It makes the sweetest espresso possible",
+      "Coffee tastes flat/sour AND ultra-pure water aggressively corrodes copper/brass boilers and fools water-level sensors",
+      "Boiler pressure hits 20 bar",
+      "Milk foams twice as fast"
+    ],
+    "correctIndex": 1,
+    "explanation": "Water needs balanced minerals (75–150 ppm TDS) both to extract coffee flavors and to remain electrically conductive and non-corrosive inside boilers."
+  },
+  {
+    "id": "q086",
+    "categories": [
+      "advanced_barista",
+      "coffee_troubleshooting"
+    ],
+    "difficulty": "Advanced",
+    "type": "scenario",
+    "prompt": "SCENARIO: A pour-over V60 tastes BOTH watery/weak AND dry/bitter at the same time. Which two adjustments fix it?",
+    "image": null,
+    "options": [
+      "Use more water and grind finer",
+      "Tighten brew ratio (less water per gram of coffee for strength) AND grind coarser (to reduce bitter over-extraction)",
+      "Use cold 70 °C water",
+      "Double the paper filters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Separating Strength (ratio) from Extraction (grind) solves dual-symptom issues cleanly: tighter ratio boosts strength while coarser grind removes bitterness."
+  },
+  {
+    "id": "q087",
+    "categories": [
+      "cafe_operations",
+      "professional_exam"
+    ],
+    "difficulty": "Professional",
+    "type": "singleChoice",
+    "prompt": "What does the inventory acronym 'FIFO' stand for in café stock management?",
+    "image": null,
+    "options": [
+      "Fast Infusion, Fast Output",
+      "First In, First Out",
+      "Fine Input, Fine Output",
+      "Filter Inside, Foam Outside"
+    ],
+    "correctIndex": 1,
+    "explanation": "First In, First Out ensures older milk, roasted coffee bags, and pastries are used before newer deliveries so nothing spoils."
+  },
+  {
+    "id": "q088",
+    "categories": [
+      "cafe_operations",
+      "beginner_barista"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "Why do specialty cafés enforce the 'Three-Cloth Rule' on the espresso bar?",
+    "image": null,
+    "options": [
+      "To color-coordinate with aprons",
+      "To keep steam-wand sanitizer cloth, dry portafilter cloth, and counter cloth strictly separate for food hygiene",
+      "To polish stainless steel faster",
+      "To dry freshly washed beans"
+    ],
+    "correctIndex": 1,
+    "explanation": "Separating cloths prevents dairy bacteria from entering coffee baskets and stops abrasive coffee grounds from contaminating steam wands."
+  },
+  {
+    "id": "q089",
+    "categories": [
+      "cafe_operations",
+      "professional_exam"
+    ],
+    "difficulty": "Professional",
+    "type": "singleChoice",
+    "prompt": "What is the safe cold-storage temperature range for keeping fresh dairy milk out of the foodborne 'Temperature Danger Zone'?",
+    "image": null,
+    "options": [
+      "1–4 °C (34–40 °F)",
+      "8–12 °C",
+      "15–20 °C",
+      "-10 °C frozen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dairy must be held strictly between 1–4 °C; bacteria proliferate rapidly in the 5–60 °C danger zone."
+  },
+  {
+    "id": "q090",
+    "categories": [
+      "cafe_operations",
+      "professional_exam"
+    ],
+    "difficulty": "Professional",
+    "type": "scenario",
+    "prompt": "SCENARIO: A customer politely returns their cappuccino saying it tastes bitter and burnt. Using the L.A.S.T. hospitality framework, what is the best response?",
+    "image": null,
+    "options": [
+      "Explain why your grinder settings are mathematically correct",
+      "Listen empathetically, Apologize warmly, Solve immediately by remaking a fresh calibrated cup, and Thank them for the feedback",
+      "Charge them for a second cup",
+      "Tell them cappuccinos are supposed to taste burnt"
+    ],
+    "correctIndex": 1,
+    "explanation": "L.A.S.T. (Listen, Apologize, Solve, Thank) transforms service hiccups into standout hospitality and repeat guests."
+  },
+  {
+    "id": "q091",
+    "categories": [
+      "cafe_operations",
+      "professional_exam"
+    ],
+    "difficulty": "Professional",
+    "type": "multiSelect",
+    "prompt": "Select ALL essential steps of a proper Commercial Espresso Machine Closing Routine:",
+    "options": [
+      "Chemical backflush every group head with blind basket & espresso detergent",
+      "Run multiple pure-water rinse backflushes afterward",
+      "Soak metal portafilter heads and baskets (keeping wood handles dry)",
+      "Soak steam wand tips in milk-cleaner solution and purge clean",
+      "Pour soapy water directly into the burr coffee grinder chamber"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Never pour water into coffee grinder burrs—only wash the detached empty bean hopper and dry it completely before reinstalling."
+  },
+  {
+    "id": "q092",
+    "categories": [
+      "cafe_operations",
+      "beginner_barista"
+    ],
+    "difficulty": "Beginner",
+    "type": "trueFalse",
+    "prompt": "When serving hot beverages in takeaway cups or ceramic mugs, baristas should hold the cup by its lower body or handle and never touch the drinking rim.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Never touching the rim or inner lip of any cup or lid is a non-negotiable food sanitation and professionalism standard."
+  },
+  {
+    "id": "q093",
+    "categories": [
+      "cafe_operations",
+      "intermediate_barista"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "How should a café prevent allergen cross-contact when a guest orders an Oat Milk or Almond Milk Latte?",
+    "image": null,
+    "options": [
+      "Use a dedicated labeled/color-coded pitcher for plant milk, purge & wipe steam wand thoroughly before and after, and announce the milk type at handoff",
+      "Rinse a dairy pitcher quickly with cold water only",
+      "Steam dairy and oat milk together",
+      "Allergen cross-contact is impossible with hot steam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dedicated color-coded pitchers and rigorous wand purging/sanitizing protect guests with dairy, soy, or tree-nut allergies."
+  },
+  {
+    "id": "q094",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "calculation",
+    "prompt": "Using the handbook's quick unit conversion standards, 1 US fluid ounce equals approximately how many milliliters?",
+    "image": null,
+    "options": [
+      "15.0 ml",
+      "29.6 ml",
+      "45.0 ml",
+      "60.0 ml"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 fl oz ≈ 29.6 ml (and 1 oz weight ≈ 28.35 grams; 0 °C = 32 °F)."
+  },
+  {
+    "id": "q095",
+    "categories": [
+      "intermediate_barista",
+      "milk_steaming",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "calculation",
+    "prompt": "Convert 65 °C (target Café Latte steaming temperature) into Fahrenheit (°F):",
+    "image": null,
+    "options": [
+      "115 °F",
+      "130 °F",
+      "149 °F",
+      "175 °F"
+    ],
+    "correctIndex": 2,
+    "explanation": "(65 × 9/5) + 32 = 117 + 32 = 149 °F, right at the top of the 130–150 °F Regular steaming sweet spot!"
+  },
+  {
+    "id": "q096",
+    "categories": [
+      "intermediate_barista",
+      "espresso"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "What is the visual appearance of a well-extracted espresso shot pouring from a bottomless portafilter?",
+    "image": null,
+    "options": [
+      "Fast pale watery stream spraying in three directions",
+      "Dark slow drips stopping after 10 seconds",
+      "A single centered, glossy, honey-like cone with warm tiger striping and no spritzers",
+      "Clear colorless water"
+    ],
+    "correctIndex": 2,
+    "explanation": "A cohesive central syrupy stream with rich hazelnut tiger striping confirms even puck saturation and clean 9-bar extraction."
+  },
+  {
+    "id": "q097",
+    "categories": [
+      "advanced_barista",
+      "coffee_knowledge"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "Which sensory defect in green/roasted coffee produces a sharp medicinal, band-aid, or iodine flavor?",
+    "image": null,
+    "options": [
+      "Quaker defect",
+      "Phenolic (Rio) defect",
+      "Baked roast defect",
+      "Stale oxidation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phenolic (Rioy) defects stem from microbial contamination (trichloroanisole) during wet processing or storage and taint cups with harsh medicinal notes."
+  },
+  {
+    "id": "q098",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods"
+    ],
+    "difficulty": "Intermediate",
+    "type": "calculation",
+    "prompt": "How much coffee is typically required to brew a 2.0-liter commercial Batch Brew at the standard 60 g/L (1:16.7) specialty ratio?",
+    "image": null,
+    "options": [
+      "60 g",
+      "90 g",
+      "120 g",
+      "200 g"
+    ],
+    "correctIndex": 2,
+    "explanation": "60 g/L × 2.0 L = 120 g of medium-coarse coffee for balanced batch brew sweetness."
+  },
+  {
+    "id": "q099",
+    "categories": [
+      "beginner_barista",
+      "latte_art"
+    ],
+    "difficulty": "Beginner",
+    "type": "imageIdentify",
+    "prompt": "Identify the latte art design illustrated below:",
+    "image": "assets/illustrations/latte_stacked_tulip.svg",
+    "options": [
+      "Graceful Swan",
+      "5-Stack Tulip",
+      "Classic Heart",
+      "Etched Caramel Crosshatch"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 5-Stack Tulip layers five progressively smaller white lobes tightly inside each other before a clean central pull-through."
+  },
+  {
+    "id": "q100",
+    "categories": [
+      "beginner_barista",
+      "coffee_equipment"
+    ],
+    "difficulty": "Beginner",
+    "type": "imageIdentify",
+    "prompt": "Identify the specialty brewing device shown below:",
+    "image": "assets/illustrations/brew_aeropress.svg",
+    "options": [
+      "AeroPress",
+      "Moka Pot",
+      "Hario V60",
+      "Commercial Grinder"
+    ],
+    "correctIndex": 0,
+    "explanation": "The AeroPress combines full immersion steeping with gentle hand-driven air pressure through a paper or metal micro-filter."
+  },
+  {
+    "id": "q101",
+    "categories": [
+      "intermediate_barista",
+      "espresso",
+      "coffee_troubleshooting"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "Why should a barista ALWAYS stir a fresh espresso shot with a spoon before tasting during morning dial-in?",
+    "image": null,
+    "options": [
+      "To destroy the crema",
+      "Espresso stratifies from intensely dense bitter-sweet syrupy bottom to lighter aromatic top; stirring reveals true balanced flavor",
+      "To cool it to room temperature",
+      "To dissolve whole coffee beans"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unstirred espresso tastes different on the first sip versus the last sip; stirring homogenizes layers for accurate calibration."
+  },
+  {
+    "id": "q102",
+    "categories": [
+      "advanced_barista",
+      "coffee_knowledge",
+      "coffee_beans"
+    ],
+    "difficulty": "Advanced",
+    "type": "singleChoice",
+    "prompt": "What is the key difference between Washed, Honey, and Natural coffee processing?",
+    "image": null,
+    "options": [
+      "Roast temperature only",
+      "How much coffee cherry skin and sweet mucilage remain on the bean during drying",
+      "Whether beans are grown indoors or outdoors",
+      "Grind size at the farm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Washed removes all mucilage before drying; Honey dries with controlled mucilage attached; Natural dries the entire intact cherry."
+  },
+  {
+    "id": "q103",
+    "categories": [
+      "beginner_barista",
+      "coffee_recipes"
+    ],
+    "difficulty": "Beginner",
+    "type": "singleChoice",
+    "prompt": "In the Barista Training Handbook, what is the standard Takeaway cup volume range for a 'Grande (G)' cup?",
+    "image": null,
+    "options": [
+      "6–11 oz",
+      "12–15 oz",
+      "16–19 oz",
+      "20–22 oz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Manual Cup Size Standards: S (Short/Small) 6–11 oz, T (Tall) 12–15 oz, G (Grande) 16–19 oz, V (Venti) 20–22 oz."
+  },
+  {
+    "id": "q104",
+    "categories": [
+      "intermediate_barista",
+      "milk_steaming"
+    ],
+    "difficulty": "Intermediate",
+    "type": "singleChoice",
+    "prompt": "When using a milk thermometer, why should you shut off the steam valve 3–4 °C BEFORE reaching your target temperature?",
+    "image": null,
+    "options": [
+      "Thermometers always read backwards",
+      "Thermal carryover continues raising milk temperature 3–5 °C after steam shuts off",
+      "Cold air heats milk further",
+      "Pitchers shrink when hot"
+    ],
+    "correctIndex": 1,
+    "explanation": "Residual heat from steam turbulence and the metal pitcher creates ~3–5 °C of carryover—stopping at ~61 °C lands smoothly at 65 °C."
+  },
+  {
+    "id": "q105",
+    "categories": [
+      "intermediate_barista",
+      "brewing_methods",
+      "coffee_recipes"
+    ],
+    "difficulty": "Intermediate",
+    "type": "orderSteps",
+    "prompt": "Arrange the standardized 3-Pour Hario V60 recipe steps in exact chronological order:",
+    "correctOrder": [
+      "Place paper filter in V60, rinse with hot water, and discard rinse water",
+      "Dose 20 g medium-coarse coffee and bloom with 60 ml water for 45 seconds",
+      "Pour 130 ml second pour cleanly in concentric circles (0:45–1:35)",
+      "Pour remaining 130 ml third pour to finish drawdown around 3:00–3:30"
+    ],
+    "explanation": "Rinsing removes papery flavor and preheats glass, blooming releases CO₂, and split pours maintain stable slurry temperature and even extraction."
+  }
+]
