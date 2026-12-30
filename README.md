@@ -9,6 +9,12 @@
   A complete, production-quality, <strong>100% offline-first</strong> Flutter mobile application designed to train learners from absolute beginner to professional specialty barista — with zero login, zero user account, zero backend dependency, and zero locked content.
 </p>
 
+<p align="center">
+  <a href="https://sandipbhandari07.github.io/barista-academy/">Live Showcase</a> &bull;
+  <a href="https://sandipbhandari07.github.io/barista-academy/privacy-policy.html">Privacy Policy</a> &bull;
+  <a href="https://github.com/sandipbhandari07/barista-academy/releases">Releases</a>
+</p>
+
 ---
 
 ## App Output Showcase
