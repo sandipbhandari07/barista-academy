@@ -450,8 +450,10 @@ class _GrindSizeComparisonWidgetState extends State<GrindSizeComparisonWidget> {
                 const Icon(Icons.grain_rounded,
                     color: AppColors.caramel, size: 18),
                 const SizedBox(width: 6),
-                Text('Interactive Grind-Size Particle Guide',
-                    style: theme.textTheme.titleSmall),
+                Expanded(
+                  child: Text('Interactive Grind-Size Particle Guide',
+                      style: theme.textTheme.titleSmall),
+                ),
               ],
             ),
             const SizedBox(height: 12),
@@ -490,18 +492,13 @@ class _GrindSizeComparisonWidgetState extends State<GrindSizeComparisonWidget> {
               ),
             ),
             const SizedBox(height: 12),
-            Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    '${g.label} (${g.microns})',
-                    style: theme.textTheme.titleSmall
-                        ?.copyWith(color: AppColors.caramel),
-                  ),
-                ),
-                Text(g.methods, style: theme.textTheme.labelSmall),
-              ],
+            Text(
+              '${g.label} (${g.microns})',
+              style: theme.textTheme.titleSmall
+                  ?.copyWith(color: AppColors.caramel),
             ),
+            const SizedBox(height: 3),
+            Text('Best For: ${g.methods}', style: theme.textTheme.labelSmall),
             const SizedBox(height: 4),
             Text('Tactile Feel: ${g.feel}', style: theme.textTheme.bodySmall),
             const SizedBox(height: 4),

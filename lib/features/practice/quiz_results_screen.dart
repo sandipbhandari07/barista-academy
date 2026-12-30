@@ -226,20 +226,36 @@ class _QuizResultsScreenState extends ConsumerState<QuizResultsScreen> {
                 children: [
                   Expanded(
                     child: OutlinedButton.icon(
+                      style: OutlinedButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 13),
+                      ),
                       onPressed: () => context.go('/practice'),
-                      icon: const Icon(Icons.grid_view_rounded, size: 18),
-                      label: const Text('All Quizzes'),
+                      icon: const Icon(Icons.grid_view_rounded, size: 17),
+                      label: const Text(
+                        'All Quizzes',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: FilledButton.icon(
+                      style: FilledButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 13),
+                      ),
                       onPressed: () => context.pushReplacement(
                         '/practice/session',
                         extra: widget.payload.config,
                       ),
-                      icon: const Icon(Icons.replay_rounded, size: 18),
-                      label: const Text('Retake Exam'),
+                      icon: const Icon(Icons.replay_rounded, size: 17),
+                      label: const Text(
+                        'Retake Exam',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
                 ],
@@ -248,25 +264,24 @@ class _QuizResultsScreenState extends ConsumerState<QuizResultsScreen> {
               const SizedBox(height: 22),
 
               // Answer Review
-              Row(
-                children: [
-                  Text('Review Answers', style: theme.textTheme.headlineSmall),
-                  const Spacer(),
-                  SegmentedButton<String>(
-                    segments: const [
-                      ButtonSegment(value: 'All', label: Text('All')),
-                      ButtonSegment(value: 'Correct', label: Text('Right')),
-                      ButtonSegment(value: 'Incorrect', label: Text('Wrong')),
-                    ],
-                    selected: {_reviewFilter},
-                    onSelectionChanged: (s) =>
-                        setState(() => _reviewFilter = s.first),
-                    showSelectedIcon: false,
-                    style: const ButtonStyle(
-                      visualDensity: VisualDensity.compact,
-                    ),
+              Text('Review Answers', style: theme.textTheme.headlineSmall),
+              const SizedBox(height: 10),
+              SizedBox(
+                width: double.infinity,
+                child: SegmentedButton<String>(
+                  segments: const [
+                    ButtonSegment(value: 'All', label: Text('All')),
+                    ButtonSegment(value: 'Correct', label: Text('Right')),
+                    ButtonSegment(value: 'Incorrect', label: Text('Wrong')),
+                  ],
+                  selected: {_reviewFilter},
+                  onSelectionChanged: (s) =>
+                      setState(() => _reviewFilter = s.first),
+                  showSelectedIcon: false,
+                  style: const ButtonStyle(
+                    visualDensity: VisualDensity.compact,
                   ),
-                ],
+                ),
               ),
               const SizedBox(height: 12),
 

@@ -69,8 +69,10 @@ class _UnitConverterScreenState extends State<UnitConverterScreen> {
                       const Icon(Icons.thermostat_rounded,
                           color: AppColors.caramel),
                       const SizedBox(width: 8),
-                      Text('Temperature (°C ↔ °F)',
-                          style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Temperature (°C ↔ °F)',
+                            style: theme.textTheme.titleSmall),
+                      ),
                     ],
                   ),
                   const SizedBox(height: 10),
@@ -148,7 +150,9 @@ class _UnitConverterScreenState extends State<UnitConverterScreen> {
               children: [
                 Icon(icon, color: AppColors.caramel),
                 const SizedBox(width: 8),
-                Text(title, style: theme.textTheme.titleSmall),
+                Expanded(
+                  child: Text(title, style: theme.textTheme.titleSmall),
+                ),
               ],
             ),
             const SizedBox(height: 10),

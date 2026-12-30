@@ -40,6 +40,9 @@ class ModuleDetailScreen extends ConsumerWidget {
               SliverAppBar(
                 expandedHeight: 220,
                 pinned: true,
+                backgroundColor: const Color(0xFF16181D),
+                foregroundColor: Colors.white,
+                iconTheme: const IconThemeData(color: Colors.white),
                 flexibleSpace: FlexibleSpaceBar(
                   titlePadding: const EdgeInsets.fromLTRB(52, 0, 18, 16),
                   title: Text(
@@ -47,7 +50,7 @@ class ModuleDetailScreen extends ConsumerWidget {
                     style: const TextStyle(
                       fontSize: 17,
                       fontWeight: FontWeight.w800,
-                      color: AppColors.white,
+                      color: Colors.white,
                     ),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -95,10 +98,16 @@ class ModuleDetailScreen extends ConsumerWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Row(
-                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
-                                Text('Module Progress',
-                                    style: theme.textTheme.titleSmall),
+                                Expanded(
+                                  child: Text(
+                                    'Module Progress',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: theme.textTheme.titleSmall,
+                                  ),
+                                ),
+                                const SizedBox(width: 8),
                                 Text(
                                   '$doneCount / ${mod.lessons.length} Lessons',
                                   style: theme.textTheme.labelMedium?.copyWith(
@@ -134,13 +143,13 @@ class ModuleDetailScreen extends ConsumerWidget {
                           progress.completedLessonIds.contains(les.id);
                       return Padding(
                         padding: const EdgeInsets.only(bottom: 10),
-                        child: InkWell(
-                          onTap: () {
-                            HapticService.light();
-                            context.push('/learn/lesson/${les.id}');
-                          },
-                          borderRadius: BorderRadius.circular(18),
-                          child: Card(
+                        child: Card(
+                          clipBehavior: Clip.antiAlias,
+                          child: InkWell(
+                            onTap: () {
+                              HapticService.light();
+                              context.push('/learn/lesson/${les.id}');
+                            },
                             child: Padding(
                               padding: const EdgeInsets.all(14),
                               child: Row(
@@ -280,12 +289,16 @@ class _ModuleHubCta extends StatelessWidget {
         child: Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
-            gradient: AppColors.caramelGradient,
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF1F2631), Color(0xFF12161D)],
+            ),
             borderRadius: BorderRadius.circular(18),
           ),
           child: Row(
             children: [
-              Icon(icon, color: AppColors.white, size: 28),
+              Icon(icon, color: const Color(0xFFD89C66), size: 26),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(
@@ -294,21 +307,21 @@ class _ModuleHubCta extends StatelessWidget {
                     Text(
                       title,
                       style: theme.textTheme.titleSmall?.copyWith(
-                        color: AppColors.white,
-                        fontWeight: FontWeight.w800,
+                        color: Colors.white,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                     Text(
                       subtitle,
                       style: const TextStyle(
-                        color: Color(0xFFFDF5EC),
+                        color: Color(0xFFCBD4DF),
                         fontSize: 12,
                       ),
                     ),
                   ],
                 ),
               ),
-              const Icon(Icons.arrow_forward_rounded, color: AppColors.white),
+              const Icon(Icons.arrow_forward_rounded, color: Colors.white),
             ],
           ),
         ),

@@ -124,14 +124,24 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen> {
             child: Column(
               children: [
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text('${_queue.length} cards remaining',
-                        style: theme.textTheme.labelMedium),
-                    Text(
-                      'Known: $_knownInSession • Repeat: $_difficultInSession',
-                      style: theme.textTheme.labelMedium
-                          ?.copyWith(color: AppColors.caramel),
+                    Expanded(
+                      child: Text(
+                        '${_queue.length} cards left',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: theme.textTheme.labelMedium,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Flexible(
+                      child: Text(
+                        'Known: $_knownInSession • Repeat: $_difficultInSession',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: theme.textTheme.labelMedium
+                            ?.copyWith(color: AppColors.caramel),
+                      ),
                     ),
                   ],
                 ),
@@ -329,22 +339,34 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen> {
                         style: OutlinedButton.styleFrom(
                           foregroundColor: AppColors.cherryRoast,
                           side: const BorderSide(color: AppColors.cherryRoast),
+                          padding: const EdgeInsets.symmetric(
+                              horizontal: 10, vertical: 13),
                         ),
                         onPressed: () => _gradeCurrent(isKnown: false),
-                        icon: const Icon(Icons.replay_rounded),
-                        label: const Text('Difficult (Repeat)'),
+                        icon: const Icon(Icons.replay_rounded, size: 18),
+                        label: const Text(
+                          'Repeat',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
                       ),
                     ),
-                    const SizedBox(width: 12),
+                    const SizedBox(width: 10),
                     Expanded(
                       child: FilledButton.icon(
                         style: FilledButton.styleFrom(
                           backgroundColor: AppColors.matchaSage,
-                          foregroundColor: AppColors.white,
+                          foregroundColor: Colors.white,
+                          padding: const EdgeInsets.symmetric(
+                              horizontal: 10, vertical: 13),
                         ),
                         onPressed: () => _gradeCurrent(isKnown: true),
-                        icon: const Icon(Icons.check_rounded),
-                        label: const Text('Mark Known'),
+                        icon: const Icon(Icons.check_rounded, size: 18),
+                        label: const Text(
+                          'Known',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
                       ),
                     ),
                   ],

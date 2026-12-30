@@ -86,13 +86,13 @@ class _RecipesScreenState extends ConsumerState<RecipesScreen> {
                     );
                     return Padding(
                       padding: const EdgeInsets.only(bottom: 10),
-                      child: InkWell(
-                        onTap: () {
-                          HapticService.light();
-                          context.push('/learn/recipe/${r.id}');
-                        },
-                        borderRadius: BorderRadius.circular(18),
-                        child: Card(
+                      child: Card(
+                        clipBehavior: Clip.antiAlias,
+                        child: InkWell(
+                          onTap: () {
+                            HapticService.light();
+                            context.push('/learn/recipe/${r.id}');
+                          },
                           child: Padding(
                             padding: const EdgeInsets.all(12),
                             child: Row(

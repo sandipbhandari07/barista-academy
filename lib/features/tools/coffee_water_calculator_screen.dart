@@ -75,16 +75,23 @@ class _CoffeeWaterCalculatorScreenState
               borderRadius: BorderRadius.circular(22),
             ),
             child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _metricCol('COFFEE', '${_coffeeGrams.toStringAsFixed(1)} g'),
-                const Text(':',
-                    style: TextStyle(
-                        color: Color(0xFFD89C66),
-                        fontSize: 28,
-                        fontWeight: FontWeight.w800)),
-                _metricCol('WATER', '${_waterMl.round()} ml'),
-                _metricCol('RATIO', '1:${_ratio.toStringAsFixed(1)}'),
+                Expanded(
+                  child: _metricCol(
+                      'COFFEE', '${_coffeeGrams.toStringAsFixed(1)} g'),
+                ),
+                const Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 4),
+                  child: Text(':',
+                      style: TextStyle(
+                          color: Color(0xFFD89C66),
+                          fontSize: 24,
+                          fontWeight: FontWeight.w800)),
+                ),
+                Expanded(child: _metricCol('WATER', '${_waterMl.round()} ml')),
+                Expanded(
+                    child:
+                        _metricCol('RATIO', '1:${_ratio.toStringAsFixed(1)}')),
               ],
             ),
           ),
@@ -140,9 +147,14 @@ class _CoffeeWaterCalculatorScreenState
               child: Column(
                 children: [
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Coffee Weight', style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Coffee Weight',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.titleSmall),
+                      ),
+                      const SizedBox(width: 8),
                       Text('${_coffeeGrams.toStringAsFixed(1)} g',
                           style: theme.textTheme.titleSmall
                               ?.copyWith(color: AppColors.caramel)),
@@ -157,9 +169,14 @@ class _CoffeeWaterCalculatorScreenState
                   ),
                   const Divider(height: 20),
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Water Volume', style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Water Volume',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.titleSmall),
+                      ),
+                      const SizedBox(width: 8),
                       Text('${_waterMl.round()} ml',
                           style: theme.textTheme.titleSmall
                               ?.copyWith(color: AppColors.slateWater)),
@@ -174,9 +191,14 @@ class _CoffeeWaterCalculatorScreenState
                   ),
                   const Divider(height: 20),
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Brew Ratio', style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Brew Ratio',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.titleSmall),
+                      ),
+                      const SizedBox(width: 8),
                       Text('1 : ${_ratio.toStringAsFixed(1)}',
                           style: theme.textTheme.titleSmall
                               ?.copyWith(color: AppColors.caramel)),
@@ -231,12 +253,15 @@ class _CoffeeWaterCalculatorScreenState
           ),
         ),
         const SizedBox(height: 4),
-        Text(
-          value,
-          style: const TextStyle(
-            color: AppColors.white,
-            fontSize: 22,
-            fontWeight: FontWeight.w900,
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(
+            value,
+            style: const TextStyle(
+              color: AppColors.white,
+              fontSize: 20,
+              fontWeight: FontWeight.w900,
+            ),
           ),
         ),
       ],

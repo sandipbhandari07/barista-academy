@@ -9,6 +9,7 @@ import '../../core/utils/haptic_service.dart';
 import '../../data/models/flashcard_models.dart';
 import '../../data/models/quiz_models.dart';
 import '../../providers/app_providers.dart';
+import '../../shared/widgets/app_logo.dart';
 import '../../shared/widgets/apple_glass.dart';
 import '../../shared/widgets/metric_card.dart';
 import '../../shared/widgets/section_header.dart';
@@ -56,16 +57,7 @@ class ProgressScreen extends ConsumerWidget {
               padding: const EdgeInsets.all(20),
               child: Row(
                 children: [
-                  CircleAvatar(
-                    radius: 26,
-                    backgroundColor:
-                        theme.colorScheme.onPrimary.withValues(alpha: 0.14),
-                    child: Icon(
-                      Icons.local_cafe_rounded,
-                      color: theme.colorScheme.onPrimary,
-                      size: 26,
-                    ),
-                  ),
+                  const AppLogo(size: 48, borderRadius: 14),
                   const SizedBox(width: 14),
                   Expanded(
                     child: Column(
@@ -96,13 +88,15 @@ class ProgressScreen extends ConsumerWidget {
 
           const SizedBox(height: 16),
 
-          GridView.count(
+          GridView(
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
-            crossAxisCount: 2,
-            mainAxisSpacing: 10,
-            crossAxisSpacing: 10,
-            childAspectRatio: 1.4,
+            gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+              crossAxisCount: 2,
+              mainAxisSpacing: 10,
+              crossAxisSpacing: 10,
+              mainAxisExtent: 112,
+            ),
             children: [
               MetricCard(
                 label: 'Lessons Completed',
@@ -200,6 +194,7 @@ class ProgressScreen extends ConsumerWidget {
           const SizedBox(height: 20),
 
           Card(
+            clipBehavior: Clip.antiAlias,
             child: Column(
               children: [
                 ListTile(

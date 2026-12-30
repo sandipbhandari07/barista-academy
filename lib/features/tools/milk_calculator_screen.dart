@@ -143,9 +143,14 @@ class _MilkCalculatorScreenState extends State<MilkCalculatorScreen> {
               child: Column(
                 children: [
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Cup Size', style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Cup Size',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.titleSmall),
+                      ),
+                      const SizedBox(width: 8),
                       Text(
                         '${_cupOz.toStringAsFixed(1)} oz (${res.cupSizeMl.round()} ml)',
                         style: theme.textTheme.titleSmall
@@ -166,9 +171,14 @@ class _MilkCalculatorScreenState extends State<MilkCalculatorScreen> {
                   ),
                   const Divider(height: 20),
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Espresso Volume', style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Espresso Volume',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.titleSmall),
+                      ),
+                      const SizedBox(width: 8),
                       Text('${_espressoMl.round()} ml',
                           style: theme.textTheme.titleSmall
                               ?.copyWith(color: AppColors.caramel)),
@@ -184,10 +194,14 @@ class _MilkCalculatorScreenState extends State<MilkCalculatorScreen> {
                   ),
                   const Divider(height: 20),
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Desired Microfoam',
-                          style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text('Desired Microfoam',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.titleSmall),
+                      ),
+                      const SizedBox(width: 8),
                       Text('$_foamPercent%',
                           style: theme.textTheme.titleSmall
                               ?.copyWith(color: AppColors.caramel)),

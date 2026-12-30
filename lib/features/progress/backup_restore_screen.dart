@@ -108,17 +108,33 @@ class _BackupRestoreScreenState extends ConsumerState<BackupRestoreScreen> {
                     children: [
                       Expanded(
                         child: FilledButton.icon(
+                          style: FilledButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 10, vertical: 13),
+                          ),
                           onPressed: _busy ? null : _exportFile,
-                          icon: const Icon(Icons.save_alt_rounded, size: 18),
-                          label: const Text('Save Local File'),
+                          icon: const Icon(Icons.save_alt_rounded, size: 17),
+                          label: const Text(
+                            'Save File',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                          ),
                         ),
                       ),
                       const SizedBox(width: 10),
                       Expanded(
                         child: OutlinedButton.icon(
+                          style: OutlinedButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 10, vertical: 13),
+                          ),
                           onPressed: _busy ? null : _copyJson,
-                          icon: const Icon(Icons.copy_rounded, size: 18),
-                          label: const Text('Copy JSON'),
+                          icon: const Icon(Icons.copy_rounded, size: 17),
+                          label: const Text(
+                            'Copy JSON',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                          ),
                         ),
                       ),
                     ],

@@ -44,18 +44,17 @@ class LatteArtStudioScreen extends ConsumerWidget {
                   crossAxisCount: 2,
                   mainAxisSpacing: 12,
                   crossAxisSpacing: 12,
-                  childAspectRatio: 0.84,
+                  mainAxisExtent: 220,
                 ),
                 itemBuilder: (context, i) {
                   final p = patterns[i];
-                  return InkWell(
-                    onTap: () {
-                      HapticService.light();
-                      _openPatternSheet(context, p);
-                    },
-                    borderRadius: BorderRadius.circular(20),
-                    child: Card(
-                      clipBehavior: Clip.antiAlias,
+                  return Card(
+                    clipBehavior: Clip.antiAlias,
+                    child: InkWell(
+                      onTap: () {
+                        HapticService.light();
+                        _openPatternSheet(context, p);
+                      },
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [

@@ -30,12 +30,12 @@ class BrewingMethodsScreen extends ConsumerWidget {
               return Padding(
                 padding: const EdgeInsets.only(bottom: 12),
                 child: Card(
+                  clipBehavior: Clip.antiAlias,
                   child: InkWell(
                     onTap: () {
                       HapticService.light();
                       _openMethodDetail(context, m);
                     },
-                    borderRadius: BorderRadius.circular(20),
                     child: Padding(
                       padding: const EdgeInsets.all(14),
                       child: Row(
