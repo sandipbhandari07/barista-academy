@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://sandipbhandari07.github.io/barista-academy/">Live Showcase</a> &bull;
+  <a href="https://sandipbhandari07.github.io/barista-academy/Barista_Academy_Final_App_Development_Report.pdf">Final Development Report (PDF)</a> &bull;
   <a href="https://sandipbhandari07.github.io/barista-academy/privacy-policy.html">Privacy Policy</a> &bull;
   <a href="https://github.com/sandipbhandari07/barista-academy/releases">Releases</a>
 </p>
