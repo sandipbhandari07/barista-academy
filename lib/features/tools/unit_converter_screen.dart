@@ -25,13 +25,20 @@ class _UnitConverterScreenState extends State<UnitConverterScreen> {
     super.dispose();
   }
 
+  double _nonNegative(String raw) {
+    final parsed = double.tryParse(raw.trim());
+    if (parsed == null || !parsed.isFinite || parsed < 0) return 0;
+    return parsed;
+  }
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final grams = double.tryParse(_gramsCtrl.text) ?? 0;
-    final ml = double.tryParse(_mlCtrl.text) ?? 0;
-    final tempC = double.tryParse(_tempCCtrl.text) ?? 0;
-    final bar = double.tryParse(_barCtrl.text) ?? 0;
+    final grams = _nonNegative(_gramsCtrl.text);
+    final ml = _nonNegative(_mlCtrl.text);
+    final rawTemp = double.tryParse(_tempCCtrl.text.trim());
+    final tempC = (rawTemp == null || !rawTemp.isFinite) ? 0.0 : rawTemp;
+    final bar = _nonNegative(_barCtrl.text);
 
     return Scaffold(
       appBar: AppBar(title: const Text('Coffee Unit Converter')),

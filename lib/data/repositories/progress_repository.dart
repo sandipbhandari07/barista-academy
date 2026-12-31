@@ -61,25 +61,14 @@ class ProgressRepository {
       return;
     }
     final db = await _db.database;
-    final existing = await db.query(
-      'study_activity',
-      where: 'activity_date = ?',
-      whereArgs: [key],
+    await db.rawInsert(
+      '''
+      INSERT INTO study_activity (activity_date, events_count)
+      VALUES (?, 1)
+      ON CONFLICT(activity_date) DO UPDATE SET events_count = events_count + 1
+      ''',
+      [key],
     );
-    if (existing.isEmpty) {
-      await db.insert('study_activity', {
-        'activity_date': key,
-        'events_count': 1,
-      });
-    } else {
-      final count = (existing.first['events_count'] as int? ?? 0) + 1;
-      await db.update(
-        'study_activity',
-        {'events_count': count},
-        where: 'activity_date = ?',
-        whereArgs: [key],
-      );
-    }
   }
 
   Future<Set<String>> getCompletedLessonIds() async {
@@ -205,45 +194,58 @@ class ProgressRepository {
       return list.length;
     }
     final db = await _db.database;
-    final id = await db.insert('quiz_attempts', attempt.toDbMap());
     final nowIso = DateTime.now().toIso8601String();
+    final todayKey = _todayKey();
 
-    for (final entry in perQuestionCorrectness.entries) {
-      final qid = entry.key;
-      final isCorrect = entry.value;
-      final existing = await db.query(
-        'question_performance',
-        where: 'question_id = ?',
-        whereArgs: [qid],
-      );
-      if (existing.isEmpty) {
-        await db.insert('question_performance', {
-          'question_id': qid,
-          'attempts': 1,
-          'correct_count': isCorrect ? 1 : 0,
-          'wrong_count': isCorrect ? 0 : 1,
-          'last_was_correct': isCorrect ? 1 : 0,
-          'last_attempted_at': nowIso,
-        });
-      } else {
-        final row = existing.first;
-        await db.update(
+    final id = await db.transaction<int>((txn) async {
+      final attemptId = await txn.insert('quiz_attempts', attempt.toDbMap());
+
+      for (final entry in perQuestionCorrectness.entries) {
+        final qid = entry.key;
+        final isCorrect = entry.value;
+        final existing = await txn.query(
           'question_performance',
-          {
-            'attempts': (row['attempts'] as int? ?? 0) + 1,
-            'correct_count':
-                (row['correct_count'] as int? ?? 0) + (isCorrect ? 1 : 0),
-            'wrong_count':
-                (row['wrong_count'] as int? ?? 0) + (isCorrect ? 0 : 1),
-            'last_was_correct': isCorrect ? 1 : 0,
-            'last_attempted_at': nowIso,
-          },
           where: 'question_id = ?',
           whereArgs: [qid],
         );
+        if (existing.isEmpty) {
+          await txn.insert('question_performance', {
+            'question_id': qid,
+            'attempts': 1,
+            'correct_count': isCorrect ? 1 : 0,
+            'wrong_count': isCorrect ? 0 : 1,
+            'last_was_correct': isCorrect ? 1 : 0,
+            'last_attempted_at': nowIso,
+          });
+        } else {
+          final row = existing.first;
+          await txn.update(
+            'question_performance',
+            {
+              'attempts': (row['attempts'] as int? ?? 0) + 1,
+              'correct_count':
+                  (row['correct_count'] as int? ?? 0) + (isCorrect ? 1 : 0),
+              'wrong_count':
+                  (row['wrong_count'] as int? ?? 0) + (isCorrect ? 0 : 1),
+              'last_was_correct': isCorrect ? 1 : 0,
+              'last_attempted_at': nowIso,
+            },
+            where: 'question_id = ?',
+            whereArgs: [qid],
+          );
+        }
       }
-    }
-    await _recordActivityToday();
+
+      await txn.rawInsert(
+        '''
+        INSERT INTO study_activity (activity_date, events_count)
+        VALUES (?, 1)
+        ON CONFLICT(activity_date) DO UPDATE SET events_count = events_count + 1
+        ''',
+        [todayKey],
+      );
+      return attemptId;
+    });
     return id;
   }
 

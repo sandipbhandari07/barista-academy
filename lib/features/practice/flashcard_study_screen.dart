@@ -247,81 +247,92 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen> {
                                     ),
                                   ],
                                 ),
-                                child: Column(
-                                  mainAxisAlignment: MainAxisAlignment.center,
-                                  children: [
-                                    Container(
-                                      padding: const EdgeInsets.symmetric(
-                                        horizontal: 12,
-                                        vertical: 5,
-                                      ),
-                                      decoration: BoxDecoration(
-                                        color: (isBack
-                                                ? const Color(0xFFD89C66)
-                                                : theme.colorScheme.secondary)
-                                            .withValues(alpha: 0.16),
-                                        borderRadius: BorderRadius.circular(10),
-                                      ),
-                                      child: Text(
-                                        isBack
-                                            ? 'BARISTA ANSWER'
-                                            : 'TERM / CONCEPT',
-                                        style: TextStyle(
-                                          color: isBack
-                                              ? const Color(0xFFD89C66)
-                                              : theme.colorScheme.secondary,
-                                          fontSize: 11,
-                                          fontWeight: FontWeight.w800,
-                                          letterSpacing: 1.0,
-                                        ),
-                                      ),
-                                    ),
-                                    const SizedBox(height: 22),
-                                    Text(
-                                      isBack ? card.back : card.front,
-                                      textAlign: TextAlign.center,
-                                      style: isBack
-                                          ? theme.textTheme.titleMedium
-                                              ?.copyWith(
-                                              color: AppColors.white,
-                                              height: 1.5,
-                                            )
-                                          : theme.textTheme.displaySmall,
-                                    ),
-                                    if (!isBack && card.hint.isNotEmpty) ...[
-                                      const SizedBox(height: 20),
-                                      if (_showHint)
-                                        Text(
-                                          'Hint: ${card.hint}',
-                                          style: theme.textTheme.bodySmall
-                                              ?.copyWith(
-                                            color: AppColors.caramel,
-                                            fontStyle: FontStyle.italic,
+                                child: Center(
+                                  child: SingleChildScrollView(
+                                    child: Column(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      mainAxisSize: MainAxisSize.min,
+                                      children: [
+                                        Container(
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 12,
+                                            vertical: 5,
                                           ),
-                                        )
-                                      else
-                                        TextButton.icon(
-                                          onPressed: () =>
-                                              setState(() => _showHint = true),
-                                          icon: const Icon(
-                                              Icons.lightbulb_outline_rounded,
-                                              size: 16),
-                                          label: const Text('Show Hint'),
+                                          decoration: BoxDecoration(
+                                            color: (isBack
+                                                    ? const Color(0xFFD89C66)
+                                                    : theme
+                                                        .colorScheme.secondary)
+                                                .withValues(alpha: 0.16),
+                                            borderRadius:
+                                                BorderRadius.circular(10),
+                                          ),
+                                          child: Text(
+                                            isBack
+                                                ? 'BARISTA ANSWER'
+                                                : 'TERM / CONCEPT',
+                                            style: TextStyle(
+                                              color: isBack
+                                                  ? const Color(0xFFD89C66)
+                                                  : theme.colorScheme.secondary,
+                                              fontSize: 11,
+                                              fontWeight: FontWeight.w800,
+                                              letterSpacing: 1.0,
+                                            ),
+                                          ),
                                         ),
-                                    ],
-                                    const SizedBox(height: 18),
-                                    Text(
-                                      isBack
-                                          ? 'Tap to see front'
-                                          : 'Tap card to reveal answer',
-                                      style: TextStyle(
-                                        fontSize: 12,
-                                        color: isBack
-                                            ? AppColors.latteBeige
-                                            : theme.colorScheme.onSurfaceVariant,
-                                      ),
+                                        const SizedBox(height: 18),
+                                        Text(
+                                          isBack ? card.back : card.front,
+                                          textAlign: TextAlign.center,
+                                          style: isBack
+                                              ? theme.textTheme.titleMedium
+                                                  ?.copyWith(
+                                                  color: AppColors.white,
+                                                  height: 1.5,
+                                                )
+                                              : theme.textTheme.displaySmall,
+                                        ),
+                                        if (!isBack &&
+                                            card.hint.isNotEmpty) ...[
+                                          const SizedBox(height: 16),
+                                          if (_showHint)
+                                            Text(
+                                              'Hint: ${card.hint}',
+                                              style: theme.textTheme.bodySmall
+                                                  ?.copyWith(
+                                                color: AppColors.caramel,
+                                                fontStyle: FontStyle.italic,
+                                              ),
+                                            )
+                                          else
+                                            TextButton.icon(
+                                              onPressed: () => setState(
+                                                  () => _showHint = true),
+                                              icon: const Icon(
+                                                  Icons
+                                                      .lightbulb_outline_rounded,
+                                                  size: 16),
+                                              label: const Text('Show Hint'),
+                                            ),
+                                        ],
+                                        const SizedBox(height: 14),
+                                        Text(
+                                          isBack
+                                              ? 'Tap to see front'
+                                              : 'Tap card to reveal answer',
+                                          style: TextStyle(
+                                            fontSize: 12,
+                                            color: isBack
+                                                ? AppColors.latteBeige
+                                                : theme.colorScheme
+                                                    .onSurfaceVariant,
+                                          ),
+                                        ),
+                                      ],
                                     ),
-                                  ],
+                                  ),
                                 ),
                               ),
                             ),

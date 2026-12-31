@@ -38,15 +38,22 @@ class SettingsScreen extends ConsumerWidget {
                   SizedBox(
                     width: double.infinity,
                     child: SegmentedButton<bool>(
+                      showSelectedIcon: false,
                       segments: const [
                         ButtonSegment<bool>(
                           value: false,
-                          label: Text('Light Mode'),
+                          label: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text('Light Mode'),
+                          ),
                           icon: Icon(Icons.light_mode_rounded, size: 17),
                         ),
                         ButtonSegment<bool>(
                           value: true,
-                          label: Text('Dark Mode'),
+                          label: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text('Dark Mode'),
+                          ),
                           icon: Icon(Icons.dark_mode_rounded, size: 17),
                         ),
                       ],
@@ -59,10 +66,16 @@ class SettingsScreen extends ConsumerWidget {
                   ),
                   const Divider(height: 24),
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Text Size Scaling',
-                          style: theme.textTheme.titleSmall),
+                      Expanded(
+                        child: Text(
+                          'Text Size Scaling',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: theme.textTheme.titleSmall,
+                        ),
+                      ),
+                      const SizedBox(width: 8),
                       Text(
                         '${(settings.fontScale * 100).round()}%',
                         style: theme.textTheme.labelMedium

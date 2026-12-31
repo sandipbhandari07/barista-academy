@@ -92,7 +92,7 @@ class SettingsNotifier extends StateNotifier<AppSettings> {
     try {
       final prefs = await SharedPreferences.getInstance();
       final raw = prefs.getString(_prefsKey);
-      if (raw != null && raw.isNotEmpty) {
+      if (raw != null && raw.isNotEmpty && mounted) {
         final decoded = jsonDecode(raw) as Map<String, dynamic>;
         state = AppSettings.fromJson(decoded);
       }
@@ -105,6 +105,7 @@ class SettingsNotifier extends StateNotifier<AppSettings> {
   }
 
   Future<void> _persist(AppSettings updated) async {
+    if (!mounted) return;
     state = updated;
     HapticService.enabled = updated.hapticsEnabled;
     try {
@@ -162,7 +163,8 @@ class ProgressNotifier extends StateNotifier<ProgressSnapshot> {
 
   Future<void> refresh() async {
     try {
-      state = await _repo.loadSnapshot();
+      final snap = await _repo.loadSnapshot();
+      if (mounted) state = snap;
     } catch (_) {}
   }
 

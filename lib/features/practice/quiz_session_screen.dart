@@ -329,6 +329,10 @@ class _QuizSessionScreenState extends ConsumerState<QuizSessionScreen> {
                   child: Row(
                     children: [
                       OutlinedButton(
+                        style: OutlinedButton.styleFrom(
+                          padding: const EdgeInsets.symmetric(
+                              horizontal: 12, vertical: 12),
+                        ),
                         onPressed: _index > 0
                             ? () {
                                 HapticService.selection();
@@ -340,8 +344,12 @@ class _QuizSessionScreenState extends ConsumerState<QuizSessionScreen> {
                             : null,
                         child: const Text('Prev'),
                       ),
-                      const SizedBox(width: 8),
+                      const SizedBox(width: 6),
                       TextButton(
+                        style: TextButton.styleFrom(
+                          padding: const EdgeInsets.symmetric(
+                              horizontal: 10, vertical: 12),
+                        ),
                         onPressed: () {
                           HapticService.selection();
                           setState(() {
@@ -357,56 +365,64 @@ class _QuizSessionScreenState extends ConsumerState<QuizSessionScreen> {
                         },
                         child: const Text('Skip'),
                       ),
-                      const Spacer(),
-                      FilledButton.icon(
-                        onPressed: () {
-                          if (_instantFeedback &&
-                              !isRevealed &&
-                              (q.type == 'multiSelect' ||
-                                  q.type == 'matchPairs' ||
-                                  q.type == 'orderSteps')) {
-                            HapticService.medium();
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: FilledButton.icon(
+                          style: FilledButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 12, vertical: 12),
+                          ),
+                          onPressed: () {
+                            if (_instantFeedback &&
+                                !isRevealed &&
+                                (q.type == 'multiSelect' ||
+                                    q.type == 'matchPairs' ||
+                                    q.type == 'orderSteps')) {
+                              HapticService.medium();
+                              if (q.type == 'orderSteps' &&
+                                  _answers[q.id] == null) {
+                                _answers[q.id] = QuizUserAnswer(
+                                  orderedSteps: List.of(_workingOrders[q.id]!),
+                                );
+                              }
+                              setState(() => _revealed[q.id] = true);
+                              return;
+                            }
                             if (q.type == 'orderSteps' &&
                                 _answers[q.id] == null) {
                               _answers[q.id] = QuizUserAnswer(
                                 orderedSteps: List.of(_workingOrders[q.id]!),
                               );
                             }
-                            setState(() => _revealed[q.id] = true);
-                            return;
-                          }
-                          if (q.type == 'orderSteps' &&
-                              _answers[q.id] == null) {
-                            _answers[q.id] = QuizUserAnswer(
-                              orderedSteps: List.of(_workingOrders[q.id]!),
-                            );
-                          }
-                          if (_index < _questions.length - 1) {
-                            HapticService.light();
-                            setState(() {
-                              _pendingLeftMatch = null;
-                              _index++;
-                            });
-                          } else {
-                            _finishQuiz();
-                          }
-                        },
-                        icon: Icon(
-                          _index == _questions.length - 1
-                              ? Icons.check_rounded
-                              : Icons.arrow_forward_rounded,
-                          size: 18,
-                        ),
-                        label: Text(
-                          (_instantFeedback &&
-                                  !isRevealed &&
-                                  (q.type == 'multiSelect' ||
-                                      q.type == 'matchPairs' ||
-                                      q.type == 'orderSteps'))
-                              ? 'Check Answer'
-                              : (_index == _questions.length - 1
-                                  ? 'Finish Quiz'
-                                  : 'Next'),
+                            if (_index < _questions.length - 1) {
+                              HapticService.light();
+                              setState(() {
+                                _pendingLeftMatch = null;
+                                _index++;
+                              });
+                            } else {
+                              _finishQuiz();
+                            }
+                          },
+                          icon: Icon(
+                            _index == _questions.length - 1
+                                ? Icons.check_rounded
+                                : Icons.arrow_forward_rounded,
+                            size: 18,
+                          ),
+                          label: Text(
+                            (_instantFeedback &&
+                                    !isRevealed &&
+                                    (q.type == 'multiSelect' ||
+                                        q.type == 'matchPairs' ||
+                                        q.type == 'orderSteps'))
+                                ? 'Check'
+                                : (_index == _questions.length - 1
+                                    ? 'Finish'
+                                    : 'Next'),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                          ),
                         ),
                       ),
                     ],

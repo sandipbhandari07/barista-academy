@@ -32,18 +32,51 @@ class BackupService {
   final AppDatabase _db;
 
   static const int backupFormatVersion = 1;
-  static const List<String> _tables = [
-    'completed_lessons',
-    'recent_lessons',
-    'quiz_attempts',
-    'question_performance',
-    'flashcard_progress',
-    'bookmarks',
-    'lesson_notes',
-    'study_activity',
-    'unlocked_achievements',
-    'recent_searches',
-  ];
+  static const int maxBackupBytes = 5 * 1024 * 1024; // 5 MB safety cap
+  static const Map<String, Set<String>> _tableColumns = {
+    'completed_lessons': {'lesson_id', 'module_id', 'completed_at'},
+    'recent_lessons': {'lesson_id', 'module_id', 'visited_at'},
+    'quiz_attempts': {
+      'id',
+      'category_id',
+      'category_name',
+      'mode',
+      'difficulty',
+      'total_questions',
+      'correct_count',
+      'incorrect_count',
+      'skipped_count',
+      'score_percent',
+      'duration_seconds',
+      'passed',
+      'completed_at',
+      'category_breakdown_json',
+    },
+    'question_performance': {
+      'question_id',
+      'attempts',
+      'correct_count',
+      'wrong_count',
+      'last_was_correct',
+      'last_attempted_at',
+    },
+    'flashcard_progress': {
+      'card_id',
+      'deck_id',
+      'status',
+      'repetitions',
+      'ease_factor',
+      'interval_days',
+      'next_review_at',
+      'updated_at',
+    },
+    'bookmarks': {'item_id', 'item_type', 'title', 'subtitle', 'created_at'},
+    'lesson_notes': {'lesson_id', 'note_text', 'updated_at'},
+    'study_activity': {'activity_date', 'events_count'},
+    'unlocked_achievements': {'achievement_id', 'unlocked_at'},
+    'recent_searches': {'query', 'searched_at'},
+  };
+  static List<String> get _tables => _tableColumns.keys.toList();
 
   /// Exports complete local database & settings into a formatted JSON string.
   Future<String> exportToJson(AppSettings settings) async {
@@ -133,6 +166,12 @@ class BackupService {
   /// Validates and restores a backup JSON payload atomically into SQLite.
   Future<BackupRestoreResult> restoreFromJson(String jsonString) async {
     try {
+      if (jsonString.length > maxBackupBytes) {
+        return const BackupRestoreResult(
+          success: false,
+          message: 'Backup payload exceeds the 5 MB safety limit.',
+        );
+      }
       final decoded = jsonDecode(jsonString);
       if (decoded is! Map<String, dynamic>) {
         return const BackupRestoreResult(
@@ -144,6 +183,15 @@ class BackupService {
         return const BackupRestoreResult(
           success: false,
           message: 'This file is not a valid Barista Academy backup.',
+        );
+      }
+      final formatVer = decoded['formatVersion'];
+      if (formatVer is! int ||
+          formatVer < 1 ||
+          formatVer > backupFormatVersion) {
+        return const BackupRestoreResult(
+          success: false,
+          message: 'Unsupported backup format version.',
         );
       }
       final tables = decoded['tables'];
@@ -167,15 +215,27 @@ class BackupService {
         await db.transaction((txn) async {
           for (final table in _tables) {
             await txn.delete(table);
+            final allowedCols = _tableColumns[table]!;
             final rows = tables[table];
             if (rows is List) {
               for (final row in rows) {
                 if (row is Map<String, dynamic>) {
-                  await txn.insert(
-                    table,
-                    row,
-                    conflictAlgorithm: ConflictAlgorithm.replace,
-                  );
+                  final sanitized = <String, Object?>{};
+                  for (final entry in row.entries) {
+                    if (allowedCols.contains(entry.key) &&
+                        (entry.value == null ||
+                            entry.value is String ||
+                            entry.value is num)) {
+                      sanitized[entry.key] = entry.value;
+                    }
+                  }
+                  if (sanitized.isNotEmpty) {
+                    await txn.insert(
+                      table,
+                      sanitized,
+                      conflictAlgorithm: ConflictAlgorithm.replace,
+                    );
+                  }
                 }
               }
             }

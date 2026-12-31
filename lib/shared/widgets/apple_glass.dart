@@ -79,33 +79,37 @@ class AppleIconPill extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;
-    return Tooltip(
-      message: tooltip,
-      child: InkWell(
-        onTap: () {
-          HapticService.selection();
-          onTap();
-        },
-        borderRadius: BorderRadius.circular(20),
-        child: Container(
-          width: 40,
-          height: 40,
-          decoration: BoxDecoration(
-            color: isDark
-                ? Colors.white.withValues(alpha: 0.08)
-                : Colors.white.withValues(alpha: 0.85),
-            shape: BoxShape.circle,
-            border: Border.all(
+    return Semantics(
+      label: tooltip,
+      button: true,
+      child: Tooltip(
+        message: tooltip,
+        child: InkWell(
+          onTap: () {
+            HapticService.selection();
+            onTap();
+          },
+          borderRadius: BorderRadius.circular(20),
+          child: Container(
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
               color: isDark
-                  ? Colors.white.withValues(alpha: 0.12)
-                  : theme.colorScheme.outline,
-              width: 0.9,
+                  ? Colors.white.withValues(alpha: 0.08)
+                  : Colors.white.withValues(alpha: 0.85),
+              shape: BoxShape.circle,
+              border: Border.all(
+                color: isDark
+                    ? Colors.white.withValues(alpha: 0.12)
+                    : theme.colorScheme.outline,
+                width: 0.9,
+              ),
             ),
-          ),
-          child: Icon(
-            icon,
-            size: 20,
-            color: accentColor ?? theme.colorScheme.onSurface,
+            child: Icon(
+              icon,
+              size: 20,
+              color: accentColor ?? theme.colorScheme.onSurface,
+            ),
           ),
         ),
       ),

@@ -95,7 +95,7 @@ class ProgressScreen extends ConsumerWidget {
               crossAxisCount: 2,
               mainAxisSpacing: 10,
               crossAxisSpacing: 10,
-              mainAxisExtent: 112,
+              mainAxisExtent: 128,
             ),
             children: [
               MetricCard(

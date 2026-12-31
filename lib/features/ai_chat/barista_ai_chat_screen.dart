@@ -306,20 +306,27 @@ class _BaristaAiChatScreenState extends ConsumerState<BaristaAiChatScreen> {
                         ),
                       ),
                       const SizedBox(width: 8),
-                      InkWell(
-                        onTap: () => _send(_inputCtrl.text),
-                        borderRadius: BorderRadius.circular(20),
-                        child: Container(
-                          width: 40,
-                          height: 40,
-                          decoration: BoxDecoration(
-                            color: theme.colorScheme.primary,
-                            shape: BoxShape.circle,
-                          ),
-                          child: Icon(
-                            Icons.arrow_upward_rounded,
-                            color: theme.colorScheme.onPrimary,
-                            size: 20,
+                      Semantics(
+                        label: 'Send message',
+                        button: true,
+                        child: Tooltip(
+                          message: 'Send message',
+                          child: InkWell(
+                            onTap: () => _send(_inputCtrl.text),
+                            borderRadius: BorderRadius.circular(22),
+                            child: Container(
+                              width: 44,
+                              height: 44,
+                              decoration: BoxDecoration(
+                                color: theme.colorScheme.primary,
+                                shape: BoxShape.circle,
+                              ),
+                              child: Icon(
+                                Icons.arrow_upward_rounded,
+                                color: theme.colorScheme.onPrimary,
+                                size: 20,
+                              ),
+                            ),
                           ),
                         ),
                       ),

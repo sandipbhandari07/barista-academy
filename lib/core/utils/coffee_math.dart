@@ -47,8 +47,10 @@ class CoffeeMath {
     required double yieldGrams,
     required int extractionSeconds,
   }) {
-    final safeDose = doseGrams <= 0 ? 18.0 : doseGrams;
-    final safeYield = yieldGrams <= 0 ? 36.0 : yieldGrams;
+    final safeDose = (!doseGrams.isFinite || doseGrams <= 0) ? 18.0 : doseGrams;
+    final safeYield =
+        (!yieldGrams.isFinite || yieldGrams <= 0) ? 36.0 : yieldGrams;
+    final safeSeconds = extractionSeconds < 0 ? 0 : extractionSeconds;
     final ratio = safeYield / safeDose;
 
     final String styleLabel;
@@ -68,19 +70,19 @@ class CoffeeMath {
     }
 
     final String diagnosis;
-    if (extractionSeconds < 21) {
-      diagnosis = 'Fast shot ($extractionSeconds s) — likely under-extracted & sour. Grind finer (while burrs run), purge retention, and aim for 25–30 s.';
-    } else if (extractionSeconds <= 32) {
-      diagnosis = 'Optimal time window ($extractionSeconds s) — stir thoroughly and taste for balanced sweetness. Starting guideline; fine-tune by palate!';
+    if (safeSeconds < 21) {
+      diagnosis = 'Fast shot ($safeSeconds s) — likely under-extracted & sour. Grind finer (while burrs run), purge retention, and aim for 25–30 s.';
+    } else if (safeSeconds <= 32) {
+      diagnosis = 'Optimal time window ($safeSeconds s) — stir thoroughly and taste for balanced sweetness. Starting guideline; fine-tune by palate!';
     } else {
-      diagnosis = 'Slow shot ($extractionSeconds s) — risk of bitter, dry over-extraction. Grind slightly coarser and re-time toward 25–30 s.';
+      diagnosis = 'Slow shot ($safeSeconds s) — risk of bitter, dry over-extraction. Grind slightly coarser and re-time toward 25–30 s.';
     }
 
     return EspressoResult(
       doseGrams: safeDose,
       yieldGrams: safeYield,
       ratio: ratio,
-      extractionSeconds: extractionSeconds,
+      extractionSeconds: safeSeconds,
       styleLabel: styleLabel,
       diagnosis: diagnosis,
       tastingNotes: tastingNotes,
@@ -89,13 +91,17 @@ class CoffeeMath {
 
   /// Given coffee grams and ratio (e.g. 16 for 1:16), returns required water in ml.
   static double waterForCoffee(double coffeeGrams, double ratio) {
-    if (coffeeGrams <= 0 || ratio <= 0) return 0;
+    if (!coffeeGrams.isFinite || !ratio.isFinite || coffeeGrams <= 0 || ratio <= 0) {
+      return 0;
+    }
     return coffeeGrams * ratio;
   }
 
   /// Given water ml and ratio (e.g. 16 for 1:16), returns required coffee in grams.
   static double coffeeForWater(double waterMl, double ratio) {
-    if (waterMl <= 0 || ratio <= 0) return 0;
+    if (!waterMl.isFinite || !ratio.isFinite || waterMl <= 0 || ratio <= 0) {
+      return 0;
+    }
     return waterMl / ratio;
   }
 
@@ -105,7 +111,14 @@ class CoffeeMath {
     required double beverageWeightGrams,
     required double tdsPercent,
   }) {
-    if (doseGrams <= 0) return 0;
+    if (!doseGrams.isFinite ||
+        !beverageWeightGrams.isFinite ||
+        !tdsPercent.isFinite ||
+        doseGrams <= 0 ||
+        beverageWeightGrams < 0 ||
+        tdsPercent < 0) {
+      return 0;
+    }
     return (beverageWeightGrams * tdsPercent) / doseGrams;
   }
 
@@ -116,12 +129,20 @@ class CoffeeMath {
     required int foamPercent,
     String targetTempC = '55–65 °C',
   }) {
-    final cupMl = ozToMl(cupSizeOz);
+    final safeCupOz =
+        (!cupSizeOz.isFinite || cupSizeOz <= 0) ? 8.0 : cupSizeOz.clamp(2.0, 32.0);
+    final safeEspresso =
+        (!espressoMl.isFinite || espressoMl < 0) ? 0.0 : espressoMl.clamp(0.0, 180.0);
+    final safeFoam = foamPercent.clamp(0, 80);
+
+    final cupMl = ozToMl(safeCupOz);
     final headroomMl = (cupMl * 0.08).clamp(8.0, 25.0);
-    final availableForSteamedMilk = (cupMl - espressoMl - headroomMl).clamp(30.0, 600.0);
+    final availableForSteamedMilk =
+        (cupMl - safeEspresso - headroomMl).clamp(30.0, 600.0);
     // Cold milk expands roughly by foamPercent% during stretching + ~5% steam condensate
-    final expansionFactor = 1.0 + (foamPercent / 100.0) * 0.65 + 0.05;
-    final coldMilk = (availableForSteamedMilk / expansionFactor).clamp(30.0, 500.0);
+    final expansionFactor = 1.0 + (safeFoam / 100.0) * 0.65 + 0.05;
+    final coldMilk =
+        (availableForSteamedMilk / expansionFactor).clamp(30.0, 500.0);
 
     final String pitcher;
     if (coldMilk <= 130) {
@@ -134,9 +155,9 @@ class CoffeeMath {
 
     return MilkCalcResult(
       cupSizeMl: cupMl,
-      espressoMl: espressoMl,
+      espressoMl: safeEspresso,
       coldMilkToPourMl: coldMilk,
-      expectedFoamPercent: foamPercent,
+      expectedFoamPercent: safeFoam,
       targetTempC: targetTempC,
       recommendedPitcher: pitcher,
     );

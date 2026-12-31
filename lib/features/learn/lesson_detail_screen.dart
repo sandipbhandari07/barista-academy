@@ -183,24 +183,29 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
               // Title & Metadata
               Row(
                 children: [
-                  Container(
-                    padding:
-                        const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                    decoration: BoxDecoration(
-                      color: AppColors.caramel.withValues(alpha: 0.16),
-                      borderRadius: BorderRadius.circular(8),
-                    ),
-                    child: Text(
-                      '${module.level.toUpperCase()} • ${lesson.readMinutes} MIN READ',
-                      style: theme.textTheme.labelSmall?.copyWith(
-                        color: AppColors.caramel,
-                        fontWeight: FontWeight.w800,
+                  Flexible(
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: AppColors.caramel.withValues(alpha: 0.16),
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                      child: Text(
+                        '${module.level.toUpperCase()} • ${lesson.readMinutes} MIN READ',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          color: AppColors.caramel,
+                          fontWeight: FontWeight.w800,
+                        ),
                       ),
                     ),
                   ),
-                  const Spacer(),
-                  if (isCompleted)
+                  if (isCompleted) ...[
+                    const SizedBox(width: 8),
                     const Row(
+                      mainAxisSize: MainAxisSize.min,
                       children: [
                         Icon(Icons.check_circle_rounded,
                             color: AppColors.matchaSage, size: 18),
@@ -215,6 +220,7 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
                         ),
                       ],
                     ),
+                  ],
                 ],
               ),
               const SizedBox(height: 10),
@@ -607,23 +613,39 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
                 children: [
                   Expanded(
                     child: OutlinedButton.icon(
+                      style: OutlinedButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 13),
+                      ),
                       onPressed: prevLesson == null
                           ? null
                           : () => context
                               .pushReplacement('/learn/lesson/${prevLesson.id}'),
-                      icon: const Icon(Icons.arrow_back_rounded, size: 18),
-                      label: const Text('Previous'),
+                      icon: const Icon(Icons.arrow_back_rounded, size: 17),
+                      label: const Text(
+                        'Previous',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
-                  const SizedBox(width: 12),
+                  const SizedBox(width: 10),
                   Expanded(
                     child: FilledButton.icon(
+                      style: FilledButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 13),
+                      ),
                       onPressed: nextLesson == null
                           ? null
                           : () => context
                               .pushReplacement('/learn/lesson/${nextLesson.id}'),
-                      icon: const Icon(Icons.arrow_forward_rounded, size: 18),
-                      label: const Text('Next Lesson'),
+                      icon: const Icon(Icons.arrow_forward_rounded, size: 17),
+                      label: const Text(
+                        'Next Lesson',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
                 ],

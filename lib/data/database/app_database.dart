@@ -29,6 +29,12 @@ class AppDatabase {
     return AppDatabase._(customDb: db);
   }
 
+  /// Exposes schema creation and wrapping for real disk restart QA tests.
+  static Future<void> createSchemaForTest(Database db, int version) =>
+      _onCreate(db, version);
+
+  static AppDatabase wrapForTest(Database db) => AppDatabase._(customDb: db);
+
   Future<Database> get database async {
     if (_db != null && _db!.isOpen) return _db!;
     final dbDir = await getDatabasesPath();
